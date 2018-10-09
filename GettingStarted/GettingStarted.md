@@ -1,4 +1,4 @@
-## <a name="getStarted"></a>Getting Started
+## Getting Started
 
 Get started by reading this section, collecting the [Physical Dependencies](#pdeps), and installing the [Library Dependencies](#ldeps).  Then try out one of our sketches in the [Examples](https://github.com/EnviroDIY/ModularSensors/tree/master/examples) folder.
 

@@ -1,4 +1,4 @@
-## <a name="compatibility"></a>Processor/Board Compatibility
+## Processor/Board Compatibility
 
 #### AtMega1284p ([EnviroDIY Mayfly](https://envirodiy.org/mayfly/), Sodaq Mbili, Mighty 1284)
 The Mayfly _is_ the test board for this library.  _Everything_ is designed to work with this processor.

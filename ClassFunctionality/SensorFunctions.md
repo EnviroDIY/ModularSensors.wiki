@@ -1,4 +1,4 @@
-## <a name="Basic"></a>Basic Sensor and Variable Functions
+## Basic Sensor and Variable Functions
 
 ### Functions Available for Each Sensor
 Generally useful functions:

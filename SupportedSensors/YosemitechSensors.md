@@ -1,4 +1,4 @@
-### <a name="Yosemitech"></a>[Yosemitech Brand Environmental Sensors ](http://www.yosemitech.com/en/)
+## [Yosemitech Brand Environmental Sensors ](http://www.yosemitech.com/en/)
 
 This library currently supports the following Yosemitech sensors:
 
@@ -20,6 +20,8 @@ By default, this library cuts power to the sensors between readings, causing the
 
 The various sensor and variable constructors are:  (UUID and customVarCode are optional; UUID must always be listed first.)
 
+### Y502-A or Y504-A Optical Dissolved Oxygen Sensor
+
 ```cpp
 // Dissolved Oxygen Sensor
 #include <sensors/YosemitechY504.h> // Use this for both the Y502-A and Y504-A
@@ -40,6 +42,8 @@ Variable *y504Temp = new YosemitechY504_Temp(&y504, "UUID", "customVarCode");  /
 //  Range is 0°C to + 50°C
 ```
 
+### Y510-B Optical Turbidity Sensor
+
 ```cpp
 // Turbidity Sensor without wiper
 #include <sensors/YosemitechY510.h> // Use this for the Y510-B
@@ -55,6 +59,8 @@ Variable *y510Temp = new YosemitechY510_Temp(&y510, "UUID", "customVarCode");  /
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
 ```
+
+### Y511-A Optical Turbidity Sensor with Wiper
 
 ```cpp
 // Turbidity Sensor with wiper
@@ -72,6 +78,8 @@ Variable *y511Temp = new YosemitechY511_Temp(&y511, "UUID", "customVarCode");  /
 //  Range is 0°C to + 50°C
 ```
 
+### Y514-A Chlorophyll Sensor with Wiper
+
 ```cpp
 // Chlorophyll Sensor
 #include <sensors/YosemitechY514.h>
@@ -88,6 +96,8 @@ Variable *y514Temp = new YosemitechY514_Temp(&y514, "UUID", "customVarCode");  /
 //  Range is 0°C to + 50°C
 ```
 
+### Y520-A 4-Electrode Conductivity Sensor
+
 ```cpp
 // Conductivity Sensor
 #include <sensors/YosemitechY520.h>
@@ -103,6 +113,8 @@ Variable *y520Temp = new YosemitechY520_Temp(&y520, "UUID", "customVarCode");  /
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
 ```
+
+### Y532-A Digital pH Sensor
 
 ```cpp
 // pH Sensor
@@ -124,6 +136,8 @@ Variable *y532Temp = new YosemitechY532_Temp(&y532, "UUID", "customVarCode");  /
 //  Range is 0°C to + 50°C
 ```
 
+### Y533 ORP Sensor
+
 ```cpp
 // ORP Sensor
 #include <sensors/YosemitechY533.h>
@@ -144,6 +158,8 @@ Variable *y533Temp = new YosemitechY533_Temp(&y533, "UUID", "customVarCode");  /
 //  Range is 0°C to + 50°C
 ```
 
+### Y550-B UV254/COD Sensor with Wiper
+
 ```cpp
 // COD/UV254 Sensor
 #include <sensors/YosemitechY550.h>
@@ -163,6 +179,8 @@ Variable *y550Temp = new YosemitechY550_Temp(&y550, "UUID", "customVarCode");  /
 //  Accuracy is ± 0.2°C
 //  Range is 5°C to + 45°C
 ```
+
+### Y4000 Multiparameter Sonde
 
 ```cpp
 // Multiparameter Sonde

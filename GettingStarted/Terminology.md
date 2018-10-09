@@ -1,4 +1,6 @@
-### <a name="whatHo"></a>What are sensors and variables?
+# Library Terminology
+
+## What are sensors and variables?
 
 Within this library, a sensor, a variable, and a logger mean very specific things:
 

@@ -1,5 +1,5 @@
-**Sodaq GPRSBee:**
-- These are SIM800 based boards.
+## Sodaq GPRSBee's
+- These are SIM900 or SIM800 based boards, depending on the revision.
 - The Sodaq GPRSBee rev4 acts like a "standard" SIM800 and is woken and put to sleep with a 1 second low pulse. ie:
 ```cpp
 bool wakeSleepFxn(void)

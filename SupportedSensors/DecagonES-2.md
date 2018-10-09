@@ -1,4 +1,4 @@
-### <a name="ES2"></a>[Decagon Devices ES-2](http://www.decagon.com/en/hydrology/water-level-temperature-electrical-conductivity/es-2-electrical-conductivity-temperature/) Electrical Conductivity Sensor
+## [Decagon Devices ES-2](http://www.decagon.com/en/hydrology/water-level-temperature-electrical-conductivity/es-2-electrical-conductivity-temperature/) Electrical Conductivity Sensor
 
 _NOTE:  Decagon Devices has become Meter Environmental and no longer sells this sensor._  If you still have one of these sensors, it follows the same connection and communication protocol as the [Meter Environmental ECH2O 5TM](#5TM).
 

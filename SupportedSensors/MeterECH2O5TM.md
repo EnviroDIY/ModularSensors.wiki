@@ -1,4 +1,4 @@
-### <a name="5TM"></a>[Meter Environmental ECH2O 5TM](https://www.metergroup.com/environment/products/ech2o-5tm-soil-moisture/) Soil Moisture and Temperature Sensor
+## [Meter Environmental ECH2O 5TM](https://www.metergroup.com/environment/products/ech2o-5tm-soil-moisture/) Soil Moisture and Temperature Sensor
 
 The 5TM soil moisture sensor communicates with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  It requires a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.  Meter Environmental was formerly known as Decagon Devices and sold this sensor as the 5TM.
 

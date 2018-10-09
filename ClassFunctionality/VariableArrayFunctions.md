@@ -1,4 +1,5 @@
-## <a name="Grouped"></a>Grouped Sensor Functions
+## Grouped Sensor Functions
+
 Having a unified set of functions to access many sensors allows us to quickly poll through a list of sensors to get all results quickly.  To this end, "VariableArray.h" adds the class "VariableArray" with functions to use on an array of pointers to variable objects.
 
 ### Functions Available for a VariableArray Object:

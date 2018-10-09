@@ -1,4 +1,4 @@
-**Sodaq uBee:**
+## Sodaq uBee's
 - These are u-blox based boards.
 - The power to the cellular chip can be controlled by the DTR pin (Bee pin 9).  The chip turns on as soon as power is applied.  If powered continuously, the chip can also be turned on with a low pulse on the PWR_ON pin (Bee pin 16/RTS).
 - The cellular chip can be put to sleep by either a low pulse on the PWR_ON pin (Bee pin 16/RTS) or by using the TinyGSM poweroff function (```tinyModem->poweroff()```).

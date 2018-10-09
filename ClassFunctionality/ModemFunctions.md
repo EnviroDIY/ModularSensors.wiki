@@ -1,4 +1,4 @@
-### <a name="Modem"></a>Functions for a LoggerModem:
+## Functions for a LoggerModem
 
 A loggerModem serves two functions:  First, it communicates with the internet via WiFi or cellular service and sends data to remote services.  Second, it acts as a sensor which can return the strength of the WiFi or cellular connection.
 

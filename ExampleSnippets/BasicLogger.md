@@ -1,4 +1,4 @@
-### <a name="LoggerExamples"></a>Logger Examples:
+## Code Snippets for a Simple Logger 
 
 To set up logging, you must first include the appropriate logging module and create a new logger instance.  This must happen outside of the setup and loop functions:
 
