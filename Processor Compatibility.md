@@ -3,14 +3,14 @@
 #### AtMega1284p ([EnviroDIY Mayfly](https://envirodiy.org/mayfly/), Sodaq Mbili, Mighty 1284)
 The Mayfly _is_ the test board for this library.  _Everything_ is designed to work with this processor.
 
-- An external DS3231 or DS3232 RTC is required.
+- If using a non-Mayfly 1284p board, an external DS3231 or DS3232 RTC is required and the interrupt pin from the clock must be connected to the MCU.  This RTC is already built into the Mayfly and the interrupt is connected at either pin A7 (default) or D10 (with solder jumper SJ1).
 - There is a single SPI port on pins 14 (MISO), 15 (SCK), and 13 (MOSI) on a Mayfly/Mbili or pins 6 (MISO), 7 (SCK), and 5 (MOSI) on a Mighty 1284 or other AtMega1284p.  Chip select/slave select is pin 12 on a Mayfly and card detect can be set to pin 18 with solder jumper 10.  CS/SS and CD pins may vary for other boards.
 - There is a single I2C (Wire) interface on pins 17 (SDA) and 16 (SCL).
-- This processor has two built-in hardware serial ports, Serial and Serial1
+- This processor has two built-in hardware TTL serial ports, Serial and Serial1
     - On most boards, Serial is connected to the FDTI chip for USB communication with the computer.  On both the Mayfly and the Mbili Serial1 is wired to the "Bee" sockets for communication with the modem.
-- AltSoftSerial can be used on pins 5 (Tx) and 6 (Rx) on the Mayfly or Mbili.  Pin 4 cannot be used while using AltSoftSerial on the Mayfly or Mbili.
-    - Unfortunately, the Rx and Tx pins are on different Grove plugs on both the Mayfly and the Mbili making AltSoftSerial somewhat inconvienent to use.
-- AltSoftSerial can be used on pins 13 (Tx) and 14 (Rx) on the Mighty 1284 and other 1284p boards.  Pin 12 cannot be used while using AltSoftSerial on the Mighty 1284.
+- AltSoftSerial can be used on pins 5 (Tx) and 6 (Rx) on the Mayfly or Mbili.  Pin 4 should not be used while using AltSoftSerial on the Mayfly or Mbili.
+    - Unfortunately, the Rx and Tx pins are on different Grove plugs on both the Mayfly and the Mbili making AltSoftSerial somewhat inconvenient to use.
+- AltSoftSerial can be used on pins 13 (Tx) and 14 (Rx) on the Mighty 1284 and other 1284p boards.  Pin 12 should not be used while using AltSoftSerial on the Mighty 1284.
 - Any digital pin can be used with SoftwareSerial_ExtInts or SDI-12.
 ___
 
@@ -18,11 +18,11 @@ ___
 Fully supported
 
 - This processor has an internal real time clock (RTC) and does not require a DS3231 to be installed.  The built-in RTC is not as accurate as the DS3231, however, and should be synchronized more frequently to keep the time correct.  The processor clock will also reset if the system battery dies because unlike most external RTC's, there is no coin battery backing up the clock.  At this time, the AtSAMD21 is only supported using the internal clock, but support with a more accurate external RTC is planned.
-- This processor has one hardware serial port, USBSerial, which can _only_ be used for USB communication with a computer
-- Most variants have 2 other hardware serial ports (Serial on pins 30 (TX) and 31 (RX) and Serial1 on pins 0 (TX) and 1 (RX)) configured by default.
-    - On an Arduino Zero Serial goes to the debug port.
-    - On a Sodaq Autonomo Serial1 goes to the "Bee" port.
-    - On an Adafruit Feather M0 only Serial1 is configured.
+- This processor has built-in USB drivers.  Most boards connect the USB pins to a mini or microUSB connector for the computer connection.  Depending on the software core of the board, you send data to the USB port as either "USBSerial" or simply "Serial".
+- Most variants have 2 hardware TTL serial ports ("Serial" on pins 30 (TX) and 31 (RX) and "Serial1" on pins 0 (TX) and 1 (RX)) configured by default.
+    - On an Arduino Zero "Serial" goes to the debug port.
+    - On a Sodaq Autonomo "Serial1" goes to the "Bee" port.
+    - On an Adafruit Feather M0 only "Serial1" is configured, "Serial" will go to the USB port.
 - Most variants have one SPI port configured by default (likely pins 22 (MISO), 23 (MOSI), and 24 (SCK)).  Chip select/slave select and card detect pins vary by board.
 - Most variants have one I2C (Wire) interface configured by default (likely pins 20 (SDA) and 21 (SCL)).
 - There are up to _6_ total "sercom" ports hard which can be configured for either hardware serial, SPI, or I2C (wire) communication on this processor.  See https://learn.adafruit.com/using-atsamd21-sercom-to-add-more-spi-i2c-serial-ports/overview for more instructions on how to configure these ports, if you need them.

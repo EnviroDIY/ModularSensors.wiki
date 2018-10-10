@@ -1,8 +1,8 @@
 ## Getting Started
 
-Get started by reading this section, collecting the [Physical Dependencies](#pdeps), and installing the [Library Dependencies](#ldeps).  Then try out one of our sketches in the [Examples](https://github.com/EnviroDIY/ModularSensors/tree/master/examples) folder.
+Get started by reading this section, collecting the [Physical Dependencies](https://github.com/EnviroDIY/ModularSensors/wiki/Physical-Dependencies), and installing the [Library Dependencies](https://github.com/EnviroDIY/ModularSensors/wiki/Physical-Dependencies).  Then try out one of our sketches in the [Examples](https://github.com/EnviroDIY/ModularSensors/tree/master/examples) folder.
 
-To use a sensor and variable in your sketch, you must separately include xxx.h for each sensor you intend to use.  While this may force you to write many more include statements, it decreases the library RAM usage on your Arduino board.  Regardless of how many sensors you intend to use, however, you must install all of the [dependent libraries](#ldeps) on your _computer_ for the Arduino software, PlatformIO or any other Integrated Development Environment (IDE) software to be able to compile the library.
+Regardless of how many sensors you intend to use, you must install all of the [dependent libraries](https://github.com/EnviroDIY/ModularSensors/wiki/Library-Dependencies) on your computer for the Arduino software, PlatformIO or any other Integrated Development Environment (IDE) software to be able to compile the library.  Because this library has a large number of dependencies, I _very, **very** strongly_ suggest using PlatformIO on either VSCode or Atom in place of the Arduino IDE.
 
 Each sensor is implemented as a subclass of the "Sensor" class contained in "SensorBase.h".  Each variable is separately implemented as a subclass of the "Variable" class contained in "VariableBase.h".  The variables are tied to the sensor using an "[Observer](https://en.wikipedia.org/wiki/Observer_pattern)" software pattern.
 

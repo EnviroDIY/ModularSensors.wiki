@@ -20,7 +20,7 @@ Before setting up the TinyGSM modem, use a pre-processor define statement to sel
 - ```#define TINY_GSM_MODEM_ESP8266``` - for an ESP8266 WiFi module using the _default AT command firmware_
 - ```#define TINY_GSM_MODEM_XBEE``` - for Digi brand WiFi or Cellular XBee's running in transparent (default) mode
 
-_Below_ the modem definition, include TinyGSM.  Then set up a serial port and create a TinyGSM modem and client.  Please see the section "[Notes on Arduino Streams and Software Serial](#SoftwareSerial)" for more information about what streams can be used along with this library.  _Remember to begin the serial port in the "setup" function._
+_Below_ the modem definition, include TinyGSM.  Then set up a serial port and create a TinyGSM modem and client.  Please see the section "[Notes on Arduino Streams and Software Serial](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)" for more information about what streams can be used along with this library.  _Remember to begin the serial port in the "setup" function._
 ```cpp
 // Include TinyGSM for the modem
 // This include must be included below the define of the modem name!
