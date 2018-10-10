@@ -1,5 +1,3 @@
-Welcome to the ModularSensors wiki!
-
 # ModularSensors
 
 This Arduino library gives environmental sensors a common interface of functions for use with Arduino-compatible dataloggers, such as the EnviroDIY Mayfly. The ModularSensors library is specifically designed to support wireless, solar-powered environmental data logging applications, that is, to:
