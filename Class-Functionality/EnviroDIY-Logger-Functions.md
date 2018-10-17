@@ -8,6 +8,10 @@ These functions attach a modem and set up the required registration token and sa
 
 Within the loop, these functions can then format and send out data:
 
-- **streamSensorDataJSON(Stream \*stream)** - Prints a properly formatted EnviroDIY datqa portal JSON string to the selected Arduino stream.
-    - If you would like the manipulate or add to the csv data, **generateSensorDataJSON()** returns an Arduino String containing the same information as is printed by streamSensorDataJSON(Stream \*stream).  Keep in mind, the JSON is likely to be a very long string and _may crash your program_.  Only use generateSensorDataJSON() when working with a small variable array
-- **postDataEnviroDIY(String enviroDIYjson = "");** - Creates proper HTTP headers and sends the entered JSON to the EnviroDIY data portal.  Depends on the having a modem attached.  Returns an HTML response code.  If you do not enter a JSON, the streamSensorDataJSON(Stream \*stream) function will be used internally to generate one.  Please keep in mind when attempting to enter a String JSON that very long strings _may crash your program_.
+- **printSensorDataJSON(Stream \*stream)** - Prints a properly formatted EnviroDIY datqa portal JSON string to the selected Arduino stream.
+- **postDataEnviroDIY()** - Sends tdata to the EnviroDIY data portal.  Depends on the having a modem attached.  Returns an HTML response code or 504 if the send fails.
+
+These new convenience functions also appear:
+
+- **beginAndSync()** -  Prepares the processor and all the sensors for action and attempts to connect to NIST to synchronize the real time clock.
+- **logAndSend()** - Logs data and sends results to the EnviroDIY/WikiWatershed data portal.  This must be the entire content of the loop function.  
