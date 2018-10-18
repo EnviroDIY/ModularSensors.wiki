@@ -14,4 +14,4 @@ Within the loop, these functions can then format and send out data:
 These new convenience functions also appear:
 
 - **beginAndSync()** -  Prepares the processor and all the sensors for action and attempts to connect to NIST to synchronize the real time clock.
-- **logAndSend()** - Logs data and sends results to the EnviroDIY/WikiWatershed data portal.  This must be the entire content of the loop function.  
+- **logDataAndSend()** - Logs data and sends results to the EnviroDIY/WikiWatershed data portal.  This must be the entire content of the loop function.  

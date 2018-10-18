@@ -55,4 +55,4 @@ There is also a built-in function for "testing" sensors within sensor arrays - t
 ####  Convenience functions to do it all:
 
 - **begin(bool skipSensorSetup = false)** - Prepares the processor and all the sensors for action.  Must be in the setup function.  If desired to save power, the sensor set-up portion can be skipped.
-- **log()** - Logs data, must be the entire content of the loop function.
+- **logData()** - Logs data, must be the entire content of the loop function.

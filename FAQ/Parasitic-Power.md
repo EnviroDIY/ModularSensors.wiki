@@ -3,7 +3,7 @@
 When deploying a logger out into the wild and depending on only battery or solar charging, getting the power draw from sensors to be as low as possible is crucial.  This library assumes that the main power/Vcc supply to each sensor can be turned on by setting its powerPin high and off by setting its powerPin low.  For most well-designed sensors, this should stop all power draw from the sensor.  Real sensors, unfortunately, aren't as well designed as one might hope and some sensors (and particularly RS485 adapters) can continue to suck power from by way of high or floating data pins.  For most sensors, this library attempts to set all data pins low when sending the sensors and then logger to sleep.  If you are still seeing "parasitic" power draw, here are some work-arounds you can try:
 
 - For sensors (and adapters) drawing power over a serial line:
-    - Write-out your entire loop function.  (Don't just use ```log()```.)
+    - Write-out your entire loop function.  (Don't just use ```logData()```.)
     - Add a ```SerialPortName.begin(BAUD);``` statement to the beginning of your loop, before ```sensorsPowerUp()```.
     - After ```sensorsPowerDown()``` add ```SerialPortName.end(BAUD);```.
     - After "ending" the serial communication, explicitly set your Rx and Tx pins low using ```digitalWrite(#, LOW);```.

@@ -1,4 +1,4 @@
-## Code Snippets for a Simple Logger 
+## Code Snippets for a Simple Logger
 
 To set up logging, you must first include the appropriate logging module and create a new logger instance.  This must happen outside of the setup and loop functions:
 
@@ -29,12 +29,11 @@ void setup()
 
     // OPTIONAL - specify a pin to give an alert when a measurement is taken
     // This should generally be a pin with an LED
-        pinMode(greenLED, OUTPUT);
-        digitalWrite(greenLED, LOW);
     setAlertPin(int ledPin);
+
     // OPTIONAL - specify a pin for entering testing mode
-    pinMode(buttonPin, INPUT);
     setTestingModePin(int buttonPin);
+    
     // Begin the logger;
     logger.begin();
 }
@@ -46,6 +45,6 @@ _Within the main loop function_, all logging and sending of data can be done usi
 void loop()
 {
     // Log the data
-    logger.log();
+    logger.logData();
 }
 ```

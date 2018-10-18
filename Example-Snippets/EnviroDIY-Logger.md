@@ -38,7 +38,7 @@ _Within the main loop function_, all logging and sending of data can be done usi
 ```cpp
 void loop()
 {
-    logger.log();
+    logger.logData();
 }
 ```
 
@@ -47,6 +47,6 @@ void loop()
 ```cpp
 void loop()
 {
-    EnviroDIYLogger.log();
+    EnviroDIYLogger.logData();
 }
 ```
