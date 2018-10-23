@@ -17,7 +17,7 @@ ZebraTechDOpto dopto(*DOptoDI12address, SDI12Power, SDI12Data, measurementsToAve
 The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
 
 ```cpp
-// Create the dissolved oxygen percent, dissolved oxygen concentration, and temperature variable objects for the Y504 and return variable-type pointers to them
+// Create the dissolved oxygen percent, dissolved oxygen concentration, and temperature variable objects for the D-Opto and return variable-type pointers to them
 Variable *doptoTemp = new ZebraTechDOpto_Temp(&ctd, "UUID", "customVarCode");  // Temperature in °C
 //  Resolution is 0.01°C
 //  Accuracy is ± 0.1°C

@@ -41,3 +41,5 @@ The following sensors are currently supported:
     - Y4000 Multiparameter Sonde
 - [Zebra-Tech D-Opto: dissolved oxygen](https://github.com/EnviroDIY/ModularSensors/wiki/ZebraTech-DOpto)
 - [Processor Metadata Treated as Sensors](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Metadata)
+
+Please note that the documentation in this wiki may have information that pertains to pending releases in the development branch of this repository.
