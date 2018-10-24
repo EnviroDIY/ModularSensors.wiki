@@ -6,8 +6,8 @@ To access and get values from a sensor, you must create an instance of the senso
 #include <sensors/DecagonCTD.h>
 const char *CTDSDI12address = "1";  // The SDI-12 Address of the CTD
 const uint8_t measurementsToAverage = 10;  // The number of readings to average
-const int SDI12Data = 7;  // The pin the CTD is attached to
-const int SDI12Power = 22;  // The sensor power pin (use -1 if not applicable)
+const int8_t SDI12Data = 7;  // The pin the CTD is attached to
+const int8_t SDI12Power = 22;  // The sensor power pin (use -1 if not applicable)
 // Create the sensor object
 DecagonCTD ctd(*CTDSDI12address, SDI12Power, SDI12Data, measurementsToAverage);
 // Create the three variable objects and link them to the sensor
