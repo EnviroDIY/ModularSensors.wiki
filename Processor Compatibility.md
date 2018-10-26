@@ -20,9 +20,9 @@ Fully supported
 - This processor has an internal real time clock (RTC) and does not require a DS3231 to be installed.  The built-in RTC is not as accurate as the DS3231, however, and should be synchronized more frequently to keep the time correct.  The processor clock will also reset if the system battery dies because unlike most external RTC's, there is no coin battery backing up the clock.  At this time, the AtSAMD21 is only supported using the internal clock, but support with a more accurate external RTC is planned.
 - This processor has built-in USB drivers.  Most boards connect the USB pins to a mini or microUSB connector for the computer connection.  Depending on the software core of the board, you send data to the USB port as either "USBSerial" or simply "Serial".
 - Most variants have 2 hardware TTL serial ports ("Serial" on pins 30 (TX) and 31 (RX) and "Serial1" on pins 0 (TX) and 1 (RX)) configured by default.
-    - On an Arduino Zero "Serial" goes to the debug port.
+    - On an Arduino Zero "Serial" goes to the EDBG programming port.
     - On a Sodaq Autonomo "Serial1" goes to the "Bee" port.
-    - On an Adafruit Feather M0 only "Serial1" is configured, "Serial" will go to the USB port.
+    - On an Adafruit Feather M0 only "Serial1" is configured, "Serial" will go to the native USB port.
 - Most variants have one SPI port configured by default (likely pins 22 (MISO), 23 (MOSI), and 24 (SCK)).  Chip select/slave select and card detect pins vary by board.
 - Most variants have one I2C (Wire) interface configured by default (likely pins 20 (SDA) and 21 (SCL)).
 - There are up to _6_ total "sercom" ports hard which can be configured for either hardware serial, SPI, or I2C (wire) communication on this processor.  See https://learn.adafruit.com/using-atsamd21-sercom-to-add-more-spi-i2c-serial-ports/overview for more instructions on how to configure these ports, if you need them.
@@ -31,7 +31,8 @@ Fully supported
 - NeoSWSerial is not supported at all on the AtSAMD21.
 - Any digital pin can be used with SDI-12.
 - Because the USB controller is built into the processor, your USB serial connection will close as soon as the processor goes to sleep.  If you need to debug, I recommend using a serial port monitor like [Tera Term](https://ttssh2.osdn.jp/index.html.en) which will automatically renew its connection with the serial port when it connects and disconnects.  Otherwise, you will have to rely on lights on your alert pin or your modem to verify the processor is waking/sleeping properly.
-- There is a completely weird bug that causes the code to crash if using input pin 1 on the TI ADS1115 (used for the Campbell OBS3+, Apogee SQ212, and raw external voltages).  I have no idea at all why this happens.  Pins 0, 2, and 3 all work fine.  Just don't use pin 1.  This only seems to apply to the SAMD21 boards.
+- There is a completely weird bug that causes the communication with the modem to cease if using input pins 0 or 1 on the TI ADS1115 (used for the Campbell OBS3+, Apogee SQ212, and raw external voltages).  I have no idea at all why this happens.  Pins 2 and 3 work fine.  Just don't use pins 0 or 1.  This only seems to apply to the SAMD21 boards.
+- There are also some oddities with debugging on the SAMD21 where turning on some of the debugging code will cause the native USB to fail (and the board appear to be bricked).  Turn off the debugging and double-tap to reset and reprogram if this happens.
 ___
 
 #### AtMega2560 (Arduino Mega)
