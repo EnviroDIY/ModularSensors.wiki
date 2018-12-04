@@ -8,10 +8,10 @@ These functions attach a modem and set up the required registration token and sa
 
 Within the loop, these functions can then format and send out data:
 
-- **printSensorDataJSON(Stream \*stream)** - Prints a properly formatted EnviroDIY datqa portal JSON string to the selected Arduino stream.
-- **postDataEnviroDIY()** - Sends tdata to the EnviroDIY data portal.  Depends on the having a modem attached.  Returns an HTML response code or 504 if the send fails.
+- **printSensorDataJSON(Stream \*stream)** - Prints a properly formatted EnviroDIY data portal JSON string to the selected Arduino stream.
+- **postDataEnviroDIY()** - Sends data to the EnviroDIY data portal.  Depends on the having a modem attached.  Returns an HTML response code or 504 if the send fails.
 
 These new convenience functions also appear:
 
 - **beginAndSync()** -  Prepares the processor and all the sensors for action and attempts to connect to NIST to synchronize the real time clock.
-- **logDataAndSend()** - Logs data and sends results to the EnviroDIY/WikiWatershed data portal.  This must be the entire content of the loop function.  
+- **logDataAndSend()** - Logs data and sends results to the EnviroDIY/WikiWatershed data portal.  This must be the entire content of the loop function.
