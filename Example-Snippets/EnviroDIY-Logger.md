@@ -2,7 +2,7 @@
 
 ```cpp
 // Import Logger Module
-#include <LoggerEnviroDIY.h>
+#include <loggers/LoggerEnviroDIY.h>
 // Create a new logger instance
 LoggerEnviroDIY EnviroDIYLogger(loggerID, loggingIntervalMinutes, SDCardPin, mcuWakePin, inputArray);
 ```

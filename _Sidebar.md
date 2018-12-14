@@ -8,7 +8,6 @@
   - [Variable Array Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Variable-Array-Functions)
   - [Basic Logger Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Logger-Functions)
   - [Modem Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Modem-Functions)
-  - [EnviroDIY Logger Functions](https://github.com/EnviroDIY/ModularSensors/wiki/EnviroDIY-Logger-Functions)
 - Example Code Snippets
   - [Single Sensor](https://github.com/EnviroDIY/ModularSensors/wiki/Single-Sensor)
   - [Variable Array](https://github.com/EnviroDIY/ModularSensors/wiki/Variable-Array)
@@ -20,6 +19,9 @@
   - [Power Draw over Data Lines](https://github.com/EnviroDIY/ModularSensors/wiki/Parasitic-Power)
   - [Code Debugging](https://github.com/EnviroDIY/ModularSensors/wiki/Code-Debugging)
 - [Processor Compatibility](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Compatibility)
+- Supported Web Services
+  - [WikiWatershed/EnviroDIY Data Portal](https://github.com/EnviroDIY/ModularSensors/wiki/EnviroDIY-Logger-Functions)
+  - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
 - Supported Sensors
   - Modems
     - [Digi XBee's](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
