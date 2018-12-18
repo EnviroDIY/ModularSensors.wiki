@@ -1,14 +1,38 @@
 ## Basic Logger Functions
 
-Our main reason to unify the output from many sensors and variables is to easily log the data to an SD card and to send it to a live streaming data receiver, like the [MonitorMyWatershed/EnviroDIY data portal](http://data.envirodiy.org/).  There are several modules available to use with the sensors to log data and stream data:  LoggerBase, LoggerEnviroDIY, and LoggerModem.  The classes Logger (in LoggerBase) is a parent class for LoggerEnviroDIY (in LoggerEnviroDIY).  Both also contain an internal VariableArray object.  The Logger class has the abilities to communicate with a real time clock, to put the board into deep sleep between readings to conserver power, and to write the data from the sensors to a csv file on a connected SD card.  The LoggerEnviroDIY class can also have a LoggerModem attached, synchronize the time to NIST, and format and send data to the [EnviroDIY data portal](http://data.envirodiy.org/).  The LoggerModem module is essentially a wrapper for [TinyGSM](https://github.com/EnviroDIY/TinyGSM) which adds quick functions for turning modem on and off to save power and to synchronize the real-time clock with the [NIST Internet time service](https://www.nist.gov/pml/time-and-frequency-division/services/internet-time-service-its).
+Our main reason to unify the output from many sensors and variables is to easily log the data to an SD card and to send it to a live streaming data receiver, like the [MonitorMyWatershed/EnviroDIY data portal](http://data.envirodiy.org/).  There are several modules available to use with the sensors to log data and stream data:  LoggerBase, EnviroDIYSender, and LoggerModem.  The classes Logger (in LoggerBase) is a parent class for EnviroDIYSender (in EnviroDIYSender).  Both also contain an internal VariableArray object.  The Logger class has the abilities to communicate with a real time clock, to put the board into deep sleep between readings to conserver power, and to write the data from the sensors to a csv file on a connected SD card.  The EnviroDIYSender class can also have a LoggerModem attached, synchronize the time to NIST, and format and send data to the [EnviroDIY data portal](http://data.envirodiy.org/).  The LoggerModem module is essentially a wrapper for [TinyGSM](https://github.com/EnviroDIY/TinyGSM) which adds quick functions for turning modem on and off to save power and to synchronize the real-time clock with the [NIST Internet time service](https://www.nist.gov/pml/time-and-frequency-division/services/internet-time-service-its).
 
 ### Functions Available for a Logger Object:
 
 #### Setup and initialization functions:
 
 - **Logger(const char *loggerID, uint16_t loggingIntervalMinutes, int8_t SDCardPin, int8_t mcuWakePin, VariableArray *inputArray)** - The constructor; creates the logger object.  Note that the variableList[], and loggerID are pointers.  The SDCardPin is the pin of the chip select/slave select for the SPI connection to the SD card.
+- **getLoggerID()** - Returns a pointer to the loggerID.  This is the same value that is entered in the constructor.
+- **setSamplingFeatureUUID(const char \*samplingFeatureUUID)** - Sets the universally unique identifier (UUID or GUID) of the sampling feature.  Note that the input is a pointer to the samplingFeatureUUID.
+- **getSamplingFeatureUUID()** - Returns a pointer to the universally unique identifier (UUID or GUID) of the sampling feature.
 - **setAlertPin(int ledPin)** - Optionally sets a pin to put out an alert that a measurement is being logged.  This is intended to be a pin with a LED on it so you can see the light come on when a measurement is being taken.
 - **setTestingModePin(int buttonPin)** - Optionally sets a pin that is attached to a button or some other interrupt source to force the logger to enter sensor testing mode.
+
+#### Variable array information functions:
+
+These return information about the VariableArray attached to the logger
+
+- **getArrayVarCount()** - Returns the number of variables in the internal array.
+- **getParentSensorNameAtI(uint8_t position_i)** - Returns the name of the parent sensor, if applicable.
+- **getParentSensorNameAndLocationAtI(uint8_t position_i)** - Returns the name and location of the parent sensor, if applicable.
+- **getVarNameAtI(uint8_t position_i)** - Returns the variable's name using http://vocabulary.odm2.org/variablename/.
+- **getVarUnitAtI(uint8_t position_i)** - Returns the variable's unit using http://vocabulary.odm2.org/units/
+- **getVarCodeAtI(uint8_t position_i)** - Returns the custom code for the variable, if one is given, and a default if not.
+- **getVarUUIDAtI(uint8_t position_i)** - Returns the variable UUID, if one has been assigned.
+- **getValueStringAtI(uint8_t position_i)** - Returns the current value of the variable as a string with the correct number of significant figures.
+
+
+#### Modem related functions functions:
+
+- **attachModem(loggerModem &modem)** - Attaches a loggerModem to the logger, which the logger then can use to send data to the internet.  See [Modem and Internet Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Modem-Functions) for more information on how the modem must be set up before it is attached to the logger.  You must include an ampersand to tie in the already created modem!  If you do not attach a modem, you cannot send data to The EnviroDIY data portal!
+- **syncRTC()** - Takes advantage of the modem to synchronize the clock.  Returns true if successful.
+- **sendDataToRemotes()** - Calls all attached data-senders to send out the data.
+
 
 #### Timezone functions:
 
@@ -20,7 +44,7 @@ A note about timezones:  It is possible to create multiple logger objects in you
 
 #### Functions to access the clock in proper format and time zone:
 
-- **syncRTClock(uint32_t timestamp)** - This synchronizes the real time clock with the provided timestamp, which should be a unix timestamp _in UTC_.
+- **setRTClock(uint32_t timestamp)** - This synchronizes the real time clock with the provided timestamp, which should be a unix timestamp _in UTC_.
 - **getNowEpoch()** - This gets the current epoch time (unix timestamp - number of seconds since Jan 1, 1970) and corrects it for the specified logger time zone offset.
 - **formatDateTime_ISO8601(DateTime dt)** - Formats a DateTime object into an ISO8601 formatted Arduino String.
 - **formatDateTime_ISO8601(uint32_t unixTime)** - Formats a unix timestamp into an ISO8601 formatted Arduino String.

@@ -6,6 +6,8 @@ To set up logging, you must first include the appropriate logging module and cre
 // Import Logger Module
 #include <LoggerBase.h>
 // Create a new logger instance
+#include <LoggerBase.h>
+Logger dataLogger(LoggerID, loggingInterval, sdCardPin, wakePin, &varArray);
 Logger logger;
 ```
 
