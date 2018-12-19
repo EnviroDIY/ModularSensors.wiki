@@ -2,6 +2,8 @@
 
 Having a unified set of functions to access many sensors allows us to quickly poll through a list of sensors to get all results quickly.  To this end, "VariableArray.h" adds the class "VariableArray" with functions to use on an array of pointers to variable objects.
 
+In general, the order of the variables in the variable list or array should not matter.  The library attempts to minimize sensor on time as much as possible by requesting data from the each sensor as soon as it is able to report a result, regardless of its position in the array.  The only place the order of the variables will be reflected is in the order of the data columns in data saved by a logger or when sending data to ThingSpeak. 
+
 ### Functions Available for a VariableArray Object:
 - **VariableArray(int variableCount, Variable variableList[])** - This is the constructor; it creates the variable array object.  Note that the objects in the variable list must be pointers, not the variable objects themselves.  The pointers may be to calculated or measured variable objects.
 - **getVariableCount()** - Simply returns the number of variables.
