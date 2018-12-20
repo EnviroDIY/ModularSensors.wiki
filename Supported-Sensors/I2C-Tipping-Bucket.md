@@ -17,3 +17,22 @@ Variable *rainTips = new RainCounterI2C_Tips(&tip, "UUID", "customVarCode");  //
 Variable *rainDepth = new RainCounterI2C_Depth(&tip, "UUID", "customVarCode");  // rain depth in mm
 // Range, accuracy, and resolution depend on the actual tipping bucket module
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    External I2C Rain Tipping Bucket Counter
+// ==========================================================================
+#include <sensors/RainCounterI2C.h>
+const uint8_t RainCounterI2CAddress = 0x08;  // I2C Address for external tip counter
+const float depthPerTipEvent = 0.2;  // rain depth in mm per tip event
+// Create and return the Rain Counter sensor object
+RainCounterI2C tbi2c(RainCounterI2CAddress, depthPerTipEvent);
+
+```

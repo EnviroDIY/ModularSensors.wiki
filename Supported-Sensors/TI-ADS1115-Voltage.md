@@ -24,3 +24,25 @@ Variable *extVoltage = new ExternalVoltage_Volt(&extvolt, "UUID", "customVarCode
 //   1/gain = 3x: 0.2mV
 //   1/gain = 10x: 0.65 mV
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    External Voltage via TI ADS1115
+// ==========================================================================
+#include <sensors/ExternalVoltage.h>
+const int8_t VoltPower = 22;  // Pin to switch power on and off (-1 if unconnected)
+const int8_t VoltData = 0;  // The data pin ON THE ADS1115 (NOT the Arduino Pin Number)
+const float VoltGain = 10; // Default 1/gain for grove voltage divider is 10x
+const uint8_t Volt_ADS1115Address = 0x48;  // The I2C address of the ADS1115 ADC
+const uint8_t VoltReadsToAvg = 1; // Only read one sample
+// Create and return the External Voltage sensor object
+ExternalVoltage extvolt(VoltPower, VoltData, VoltGain, Volt_ADS1115Address, VoltReadsToAvg);
+
+```

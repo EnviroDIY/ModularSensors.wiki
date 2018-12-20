@@ -27,3 +27,23 @@ Variable *dhtHI = new AOSongDHT_HI(&dht, "UUID", "customVarCode");  // Calculate
 //  Accuracy is ±0.5°C for DHT22 and ± ±2°C for DHT11
 //  Range is -40°C to +80°C
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    AOSong DHT 11/21 (AM2301)/22 (AM2302) Digital Humidity and Temperature
+// ==========================================================================
+#include <sensors/AOSongDHT.h>
+const int8_t DHTPower = 22;  // Pin to switch power on and off (-1 if unconnected)
+const int8_t DHTPin = 10;  // DHT data pin
+DHTtype dhtType = DHT11;  // DHT type, either DHT11, DHT21, or DHT22
+// Create and return the AOSong DHT sensor object
+AOSongDHT dht(DHTPower, DHTPin, dhtType);
+
+```

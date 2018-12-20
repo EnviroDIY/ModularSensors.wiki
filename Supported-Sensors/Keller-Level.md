@@ -26,3 +26,41 @@ In addition to the constructors for the sensor and variable, you must remember t
 ```cpp
 modbusSerial.begin(9600);
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// Set up a serial port for modbus communication - in this case, using AltSoftSerial
+#include <AltSoftSerial.h>
+AltSoftSerial modbusSerial;
+
+// ==========================================================================
+//    Keller Acculevel High Accuracy Submersible Level Transmitter
+// ==========================================================================
+#include <sensors/KellerAcculevel.h>
+byte acculevelModbusAddress = 0x01;  // The modbus address of KellerAcculevel
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t acculevelNumberReadings = 5;  // The manufacturer recommends taking and averaging a few readings
+// Create and return the Keller Acculevel sensor object
+KellerAcculevel acculevel(acculevelModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, acculevelNumberReadings);
+
+// ==========================================================================
+//    Keller Nanolevel High Accuracy Submersible Level Transmitter
+// ==========================================================================
+#include <sensors/KellerNanolevel.h>
+byte nanolevelModbusAddress = 0x01;  // The modbus address of KellerNanolevel
+// const int8_t rs485AdapterPower = -1;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+// const int8_t modbusSensorPower = -1;  // Pin to switch sensor power on and off (-1 if unconnected)
+// const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t nanolevelNumberReadings = 3;  // The manufacturer recommends taking and averaging a few readings
+// Create and return the Keller Nanolevel sensor object
+KellerNanolevel nanolevel(nanolevelModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, nanolevelNumberReadings);
+
+```

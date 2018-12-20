@@ -31,3 +31,24 @@ Variable *bme280Alt = new BoschBME280_Altitude(&bme280, "UUID", "customVarCode")
 //  Resolution is 1m
 //  Accuracy depends on geographic location
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    Bosch BME280 Environmental Sensor (Temperature, Humidity, Pressure)
+// ==========================================================================
+#include <sensors/BoschBME280.h>
+uint8_t BMEi2c_addr = 0x76;
+// The BME280 can be addressed either as 0x77 (Adafruit default) or 0x76 (Grove default)
+// Either can be physically mofidied for the other address
+// const int8_t I2CPower = 22;  // Pin to switch power on and off (-1 if unconnected)
+// Create and return the Bosch BME280 sensor object
+BoschBME280 bme280(I2CPower, BMEi2c_addr);
+
+```

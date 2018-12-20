@@ -41,3 +41,36 @@ Variable *obs3highVotage = new CampbellOBS3_Voltage(&osb3high, "UUID", "customLo
 //    12-bit ADC
 //        Turbidity: 0.06/0.2 NTU; 0.1/0.5 NTU; 0.2/1.0 NTU
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    CAMPBELL OBS 3 / OBS 3+ Analog Turbidity Sensor
+// ==========================================================================
+#include <sensors/CampbellOBS3.h>
+const int8_t OBS3Power = 22;  // Pin to switch power on and off (-1 if unconnected)
+const uint8_t OBS3numberReadings = 10;
+const uint8_t OBS3_ADS1115Address = 0x48;  // The I2C address of the ADS1115 ADC
+// Campbell OBS 3+ Low Range calibration in Volts
+const int8_t OBSLowPin = 0;  // The low voltage analog pin ON THE ADS1115 (NOT the Arduino Pin Number)
+const float OBSLow_A = 4.0749E+00;  // The "A" value (X^2) from the low range calibration
+const float OBSLow_B = 9.1011E+01;  // The "B" value (X) from the low range calibration
+const float OBSLow_C = -3.9570E-01;  // The "C" value from the low range calibration
+// Create and return the Campbell OBS3+ LOW RANGE sensor object
+CampbellOBS3 osb3low(OBS3Power, OBSLowPin, OBSLow_A, OBSLow_B, OBSLow_C, OBS3_ADS1115Address, OBS3numberReadings);
+// Campbell OBS 3+ High Range calibration in Volts
+const int8_t OBSHighPin = 1;  // The high voltage analog pin ON THE ADS1115 (NOT the Arduino Pin Number)
+const float OBSHigh_A = 5.2996E+01;  // The "A" value (X^2) from the high range calibration
+const float OBSHigh_B = 3.7828E+02;  // The "B" value (X) from the high range calibration
+const float OBSHigh_C = -1.3927E+00;  // The "C" value from the high range calibration
+// Create and return the Campbell OBS3+ HIGH RANGE sensor object
+CampbellOBS3 osb3high(OBS3Power, OBSHighPin, OBSHigh_A, OBSHigh_B, OBSHigh_C, OBS3_ADS1115Address, OBS3numberReadings);
+
+
+```

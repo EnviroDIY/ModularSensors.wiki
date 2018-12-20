@@ -227,3 +227,120 @@ In addition to the constructors for the sensor and variable, you must remember t
 ```cpp
 modbusSerial.begin(9600);
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// Set up a serial port for modbus communication - in this case, using AltSoftSerial
+#include <AltSoftSerial.h>
+AltSoftSerial modbusSerial;
+
+// ==========================================================================
+//    Yosemitech Y504 Dissolved Oxygen Sensor
+// ==========================================================================
+#include <sensors/YosemitechY504.h>
+byte y504ModbusAddress = 0x04;  // The modbus address of the Y504
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y504NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Yosemitech Y504 dissolved oxygen sensor object
+YosemitechY504 y504(y504ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y504NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y510 Turbidity Sensor
+// ==========================================================================
+#include <sensors/YosemitechY510.h>
+byte y510ModbusAddress = 0x0B;  // The modbus address of the Y510
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y510NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Y510-B Turbidity sensor object
+YosemitechY510 y510(y510ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y510NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y511 Turbidity Sensor with Wiper
+// ==========================================================================
+#include <sensors/YosemitechY511.h>
+byte y511ModbusAddress = 0x1A;  // The modbus address of the Y511
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y511NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Y511-A Turbidity sensor object
+YosemitechY511 y511(y511ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y511NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y514 Chlorophyll Sensor
+// ==========================================================================
+#include <sensors/YosemitechY514.h>
+byte y514ModbusAddress = 0x14;  // The modbus address of the Y514
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y514NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Y514 chlorophyll sensor object
+YosemitechY514 y514(y514ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y514NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y520 Conductivity Sensor
+// ==========================================================================
+#include <sensors/YosemitechY520.h>
+byte y520ModbusAddress = 0x20;  // The modbus address of the Y520
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y520NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Y520 conductivity sensor object
+YosemitechY520 y520(y520ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y520NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y532 pH
+// ==========================================================================
+#include <sensors/YosemitechY532.h>
+byte y532ModbusAddress = 0x32;  // The modbus address of the Y532
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y532NumberReadings = 1;  // The manufacturer actually doesn't mention averaging for this one
+// Create and return the Yosemitech Y532 pH sensor object
+YosemitechY532 y532(y532ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y532NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y550 COD Sensor with Wiper
+// ==========================================================================
+#include <sensors/YosemitechY550.h>
+byte y550ModbusAddress = 0x50;  // The modbus address of the Y550
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y550NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Y550 conductivity sensor object
+YosemitechY550 y550(y550ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y550NumberReadings);
+
+
+// ==========================================================================
+//    Yosemitech Y4000 Multiparameter Sonde (DOmgL, Turbidity, Cond, pH, Temp, ORP, Chlorophyll, BGA)
+// ==========================================================================
+#include <sensors/YosemitechY4000.h>
+byte y4000ModbusAddress = 0x05;  // The modbus address of the Y4000
+const int8_t rs485AdapterPower = 22;  // Pin to switch RS485 adapter power on and off (-1 if unconnected)
+const int8_t modbusSensorPower = A3;  // Pin to switch sensor power on and off (-1 if unconnected)
+const int8_t max485EnablePin = -1;  // Pin connected to the RE/DE on the 485 chip (-1 if unconnected)
+const uint8_t y4000NumberReadings = 5;  // The manufacturer recommends averaging 10 readings, but we take 5 to minimize power consumption
+// Create and return the Yosemitech Y4000 multi-parameter sensor object
+YosemitechY4000 y4000(y4000ModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, y4000NumberReadings);
+
+```

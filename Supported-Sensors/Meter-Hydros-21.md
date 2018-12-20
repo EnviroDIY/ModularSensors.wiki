@@ -1,6 +1,6 @@
 ## [Meter Environmental Hydros 21](https://www.metergroup.com/environment/products/hydros-21-water-level-monitoring/) 3-in-1 Water Level Sensor (Electrical Conductivity, Temperature, and Depth Sensor)
 
-The Meter Environmental Hydros 21 communicates with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  It requires a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.  
+The Meter Environmental Hydros 21 communicates with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  It requires a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.
 
 NOTE:  Meter Environmental was formerly known as Decagon Devices and sold this sensor as the CTD-5 or  CTD-10.
 
@@ -32,4 +32,25 @@ Variable *ctdDepth = new DecagonCTD_Depth(&ctd, "UUID", "customVarCode");  // Wa
 //  Resolution is 2 mm
 //  Accuracy is ±0.05% of full scale
 //  Range is 0 to 5 m or 0 to 10 m, depending on model
+```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    Decagon CTD Conductivity, Temperature, and Depth Sensor
+// ==========================================================================
+#include <sensors/DecagonCTD.h>
+const char *CTDSDI12address = "1";  // The SDI-12 Address of the CTD
+const uint8_t CTDnumberReadings = 6;  // The number of readings to average
+const int8_t SDI12Data = 7;  // The pin the CTD is attached to
+const int8_t SDI12Power = 22;  // Pin to switch power on and off (-1 if unconnected)
+// Create and return the Decagon CTD sensor object
+DecagonCTD ctd(*CTDSDI12address, SDI12Power, SDI12Data, CTDnumberReadings);
+
 ```

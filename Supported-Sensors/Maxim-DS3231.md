@@ -19,3 +19,19 @@ MaximDS3231_Temp(&ds3231, "UUID", "customVarCode");  // Temperature in °C
 //  Accuracy is ±3°C
 //  Range is 0°C to +70°C
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+// ==========================================================================
+//    Maxim DS3231 RTC (Real Time Clock)
+// ==========================================================================
+#include <sensors/MaximDS3231.h>
+// Create and return the DS3231 sensor object
+MaximDS3231 ds3231(1);
+
+```

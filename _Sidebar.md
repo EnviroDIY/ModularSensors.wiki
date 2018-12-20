@@ -38,6 +38,7 @@
   - [Meter Hydros 21](https://github.com/EnviroDIY/ModularSensors/wiki/Meter-Hydros-21)
   - [Decagon ES-2](https://github.com/EnviroDIY/ModularSensors/wiki/Decagon-ES2)
   - [I2C Tipping Bucket](https://github.com/EnviroDIY/ModularSensors/wiki/I2C-Tipping-Bucket)
+  - [TI INA219](https://github.com/EnviroDIY/ModularSensors/wiki/TI-INA219)
   - [TI ADS1115 Voltage](https://github.com/EnviroDIY/ModularSensors/wiki/TI-ADS1115-Voltage)
   - [Freescale MPL115A2](https://github.com/EnviroDIY/ModularSensors/wiki/Freescale-MPL115A2)
   - [Keller Level Transmitters](https://github.com/EnviroDIY/ModularSensors/wiki/Keller-Level)

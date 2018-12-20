@@ -18,3 +18,23 @@ Variable *sq212PAR = new ApogeeSQ212_PAR(&SQ212, "UUID", "customVarCode");  // P
 //  Accuracy is ± 0.5%
 //  Range is 0 to 2500 µmol m-2 s-1
 ```
+
+
+
+### Pastable Code
+
+Copy and paste this into your program above the setup function:
+
+```cpp
+
+// ==========================================================================
+//    Apogee SQ-212 Photosynthetically Active Radiation (PAR) Sensor
+// ==========================================================================
+#include <sensors/ApogeeSQ212.h>
+const int8_t SQ212Power = 22;  // Pin to switch power on and off (-1 if unconnected)
+const int8_t SQ212Data = 2;  // The data pin ON THE ADS1115 (NOT the Arduino Pin Number)
+const uint8_t SQ212_ADS1115Address = 0x48;  // The I2C address of the ADS1115 ADC
+// Create and return the Apogee SQ212 sensor object
+ApogeeSQ212 SQ212(SQ212Power, SQ212Data);
+
+```
