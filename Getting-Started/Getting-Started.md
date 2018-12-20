@@ -28,7 +28,7 @@ The set-up in for your logger program PlatformIO is pretty simple:
     - It is important that your configuration has the lib_ldf_mode and build flags set as show below.  Without this, the library won't compile.
 
 ```ini
-lib_deps = EnviroDIY_ModularSensors@=0.19.0
+lib_deps = EnviroDIY_ModularSensors@=0.19.1
 lib_ldf_mode = deep+
 build_flags = -DSDI12_EXTERNAL_PCINT
 ```

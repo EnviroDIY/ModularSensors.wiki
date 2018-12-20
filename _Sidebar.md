@@ -9,6 +9,7 @@
   - [Basic Logger Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Logger-Functions)
   - [Modem Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Modem-Functions)
   - [Data Sending](https://github.com/EnviroDIY/ModularSensors/wiki/Data-Senders)
+  - [Tips for Developers](https://github.com/EnviroDIY/ModularSensors/wiki/Developer-Setup)
 - Example Code Snippets
   - [Single Sensor](https://github.com/EnviroDIY/ModularSensors/wiki/Single-Sensor)
   - [Variable Array](https://github.com/EnviroDIY/ModularSensors/wiki/Variable-Array)
