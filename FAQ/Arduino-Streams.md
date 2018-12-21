@@ -41,7 +41,7 @@ Additionally, for the EnviroDIY modified version of SoftwareSerial, (or NeoSWSer
 enableInterrupt(rx_pin, SoftwareSerial_ExtInts::handle_interrupt, CHANGE);
 ```
 
-Example code for creating more serial ports on an Adafruit feather M0 using the SERCOMs is avaiale here:  https://github.com/EnviroDIY/ModularSensors/wiki/SAMD21-SERCOMs
+Example code for creating more serial ports on an Adafruit feather M0 using the SERCOMs is available here:  https://github.com/EnviroDIY/ModularSensors/wiki/SAMD21-SERCOMs and further examples in this wiki here:  https://github.com/EnviroDIY/ModularSensors/wiki/SAMD21-SERCOMs
 
 Here are some helpful links for more information about the number of serial ports available on some of the different Arduino-style boards:
 

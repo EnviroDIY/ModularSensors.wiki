@@ -2,14 +2,14 @@
 
 ```cpp
 // Import Logger Module
-#include <senders/EnviroDIYSender.h>
+#include <publishers/EnviroDIYPublisher.h>
 // Create a new logger instance
 #include <LoggerBase.h>
 Logger dataLogger(LoggerID, loggingInterval, sdCardPin, wakePin, &varArray);
 
-// Create a data-sender for the EnviroDIY/WikiWatershed POST endpoint
-#include <senders/DreamHostSender.h>
-EnviroDIYSender EnviroDIYPOST(dataLogger);
+// Create a data publisher for the EnviroDIY/WikiWatershed POST endpoint
+#include <publishers/DreamHostPublisher.h>
+EnviroDIYPublisher EnviroDIYPOST(dataLogger);
 ```
 
 _Within the setup function_, you must then set the logger time zones and attach informational pins.  For the EnviroDIY logger, you must also set up the communication.:

@@ -1,11 +1,11 @@
-## Function for a EnviroDIYSender Object
+## Function for a EnviroDIYPublisher Object
 
 Data is sent to the WikiWatershed Data Portal via a POST request to the HTTP/REST endpoint.
 
 
-The EnviroDIY sender object can be set up completely with the constructor:
+The EnviroDIY publisher object can be set up completely with the constructor:
 
-**EnviroDIYSender(Logger& baseLogger, const char \*registrationToken, const char \*samplingFeatureUUID, uint8_t sendEveryX = 1, uint8_t sendOffset = 0)**
+**EnviroDIYPublisher(Logger& baseLogger, const char \*registrationToken, const char \*samplingFeatureUUID, uint8_t sendEveryX = 1, uint8_t sendOffset = 0)**
 - NOTE:  The fourth and fifth arguments are currently unused.
 
 Other new functions related to the WikiWatershed/EnviroDIY Portal:

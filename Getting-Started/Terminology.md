@@ -22,9 +22,9 @@ A modem is a device that can be controlled by a logger to send out data directly
 A logger is a device that can control all functions of the modem sensors and that are attached to it and save the values of all variables measured by those sensors to an attached SD card.  In this library, all loggers are Arduino-style small processor circuit boards.  The list of functions available for a logger is here:  https://github.com/EnviroDIY/ModularSensors/wiki/Logger-Functions
 
 
-### DataSender
+### DataPublisher
 
-A dataSender is a abstract concept.  It is something that "watches" the logger for new data and correctly formats and sends that data to some online web service.  The list of functions available to a dataSender is available here:  https://github.com/EnviroDIY/ModularSensors/wiki/Data-Senders
+A dataPublisher is a abstract concept.  It is something that "watches" the logger for new data and correctly formats and sends that data to some online web service.  The list of functions available to a dataPublisher is available here:  https://github.com/EnviroDIY/ModularSensors/wiki/Data-Publishers
 
 
 ## Library structure
@@ -41,4 +41,4 @@ The "VariableArray" class contained in "VariableArray.h" defines the logic for i
 
 The "Logger" class defines functions for sleeping the processor and writing to an SD card.
 
-The dataSender again act as observers of the logger.
+The dataPublisher again act as observers of the logger.

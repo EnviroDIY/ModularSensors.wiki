@@ -25,7 +25,7 @@ Fully supported
     - On an Adafruit Feather M0 only "Serial1" is configured, "Serial" will go to the native USB port.
 - Most variants have one SPI port configured by default (likely pins 22 (MISO), 23 (MOSI), and 24 (SCK)).  Chip select/slave select and card detect pins vary by board.
 - Most variants have one I2C (Wire) interface configured by default (likely pins 20 (SDA) and 21 (SCL)).
-- There are up to _6_ total "sercom" ports hard which can be configured for either hardware serial, SPI, or I2C (wire) communication on this processor.  See https://learn.adafruit.com/using-atsamd21-sercom-to-add-more-spi-i2c-serial-ports/overview for more instructions on how to configure these ports, if you need them.
+- There are up to _6_ total "sercom" ports hard which can be configured for either hardware serial, SPI, or I2C (wire) communication on this processor.  See https://learn.adafruit.com/using-atsamd21-sercom-to-add-more-spi-i2c-serial-ports/overview for more instructions on how to configure these ports, if you need them.  There are also examples for an Adafruit feather here:  https://github.com/EnviroDIY/ModularSensors/wiki/SAMD21-SERCOMs
 - AltSoftSerial is not supported on the AtSAMD21.
 - SoftwareSerial_ExtInts is not supported on the AtSAMD21.
 - NeoSWSerial is not supported at all on the AtSAMD21.

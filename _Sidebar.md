@@ -1,3 +1,4 @@
+- [Home](https://github.com/EnviroDIY/ModularSensors/wiki/Home)
 - [Getting Started](https://github.com/EnviroDIY/ModularSensors/wiki/Getting-Started)
   - [Terminology](https://github.com/EnviroDIY/ModularSensors/wiki/Terminology)
   - [Physical Dependencies](https://github.com/EnviroDIY/ModularSensors/wiki/Physical-Dependencies)
@@ -8,7 +9,7 @@
   - [Variable Array Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Variable-Array-Functions)
   - [Basic Logger Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Logger-Functions)
   - [Modem Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Modem-Functions)
-  - [Data Sending](https://github.com/EnviroDIY/ModularSensors/wiki/Data-Senders)
+  - [Data Sending](https://github.com/EnviroDIY/ModularSensors/wiki/Data-Publishers)
   - [Tips for Developers](https://github.com/EnviroDIY/ModularSensors/wiki/Developer-Setup)
 - Example Code Snippets
   - [Single Sensor](https://github.com/EnviroDIY/ModularSensors/wiki/Single-Sensor)

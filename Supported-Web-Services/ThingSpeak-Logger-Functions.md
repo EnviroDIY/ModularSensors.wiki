@@ -1,10 +1,10 @@
-## Function for a ThingSpeakSender Object
+## Function for a ThingSpeakPublisher Object
 
 Data is sent to ThingSpeak via their MQTT endpoint.
 
-The ThingSpeak sender object can be set up completely with the constructor:
+The ThingSpeak publisher object can be set up completely with the constructor:
 
-**EnviroDIYSender(Logger& baseLogger, const char \*thingSpeakMQTTKey, const char \*thingSpeakChannelID, const char \*thingSpeakChannelKey, uint8_t sendEveryX = 1, uint8_t sendOffset = 0)**
+**EnviroDIYPublisher(Logger& baseLogger, const char \*thingSpeakMQTTKey, const char \*thingSpeakChannelID, const char \*thingSpeakChannelKey, uint8_t sendEveryX = 1, uint8_t sendOffset = 0)**
 - NOTE:  The sixth and fifth arguments are currently unused.
 
 Other new functions related to ThingSpeak:
