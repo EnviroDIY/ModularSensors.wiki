@@ -51,7 +51,7 @@ The examples currently available are:
     - This calls the same group of sensors again and sends the data to the EnviroDIY/WikiWatershed Data Portal in addition to logging it to an SD card.
 - [logging_to_EnviroDIY_Zero](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_EnviroDIY_Zero)
     - Identical to logging_to_EnviroDIY, but written for an Adafruit Feather M0 (SAMD21) processor.
-- [logging_to_EnviroDIY_Zero](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_ThingSpeak)
+- [logging_to_ThingSpeak](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_ThingSpeak)
     This sends data to ThingSpeak instead of the WikiWatershed Data Portal.
 - [DWRI_CitSci](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/)
     - This is examples uses the sensors and equipment standard groups participating in the DWRI Citizen Science project with the Stroud Water Research Center..
