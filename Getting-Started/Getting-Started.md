@@ -48,17 +48,17 @@ The examples currently available are:
 - [simple_logging](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/simple_logging)
     - This calls the same group of sensors as in multisensor_print but now records the data to a SD card instead of simply printing it to the serial port.
 - [logging_to_EnviroDIY](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_EnviroDIY)
-    - This calls the same group of sensors again and sends the data to the EnviroDIY/WikiWatershed Data Portal in addition to logging it to an SD card.
+    - This uses a Digi XBee to send data to the EnviroDIY/WikiWatershed Data Portal in addition to logging it to an SD card.
 - [logging_to_EnviroDIY_Zero](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_EnviroDIY_Zero)
-    - Identical to logging_to_EnviroDIY, but written for an Adafruit Feather M0 (SAMD21) processor.
+    - Identical to logging_to_EnviroDIY, but written for an Samd21 processor such as the Sodaq Autonomo or Adafruit Feather M0.
 - [logging_to_ThingSpeak](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_ThingSpeak)
-    This sends data to ThingSpeak instead of the WikiWatershed Data Portal.
+    This uses an ESP8266 to send data to ThingSpeak.
 - [DWRI_CitSci](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/)
-    - This is examples uses the sensors and equipment standard groups participating in the DWRI Citizen Science project with the Stroud Water Research Center..
+    - This example uses the sensors and equipment standard groups participating in the DWRI Citizen Science project with the Stroud Water Research Center. It includes a Meter Hydros 21 (formerly know as a Decagon CTD), a Campbell OBS3+, and a Sodaq GPRSBee for communication. 
 - [DWRI_NoCellular](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/DWRI_NoCellular)
-    - This is uses just the sensors and equipment standard to the DWRI Citizen Science grant for circumstances where there is no cellular signal.
+    - This also uses the sensors and equipment standard to the DWRI Citizen Science grant but omits the modem for circumstances where there is no cellular signal.
 - [baro_rho_correction](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/baro_rho_correction)
-    - This example demonstrates how to work with calculated variables and calculates water depth by correcting the total pressure measured by a MeaSpec MS5803 with the atmospheric pressure measured by a Bosch BME280 environmental sensor and the temperature measured by a Maxim DS18 temperature probe.
+    - This example demonstrates how to work with calculated variables and calculates water depth by correcting the total pressure measured by a Measurement Specialties MS5803 with the atmospheric pressure measured by a Bosch BME280 environmental sensor and the temperature measured by a Maxim DS18 temperature probe.
 - [double_logger](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/double_logger)
     - This is a more complicated example using two different logger instances to log data at two different intervals, in this case, an AM3215 logging every minute, while checking the battery voltage only every 5 minutes.  This showcases both how to use two different logging instances and how to use some of the functions to set up your own logging loop rather than using the logData() function.
 - [data_saving](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/)
