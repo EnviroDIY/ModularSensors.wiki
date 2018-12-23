@@ -7,11 +7,11 @@ Note: These instructions pertain almost entirely to using this specific library.
 Before you can use this library, you'll need to install it and all of its [dependencies](https://github.com/EnviroDIY/ModularSensors/wiki/Library-Dependencies).  Because this library has a large number of dependencies, I _very, **very** strongly_ suggest using [PlatformIO](https://platformio.org/) on either [VSCode](https://code.visualstudio.com/) or [Atom](https://atom.io/) in place of the Arduino IDE. If you use PlatformIO, the library will automatically be installed when you list it in you dependencies in your platformio.ini file. If you must use the Arduino IDE, this library and all is dependencies can be downloaded in one large zip file [here](https://github.com/EnviroDIY/Libraries/blob/master/libraries.zip?raw=true). 
 
 
-#### Setting your logger clock:
+### Setting your logger clock:
 
 Most of this library's functionality depends on having a working DS3231 real time clock attached to your Arduino, so the first thing you need to do is get the time right.  For the rank beginners out there; I feel your pain.  When I first started with an Arduino, the step of setting the clock took me _**three days**_ to figure out.  (Yes, three days.  Yes, I was that lost!  My background is *not* in programming or engineering.)  After that experience, nearly the first program I decided was needed was an easier way to synchronize the clock. In fact, almost all of the example programs in this library that use a modern to connect to the internet will attempt to check the clock at start up. But, for safety, I suggest you set the clock separately. 
 
-NOTE:  These steps are only for AVR boards, for those of you using a SAMD board, hopefully I'll get something written up soon.
+NOTE:  These steps are only for AVR boards, for those of you using a SAMD board, the on-board processor RTC is used instead of the DS3231.
 
 - Attach the DS3231 to your main board - they'll talk over I2C.  If you're using a Mayfly, the DS3231 is built into the board and you don't need to do anything.
 - Put a coin battery in the supplemental power slot for the Ds3231 (or you'll lose the time as soon as you unplug). The Mayfly has this battery shot right next to the clock chip. Every other DS3231 breakout I've seen has a similar way to power the chip.
@@ -43,7 +43,7 @@ build_flags = -DSDI12_EXTERNAL_PCINT
 
 ### Modifying the examples:
 
-There are a number of examples in the [examples](https://github.com/EnviroDIY/ModularSensors/tree/master/examples) folder for different logger functionalities.  Most of the examples are set up with only a few sensors, but there are example chunks of code in the documentation for each sensor that you can copy and paste into your program to include that sensor.  You can add as many sensor chunks as you need for your sensor station.  Then make sure you create or reference all of the variables for that sensors in your variable array.
+There are a number of examples in the [examples](https://github.com/EnviroDIY/ModularSensors/tree/master/examples) folder for different logger functionalities.  Most of the examples are set up with only a few sensors, but there are example chunks of code in the documentation for each sensor that you can copy and paste into your program to include that sensor.  You can add as many sensor chunks as you need for your sensor station. The setup for the modem is generally much more complicated than for any of the other sensors, but again, there are chunks out code to copy and modify on the wiki for each supported modem.  The pin numbers in all of the example code are simply the ones I've used as I've attached sensors to the Mayfly on my desk for testing.  There's no reason you need to use the same set up. Do make sure you create or reference all of the variables for your sensors in your variable array.
 
 The examples currently available are:
 - [single_sensor](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/single_sensor)
