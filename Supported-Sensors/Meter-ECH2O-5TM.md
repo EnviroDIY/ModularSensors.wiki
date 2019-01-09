@@ -31,23 +31,3 @@ Variable *fivetmVWC = new Decagon5TM_Temp(&fivetm, "UUID", "customVarCode");  //
 //  Accuracy is ± 1°C
 //  Range is - 40°C to + 50°C
 ```
-
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-// ==========================================================================
-//    Decagon 5TM Soil Moisture Sensor
-// ==========================================================================
-#include <sensors/Decagon5TM.h>
-const char *TMSDI12address = "2";  // The SDI-12 Address of the 5-TM
-const int8_t SDI12Data = 7;  // The pin the 5TM is attached to
-const int8_t SDI12Power = 22;  // Pin to switch power on and off (-1 if unconnected)
-// Create and return the Decagon 5TM sensor object
-Decagon5TM fivetm(*TMSDI12address, SDI12Power, SDI12Data);
-
-```

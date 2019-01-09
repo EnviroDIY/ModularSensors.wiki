@@ -28,24 +28,3 @@ Variable *ms5803Temp = new MeaSpecMS5803_Temp(&ms5803, "UUID", "customVarCode");
 //   Accuracy is ±0.8°C
 //   Range is -40°C to +85°C
 ```
-
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-// ==========================================================================
-//    MeaSpecMS5803 (Pressure, Temperature)
-// ==========================================================================
-#include <sensors/MeaSpecMS5803.h>
-const int8_t I2CPower = 22;  // Pin to switch power on and off (-1 if unconnected)
-const uint8_t MS5803i2c_addr = 0x76;  // The MS5803 can be addressed either as 0x76 or 0x77
-const int16_t MS5803maxPressure = 14;  // The maximum pressure measurable by the specific MS5803 model
-const uint8_t MS5803ReadingsToAvg = 1;
-// Create and return the MeaSpec MS5803 pressure and temperature sensor object
-MeaSpecMS5803 ms5803(I2CPower, MS5803i2c_addr, MS5803maxPressure, MS5803ReadingsToAvg);
-
-```

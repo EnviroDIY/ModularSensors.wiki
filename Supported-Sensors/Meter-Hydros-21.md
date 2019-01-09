@@ -33,24 +33,3 @@ Variable *ctdDepth = new DecagonCTD_Depth(&ctd, "UUID", "customVarCode");  // Wa
 //  Accuracy is ±0.05% of full scale
 //  Range is 0 to 5 m or 0 to 10 m, depending on model
 ```
-
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-// ==========================================================================
-//    Decagon CTD Conductivity, Temperature, and Depth Sensor
-// ==========================================================================
-#include <sensors/DecagonCTD.h>
-const char *CTDSDI12address = "1";  // The SDI-12 Address of the CTD
-const uint8_t CTDnumberReadings = 6;  // The number of readings to average
-const int8_t SDI12Data = 7;  // The pin the CTD is attached to
-const int8_t SDI12Power = 22;  // Pin to switch power on and off (-1 if unconnected)
-// Create and return the Decagon CTD sensor object
-DecagonCTD ctd(*CTDSDI12address, SDI12Power, SDI12Data, CTDnumberReadings);
-
-```

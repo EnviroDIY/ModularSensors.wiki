@@ -10,15 +10,15 @@ Before setting up the TinyGSM modem, use a pre-processor define statement to sel
 - ```#define TINY_GSM_MODEM_SIM808``` - for a SIMCom SIM808 Quad-band GSM/GPRS/GPS module
 - ```#define TINY_GSM_MODEM_SIM868``` - for a SIMCom SIM868 Quad-Band GSM/GPRS/GNSS module
 - ```#define TINY_GSM_MODEM_UBLOX``` - for most u-blox cellular modems (LEON-G100, LISA-U2xx, SARA-G3xx, SARA-U2xx, TOBY-L2xx, LARA-R2xx, MPCI-L2xx, or a Digi 3G or LTE-M XBee running in bypass mode)
-- ```#define TINY_GSM_MODEM_M95``` - for an Quectel M95 Quad-band GSM/GPRS module
-- ```#define TINY_GSM_MODEM_BG96``` - for an Quectel BG96 LTE Cat M1/Cat NB1/EGPRS module
-- ```#define TINY_GSM_MODEM_A6``` - for an AI-Thinker A6 GSM/GPRS module
+- ```#define TINY_GSM_MODEM_M95``` - for an [Quectel M95](https://www.quectel.com/product/m95.htm) Quad-band GSM/GPRS module
+- ```#define TINY_GSM_MODEM_BG96``` - for an [Quectel BG96](https://www.quectel.com/product/bg96.htm) LTE Cat M1/Cat NB1/EGPRS module
+- ```#define TINY_GSM_MODEM_A6``` - for an [AI-Thinker A6](http://wiki.ai-thinker.com/gprs) GSM/GPRS module
 - ```#define TINY_GSM_MODEM_A7``` - for an AI-Thinker A7 GSM/GPRS module
-- ```#define TINY_GSM_MODEM_M590``` - for a Neoway M590GSM/GPRS module
-- ```#define TINY_GSM_MODEM_MC60``` - for a Quectel MC60 quad-band full-featured GSM/GPRS module
-- ```#define TINY_GSM_MODEM_MC60E``` - for a Quectel MC60E quad-band full-featured GSM/GPRS/GNSS module
-- ```#define TINY_GSM_MODEM_ESP8266``` - for an ESP8266 WiFi module using the _default AT command firmware_
-- ```#define TINY_GSM_MODEM_XBEE``` - for Digi brand WiFi or Cellular XBee's running in transparent (default) mode
+- ```#define TINY_GSM_MODEM_M590``` - for a [Neoway](http://www.neoway.com/) M590 GSM/GPRS module
+- ```#define TINY_GSM_MODEM_MC60``` - for a [Quectel MC60](https://www.quectel.com/product/mc60.htm) quad-band full-featured GSM/GPRS module
+- ```#define TINY_GSM_MODEM_MC60E``` - for a [Quectel MC60E](https://www.quectel.com/product/mc60E.htm) quad-band full-featured GSM/GPRS/GNSS module with Bluetooth
+- ```#define TINY_GSM_MODEM_ESP8266``` - for an [Espressif ESP8266](https://www.espressif.com/en/products/hardware/esp8266ex/overview) WiFi module using the _default AT command firmware_
+- ```#define TINY_GSM_MODEM_XBEE``` - for Digi brand WiFi or Cellular [XBee](https://www.digi.com/products/tag/xbee)'s running in transparent (default) mode
 
 _Below_ the modem definition, include TinyGSM.  Then set up a serial port and create a TinyGSM modem and client.  Please see the section "[Notes on Arduino Streams and Software Serial](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)" for more information about what streams can be used along with this library.  _Remember to begin the serial port in the "setup" function._
 ```cpp
@@ -26,14 +26,14 @@ _Below_ the modem definition, include TinyGSM.  Then set up a serial port and cr
 // This include must be included below the define of the modem name!
 #include <TinyGsmClient.h>
 
- // Set the serial port for the modem - software serial can also be used.
-HardwareSerial &ModemSerial = Serial1;
+// Create a reference to the serial port for the modem
+HardwareSerial &modemSerial = Serial1;  // Use hardware serial if possible
 
 // Create a variable for the modem baud rate - this will be used in the begin function for the port
 const long ModemBaud = 9600;
 
 // Create a new TinyGSM modem to run on that serial port and return a pointer to it
-TinyGsm *tinyModem = new TinyGsm(ModemSerial);
+TinyGsm *tinyModem = new TinyGsm(modemSerial);
 
 // Create a new TCP client on that modem and return a pointer to it
 TinyGsmClient *tinyClient = new TinyGsmClient(*tinyModem);

@@ -6,20 +6,20 @@ The main constructor for the sensor object is:
 
 ```cpp
 #include <sensors/ProcessorStats.h>
-// Create and return the processor "sensor"
-ProcessorStats mayfly(MFVersion);
+// Create and return the main processor chip "sensor" - for general metadata
+ProcessorStats mcuBoard(mcuBoardVersion);
 ```
 
 The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the battery voltage and free RAM variable objects for the processor and return variable-type pointers to them
-Variable *mayflyBatt = new ProcessorStats_Batt(&mayfly, "UUID", "customVarCode");  // Current battery voltage in volts
+Variable *mcuBoardBatt = new ProcessorStats_Batt(&mcuBoard, "UUID", "customVarCode");  // Current battery voltage in volts
 //  Resolution is 0.005V (10 bit ADC)
 //  Range is 0 to 5 V
-Variable *mayflyRAM = new ProcessorStats_FreeRam(&mayfly, "UUID", "customVarCode");  // Amount of free RAM in bits
+Variable *mcuBoardAvailableRAM = new ProcessorStats_FreeRam(&mcuBoard, "UUID", "customVarCode");  // Amount of free RAM in bits
 //  Resolution is 1 bit
 //  Accuracy is 1 bit
 //  Range is 0 to full RAM available on processor
-Variable *mayflySampNo = new ProcessorStats_SampleNumber(&mayfly, "UUID", "customVarCode");  // Number of samples taken
+Variable *mcuBoardSampNo = new ProcessorStats_SampleNumber(&mcuBoard, "UUID", "customVarCode");  // Number of samples taken
 ```

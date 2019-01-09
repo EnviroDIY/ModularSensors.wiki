@@ -26,23 +26,3 @@ Variable *doptoDOmgl = new ZebraTechDOpto_DOmgL(&ctd, "UUID", "customVarCode"); 
 //  Resolution is 0.01% / 0.001 PPM
 //  Accuracy is 1% of reading or 0.02PPM, whichever is greater
 ```
-
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-// ==========================================================================
-//    Zebra Tech D-Opto Dissolved Oxygen Sensor
-// ==========================================================================
-#include <sensors/ZebraTechDOpto.h>
-const char *DOptoDI12address = "5";  // The SDI-12 Address of the Zebra Tech D-Opto
-const int8_t SDI12Data = 7;  // The pin the D-Opto is attached to
-const int8_t SDI12Power = 22;  // Pin to switch power on and off (-1 if unconnected)
-// Create and return the Zebra Tech DOpto dissolved oxygen sensor object
-ZebraTechDOpto dopto(*DOptoDI12address, SDI12Power, SDI12Data);
-
-```

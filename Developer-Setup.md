@@ -68,7 +68,6 @@ src_filter =
     +<*> +<../../src> +<../../src/sensors> +<../../src/publishers>
 ; extra_scripts = pioScripts/pio_set_global_flags.py
 build_flags =
-    -std=c++11
     -DSDI12_EXTERNAL_PCINT
     -DNEOSWSERIAL_EXTERNAL_PCINT
     -DMQTT_MAX_PACKET_SIZE=240
@@ -93,9 +92,8 @@ src_filter =
     +<*> +<../../src> +<../../src/sensors> +<../../src/publishers>
 build_flags =
     -Isrc/sensors
-    -std=c++11
     -DSDI12_EXTERNAL_PCINT
     -DMQTT_MAX_PACKET_SIZE=240
 ```
 
-While you're working on development, there is *extensive* debugging text built into this library.  More on that is in the [Code Debugging](https://github.com/EnviroDIY/ModularSensors/wiki/Code-Debugging) page.  In fact, there is _so much_ debugging that turning it on universally through a build flag will cause the program to be too big to fit on a Mayfly and will likely crash a SAMD board's on-board USB drivers. 
+While you're working on development, there is *extensive* debugging text built into this library.  More on that is in the [Code Debugging](https://github.com/EnviroDIY/ModularSensors/wiki/Code-Debugging) page.  In fact, there is _so much_ debugging that turning it on universally through a build flag will cause the program to be too big to fit on a Mayfly and will likely crash a SAMD board's on-board USB drivers.

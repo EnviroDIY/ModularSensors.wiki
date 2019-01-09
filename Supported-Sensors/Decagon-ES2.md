@@ -29,25 +29,3 @@ Variable *es2Temp = new DecagonES2_Temp(&es2, "UUID", "customVarCode");  // Temp
 //  Accuracy is ±1°C
 //  Range is -40°C to +50°C
 ```
-
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-
-// ==========================================================================
-//    Decagon ES2 Conductivity and Temperature Sensor
-// ==========================================================================
-#include <sensors/DecagonES2.h>
-const char *ES2SDI12address = "3";  // The SDI-12 Address of the ES2
-const int8_t SDI12Data = 7;  // The pin the ES2 is attached to
-const int8_t SDI12Power = 22;  // Pin to switch power on and off (-1 if unconnected)
-const uint8_t ES2NumberReadings = 3;
-// Create and return the Decagon ES2 sensor object
-DecagonES2 es2(*ES2SDI12address, SDI12Power, SDI12Data, ES2NumberReadings);
-
-```

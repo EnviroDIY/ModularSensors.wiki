@@ -23,20 +23,3 @@ Variable *am2315Temp= new AOSongAM2315_Temp(&am2315, "UUID", "customVarCode");  
 // Accuracy is ±0.1°C
 // Range is -40°C to +125°C
 ```
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-// ==========================================================================
-//    AOSong AM2315 Digital Humidity and Temperature Sensor
-// ==========================================================================
-#include <sensors/AOSongAM2315.h>
-const int8_t I2CPower = 22;  // Pin to switch power on and off (-1 if unconnected)
-// Create and return the AOSong AM2315 sensor object
-AOSongAM2315 am2315(I2CPower);
-
-```

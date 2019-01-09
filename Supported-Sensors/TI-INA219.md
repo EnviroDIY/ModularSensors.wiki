@@ -21,25 +21,3 @@ Variable *inaPower = new TIINA219_Power(&ina219, "UUID", "customVarCode");  // p
 // Resolution: 0.8mA (12-bit), 0.001V
 // Absolute Accuracy is range dependent, and approx 2LSB
 ```
-
-
-
-### Pastable Code
-
-Copy and paste this into your program above the setup function:
-
-```cpp
-
-// ==========================================================================
-//    TI INA219 High Side Current/Voltage Sensor (Current mA, Voltage, Power)
-// ==========================================================================
-#include <sensors/TIINA219.h>
-// uint8_t INA219i2c_addr = 0x40; // 1000000 (Board A0+A1=GND)
-// The INA219 can be addressed either as 0x40 (Adafruit default) or 0x41 44 45
-// Either can be physically mofidied for the other address
-// const int8_t I2CPower = 22;  // Pin to switch power on and off (-1 if unconnected)
-const uint8_t INA219ReadingsToAvg = 1;
-// Create and return the INA219 sensor object
-TIINA219 ina219(I2CPower, INA219i2c_addr, INA219ReadingsToAvg);
-
-```

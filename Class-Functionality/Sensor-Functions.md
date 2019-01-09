@@ -2,7 +2,7 @@
 
 ### Functions Available for Each Sensor
 Generally useful functions:
-- **Constructor** - Each sensor has a unique constructor, the exact format of which is dependent on the individual sensor.
+- **Constructor** - Each sensor has a unique constructor, the exact format of which is dependent on the individual sensor.  See the individual sensor pages in this wiki for the exact syntax for that sensor.
 - **getSensorName()** - This gets the name of the sensor and returns it as a string.
 - **getSensorLocation()** - This returns the Arduino pin sending and receiving data or other sensor installation information as a string.  This is the location where the sensor is connected to the data logger, NOT the position of the sensor in the environment.  Generally this value is set in the constructor for the sensor.
 - **setNumberMeasurementsToAverage(int nReadings)** - Sets the number of readings for the sensor to take.  This value can also be set by the constructor.  NOTE:  This will become the number of readings actually taken by a sensor prior to data averaging.  Any "bad" (-9999) values returned by the sensor will not be included in the final averaging.  This the actual number of "good" values that are averaged may be less than what is set by setNumberMeasurementsToAverage or in the sensor constructor.
