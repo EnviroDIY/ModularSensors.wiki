@@ -24,11 +24,11 @@ NOTE:  These steps are only for AVR boards, for those of you using a SAMD board,
 The set-up in for your logger program PlatformIO is pretty simple:
 
 - Create another new PlatformIO project from the PlatformIO menu or home page.  Pick whatever board you'll be working with.  Again, it's easiest to let PlatformIO set everything up in a new folder.
-- Again, find and open the newly created platformio.ini file.  In the ```[env]``` section add these lines:
+- Find and open the newly created platformio.ini file in your directory.  In the ```[env]``` section add these lines:
     - It is important that your configuration has the lib_ldf_mode and build flags set as show below.  Without this, the library won't compile.
 
 ```ini
-lib_deps = EnviroDIY_ModularSensors@=0.19.3
+lib_deps = EnviroDIY_ModularSensors
 lib_ldf_mode = deep+
 build_flags = -DSDI12_EXTERNAL_PCINT
 ```
