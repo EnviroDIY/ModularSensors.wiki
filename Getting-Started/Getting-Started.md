@@ -2,9 +2,23 @@
 
 Note: These instructions pertain almost entirely to using this specific library. There is an [extensive manual](https://www.envirodiy.org/mayfly-sensor-station-manual/) , set of [appendices](https://www.envirodiy.org/mayfly-sensor-station-manual/appendices/), and [video tutorials](https://www.envirodiy.org/videos/) for planning, installing, and maintaining a stream-side sensor station on the EnviroDIY website.
 
+### IDE and Driver Installation
+
+To interface with your board and send it programs, you'll need to install drivers and an [IDE](https://en.wikipedia.org/wiki/Integrated_development_environment) or editor with a compiler on your computer.
+
+Many Arduino style boards, including the EnviroDIY Mayfly, interface with the computer using an FTDI chip as a virtual com port.  The drivers and installation instructions for them are available on the FTDI website:  https://www.ftdichip.com/Drivers/VCP.htm.  **You must be an administrator on your computer to install drivers!**  If you've used an Arduino before or installed the Arduino IDE, it's likely that these drivers are already on your computer.
+
+Adafruit has a nice grouping of drivers for other boards and installation instructions here:  https://learn.adafruit.com/adafruit-arduino-ide-setup/windows-driver-installation.
+
+After the drivers, you should install the IDE.  Even if you've used the official Arduino IDE before, I _very, **very** strongly_ suggest installing and using [PlatformIO](https://platformio.org/) on either [Visual Studio Code](https://code.visualstudio.com/) or [Atom](https://atom.io/)
+
+Visual Studio code can be downloaded from https://code.visualstudio.com/ and installed following the directions on that website.  You do not need to be an administrator to install it.  Once VSCode has been installed, open it.  On the picture menu on the left click the extensions button.  (It looks kind of like a box inside boxes.)  Search for "PlatformIO" and install it.  You may need to restart or reload VSCode after the installation finishes.
+
+Once you have PlatformIO installed, you can access things like the serial port monitor from the PlatformIO menu.  To access the menu, click the button that looks like a bug face on the left in VS code.  You create new "projects" in PlatformIO from the PlatformIO home page.  That home page can be accessed from the PlatformIO menu.
+
 ### Library Installation
 
-Before you can use this library, you'll need to install it and all of its [dependencies](https://github.com/EnviroDIY/ModularSensors/wiki/Library-Dependencies).  Because this library has a large number of dependencies, I _very, **very** strongly_ suggest using [PlatformIO](https://platformio.org/) on either [VSCode](https://code.visualstudio.com/) or [Atom](https://atom.io/) in place of the Arduino IDE. If you use PlatformIO, the library will automatically be installed when you list it in you dependencies in your platformio.ini file. If you must use the Arduino IDE, this library and all is dependencies can be downloaded in one large zip file [here](https://github.com/EnviroDIY/Libraries/blob/master/libraries.zip?raw=true).
+Before you can use this library, you'll need to install it and all of its [dependencies](https://github.com/EnviroDIY/ModularSensors/wiki/Library-Dependencies) so your compiler in the IDE can find them.  Because this library has a large number of dependencies, I, again, _very, **very** strongly_ suggest using [PlatformIO](https://platformio.org/).  If you use PlatformIO, the library will automatically be installed when you list it in your dependencies in your project's platformio.ini file.  If you must use the Arduino IDE, this library and all is dependencies can be downloaded in one large zip file [here](https://github.com/EnviroDIY/Libraries/blob/master/libraries.zip?raw=true).
 
 
 ### Setting your logger clock:
@@ -14,7 +28,7 @@ Most of this library's functionality depends on having a working DS3231 real tim
 NOTE:  These steps are only for AVR boards, for those of you using a SAMD board, the on-board processor RTC is used instead of the DS3231.
 
 - Attach the DS3231 to your main board - they'll talk over I2C.  If you're using a Mayfly, the DS3231 is built into the board and you don't need to do anything.
-- Put a coin battery in the supplemental power slot for the DS3231 (or you'll lose the time as soon as you unplug). The Mayfly has this battery shot right next to the clock chip. Every other DS3231 breakout I've seen has a similar way to power the chip.
+- Put a coin battery in the supplemental power slot for the DS3231 (or you'll lose the time as soon as you unplug). The Mayfly has this battery shot right next to the clock chip. Every other DS3231 breakout I've seen has a similar way to power the chip.  On the Mayfly, the (+) side of the battery (with the words on it) goes up.
 - Create a new PlatformIO project from the PlatformIO menu or home page.  Pick whatever board you'll be working with from the drop down.  For a new project, it's easiest to let PlatformIO set everything up in a new folder.
 - Once PlatformIO sets up the new project, find and open the newly created platformio.ini file.  It should be a short file with one ```[platformio]``` section and one ```[env]``` section for the board you selected earlier.
     - In the ```[platformio]``` section add this line:  ```src_dir = .piolibdeps/EnviroDIY_DS3231_ID2079/examples/PCsync```
