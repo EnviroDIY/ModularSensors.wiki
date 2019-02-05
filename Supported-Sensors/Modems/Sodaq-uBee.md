@@ -7,7 +7,7 @@
 Example wake/sleep functions:
 
 ```cpp
-bool wakeFxn(void)
+bool modemWakeFxn(void)
 {
     if (modemVccPin >= 0)  // Turns on when power is applied
         return true;
@@ -23,7 +23,7 @@ bool wakeFxn(void)
     }
     else return true;
 }
-bool sleepFxn(void)
+bool modemSleepFxn(void)
 {
     if (modemVccPin < 0  && modemSleepRqPin < 0)
         return true;  // Don't turn it off if we can't turn it back on!

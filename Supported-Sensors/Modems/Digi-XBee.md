@@ -25,12 +25,12 @@
         ```
 - Once they have been set up, on all Digi XBee's, the sleep_rq pin must be held LOW to keep the module on.  When that pin goes high, the module will turn off.  ie:
     ```cpp
-    bool wakeFxn(void)
+    bool modemWakeFxn(void)
     {
         digitalWrite(modemSleepRqPin, LOW);
         return true;
     }
-    bool sleepFxn(void)
+    bool modemSleepFxn(void)
     {
         digitalWrite(modemSleepRqPin, HIGH);
         return true;

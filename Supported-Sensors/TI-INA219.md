@@ -1,5 +1,5 @@
 ## External Voltage, via [TI INA219](http://www.ti.com/product/INA219)
-The TI INA219 is a bi-directional, high-side, current/power monitor that communicates with the board via I2C.  The default I2C address of INA219 is 0x40 but see the datasheet for the 15 other options.  The ADS1x15 requires an input voltage of 2.0-5.5V.  The gain of this sensor can be increased to increase sensitivity (at the expense of range) but this library assumes the maximum range.
+The TI INA219 is a bi-directional, high-side, current/power monitor that communicates with the board via I2C.  The default I2C address of INA219 is 0x40 but see the datasheet for the 15 other options.  The INA219 requires an input voltage of 3.0-5.5V.  The gain of this sensor can be increased to increase sensitivity (at the expense of range) but this library assumes the maximum range.
 
 The Arduino pin controlling power on/off is all that is required for the constructor.  If your INA219 is not at the standard address of 0x40, you can enter its actual address as the fourth argument.  The number of measurements to average, if more than one is desired, goes as the fifth argument.
 

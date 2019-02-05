@@ -12,12 +12,12 @@ bool wakeSleepFxn(void)
 ```
 - The Sodaq GPRSBee rev6 breaks the pins out differently.  The DTR/sleep_rq pin must be held high to keep the module on.  ie:
     ```cpp
-    bool wakeFxn(void)
+    bool modemWakeFxn(void)
     {
         digitalWrite(modemSleepRqPin, HIGH);
         return true;
     }
-    bool sleepFxn(void)
+    bool modemSleepFxn(void)
     {
         digitalWrite(modemSleepRqPin, LOW);
         return true;

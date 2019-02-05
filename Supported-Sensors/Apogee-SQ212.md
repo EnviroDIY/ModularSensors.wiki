@@ -3,6 +3,8 @@ This library will work with the Apogee SQ-212 and SQ-212 analog quantum light se
 
 The Arduino pin controlling power on/off and the analog data pin _on the TI ADS1115_ are required for the sensor constructor.  If your ADD converter is not at the standard address of 0x48, you can enter its actual address as the third argument.
 
+The TI ADS1115 (also ADS1113 or ADS1114) is supported by default, but if you wish to use a 12 bit TI ADS1015 (also ADS1013 or ADS1014) you can add the line ```#define MS_USE_ADS1015``` to the top of your program or compile with the build flag ```-DMS_USE_ADS1015```.
+
 ```cpp
 #include <sensors/ApogeeSQ212.h>
 // Create and return the Apogee SQ-212 sensor object
@@ -14,7 +16,9 @@ The one available variable is:  (UUID and customVarCode are optional; UUID must 
 ```cpp
 // Create the PAR variable object for the Apogee SQ-212 and return a variable-type pointer to it
 Variable *sq212PAR = new ApogeeSQ212_PAR(&SQ212, "UUID", "customVarCode");  // Photosynthetically Active Radiation (PAR), in units of μmol m-2 s-1, or microeinsteins per square meter per second
-//  Resolution is 0.04 µmol m-2 s-1 (16 bit ADC)
 //  Accuracy is ± 0.5%
 //  Range is 0 to 2500 µmol m-2 s-1
+//  Resolution:
+//    16-bit ADC: 0.3125 µmol m-2 s-1
+//    12-bit ADC: 5 µmol m-2 s-1
 ```
