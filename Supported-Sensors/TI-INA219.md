@@ -6,7 +6,7 @@ The Arduino pin controlling power on/off is all that is required for the constru
 ```cpp
 #include <sensors/TIINA219.h>
 // Create and return the voltage sensor
-ExternalVoltage extvolt(VoltPower, VoltData, VoltGain, ADS1x15_i2cAddress, measurementsToAverage);
+TIINA219 ina219(I2CPower, INA219i2c_addr, measurementsToAverage);
 ```
 
 The one available variable is:  (UUID and customVarCode are optional; UUID must always be listed first.)
