@@ -11,7 +11,7 @@ The Mayfly _is_ the test board for this library.  _Everything_ is designed to wo
 - AltSoftSerial can be used on pins 5 (Tx) and 6 (Rx) on the Mayfly or Mbili.  Pin 4 should not be used while using AltSoftSerial on the Mayfly or Mbili.
     - Unfortunately, the Rx and Tx pins are on different Grove plugs on both the Mayfly and the Mbili making AltSoftSerial somewhat inconvenient to use.
 - AltSoftSerial can be used on pins 13 (Tx) and 14 (Rx) on the Mighty 1284 and other 1284p boards.  Pin 12 should not be used while using AltSoftSerial on the Mighty 1284.
-- Any digital pin can be used with SoftwareSerial_ExtInts or SDI-12.
+- Any digital pin can be used with NeoSWSerial, SoftwareSerial_ExtInts, or SDI-12.
 ___
 
 #### AtSAMD21 (Arduino Zero, Adafruit Feather M0, Sodaq Autonomo)
@@ -31,7 +31,6 @@ Fully supported
 - NeoSWSerial is not supported at all on the AtSAMD21.
 - Any digital pin can be used with SDI-12.
 - Because the USB controller is built into the processor, your USB serial connection will close as soon as the processor goes to sleep.  If you need to debug, I recommend using a serial port monitor like [Tera Term](https://ttssh2.osdn.jp/index.html.en) which will automatically renew its connection with the serial port when it connects and disconnects.  Otherwise, you will have to rely on lights on your alert pin or your modem to verify the processor is waking/sleeping properly.
-- There is a completely weird bug that causes the communication with the modem to cease if using input pins 0 or 1 on the TI ADS1115 (used for the Campbell OBS3+, Apogee SQ212, and raw external voltages).  I have no idea at all why this happens.  Pins 2 and 3 work fine.  Just don't use pins 0 or 1.  This only seems to apply to the SAMD21 boards.
 - There are also some oddities with debugging on the SAMD21 where turning on some of the debugging code will cause the native USB to fail (and the board appear to be bricked).  Turn off the debugging and double-tap to reset and reprogram if this happens.
 ___
 
@@ -43,7 +42,7 @@ Should be fully functional, but untested.
 - There is a single I2C (Wire) interface on pins 20 (SDA) and 21 (SCL).
 - This processor has 4 built-in hardware serial ports Serial, which is connected to the FTDI chip for USB communication with the computer, Serial1 on pins 19 (RX) and 18 (TX), Serial2 on pins 17 (RX) and 16 (TX), and Serial3 on pins 15 (RX) and 14 (TX).
 - If you still need more serial ports, AltSoftSerial can be used on pins 46 (Tx) and 48 (Rx).  Pins 44 and 45 cannot be used while using AltSoftSerial on the AtMega2560.
-- Pins 10, 11, 12, 13, 14, 15, 50, 51, 52, 53, A8 (62), A9 (63), A10 (64), A11 (65), A12 (66), A13 (67), A14 (68), and A15 (69) can be used with SoftwareSerial_ExtInts or SDI-12.
+- Pins 10, 11, 12, 13, 14, 15, 50, 51, 52, 53, A8 (62), A9 (63), A10 (64), A11 (65), A12 (66), A13 (67), A14 (68), and A15 (69) can be used with NeoSWSerial, SoftwareSerial_ExtInts, or SDI-12.
 ___
 
 #### AtMega644p (Sanguino)
@@ -54,7 +53,7 @@ Should be fully functional, but untested.
 - There is a single I2C (Wire) interface on pins 17 (SDA) and 16 (SCL).
 - There is a single SPI port on pins 6 (MISO), 7 (SCK), and 5 (MOSI).  Chip select/slave select and card detect pins vary by board.
 - AltSoftSerial can be used on pins 13 (Tx) and 14 (Rx).  Pin 12 cannot be used while using AltSoftSerial on the AtMega644p.
-- Any digital pin can be used with SoftwareSerial_ExtInts or SDI-12.
+- Any digital pin can be used with NeoSWSerial, SoftwareSerial_ExtInts, or SDI-12.
 ___
 
 #### AtMega328p (Arduino Uno, Duemilanove, LilyPad, Mini, Seeeduino Stalker, etc)
@@ -65,7 +64,7 @@ All functions are supported, but processor doesn't have sufficient power to use 
 - There is a single I2C (Wire) interface on pins A4 (SDA) and A5 (SCL).
 - This processor only has a single hardware serial port, Serial, which is connected to the FTDI chip for USB communication with the computer.
 - AltSoftSerial can be used on pins 9 (Tx) and 8 (Rx).  Pin 10 cannot be used while using AltSoftSerial on the AtMega328p.
-- Any digital pin can be used with SoftwareSerial_ExtInts or SDI-12.
+- Any digital pin can be used with NeoSWSerial, SoftwareSerial_ExtInts, or SDI-12.
 ___
 
 #### AtMega32u4 (Arduino Leonardo/Micro, Adafruit Flora/Feather, etc)
@@ -77,7 +76,7 @@ All functions are supported, but processor doesn't have sufficient power to use 
 - This processor has one hardware serial port, Serial, which can _only_ be used for USB communication with a computer
 - There is one additional hardware serial port, Serial1, which can communicate with any serial device.
 - AltSoftSerial can be used on pins 5 (Tx) and 13 (Rx).
-- Only pins 8, 9, 10, 11, 14, 15, and 16 can be used with SoftwareSerial_ExtInts or SDI-12.  (And pins 14, 15, and 16 will be eliminated if you are using any SPI devices (like an SD card).)
+- Only pins 8, 9, 10, 11, 14, 15, and 16 can be used with NeoSWSerial, SoftwareSerial_ExtInts, or SDI-12.  (And pins 14, 15, and 16 will be eliminated if you are using any SPI devices (like an SD card).)
 - Because the USB controller is built into the processor, your USB serial connection will close as soon as the processor goes to sleep.  If you need to debug, I recommend using a serial port monitor like Tera Term which will automatically renew its connection with the serial port when it connects and disconnects.  Otherwise, you will have to rely on lights on your alert pin or your modem to verify the processor is waking/sleeping properly.
 ___
 
@@ -91,8 +90,10 @@ ___
     - There are three additional 3.3V TTL serial ports: Serial1 on pins 19 (RX) and 18 (TX); Serial2 on pins 17 (RX) and 16 (TX), Serial3 on pins 15 (RX) and 14 (TX). Pins 0 and 1 are also connected to the corresponding pins of the ATmega16U2 USB-to-TTL Serial chip, which is connected to the USB debug port.
     - AltSoftSerial is not directly supported on the AtSAM3X.
     - SoftwareSerial_ExtInts is not supported on the AtSAM3X.
+    - SDI-12 is not supported on the AtSAM3X
     - Any digital pin can be used with SDI-12.
-- **ATtiny** - Unsupported.  This chip has too little processing power and far too few pins and communication ports to use this library.
+- **ATtiny** - Unsupported.  This chip has too little processing power and far too few pins and communication ports to ever use this library.
 - **Teensy 2.x/3.x** - Unsupported
 - **STM32** - Unsupported
+- **Nordic nRF52840** - Unsupported
 - Anything else not listed above as being supported.
