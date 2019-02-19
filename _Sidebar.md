@@ -34,6 +34,7 @@
   - [Apogee SQ-212](https://github.com/EnviroDIY/ModularSensors/wiki/Apogee-SQ212)
   - [AOSong AM2315](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-AM2315)
   - [AOSong DHT](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-DHT)
+  - [Atlas EZO Sensors](https://github.com/EnviroDIY/ModularSensors/wiki/Atlas-Sensors)
   - [Bosch BME280](https://github.com/EnviroDIY/ModularSensors/wiki/Bosch-BME280)
   - [Campbell OBS-3+](https://github.com/EnviroDIY/ModularSensors/wiki/Campbell-OBS3)
   - [Meter ECH2O 5TM](https://github.com/EnviroDIY/ModularSensors/wiki/Meter-ECH2O-5TM)
@@ -49,14 +50,5 @@
   - [Maxim DS3231](https://github.com/EnviroDIY/ModularSensors/wiki/Maxim-DS3231)
   - [Measurement Specialties MS5803](https://github.com/EnviroDIY/ModularSensors/wiki/Measurement-Specialties-MS5803)
   - [Yosemitech Sensors](https://github.com/EnviroDIY/ModularSensors/wiki/Yosemitech-Sensors)
-    - Y502-A or Y504-A Optical DO
-    - Y510-B Turbidity
-    - Y511-A Turbidity with Wiper
-    - Y514-A Chlorophyll with Wiper
-    - Y520-A Conductivity
-    - Y532-A Digital pH
-    - Y533 ORP
-    - Y550-B UV254/COD
-    - Y4000 Sonde
   - [Zebra-Tech D-Opto](https://github.com/EnviroDIY/ModularSensors/wiki/ZebraTech-DOpto)
   - [Processor Metadata](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Metadata)

@@ -1,0 +1,110 @@
+## [Atlas Scientific EZO Environmental Sensors ](https://www.atlas-scientific.com/)
+
+This library currently supports the following Atlas Scientific sensors:
+
+- [EZO-CO2 Embedded NDIR CO2 Sensor](https://www.atlas-scientific.com/product_pages/probes/ezo-co2.html)
+- [EZO-DO Dissolved Oxygen Circuit and Probe](https://www.atlas-scientific.com/dissolved-oxygen.html)
+- [EZO-EC Conductivity Circuit and Probes](https://www.atlas-scientific.com/conductivity.html)
+- [EZO-ORP Oxidation/Reduction Potential Circuit and Probes](https://www.atlas-scientific.com/orp.html)
+- [EZO-pH Circuit and Probe](https://www.atlas-scientific.com/ph.html)
+- [EZO-RTD Temperature Circuit and Probes](https://www.atlas-scientific.com/temperature.html)
+
+Atlas Scientific sensors can communicate with the board using UART or I2C protocols, but the code in ModularSensors _**requires I2C**_.  Atlas scientific sensors are shipped with probes and sensor chips that communicate using UART by default.  Data sheets, found of the Atlas Scientific website (example: https://www.atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf?), show how to manually switch the chips to I2C.  The chips have operating voltages between 3.3V and 5V.  The probes and sensors can be calibrated using sketches provided by Atlas Scientific on their website.  Atlas Scientific recommends that you integrate their sensor chips into a board, so you can buy one from them or make your own (example: https://github.com/acgold/Atlas-Scientific-Carrier-Board).
+
+The only required input for the sensor constructor is a power pin.  You can also provide an I2C address if you wish to use anything other than the default and a number of readings to average.
+
+The various sensor and variable constructors are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+
+### EZO-CO2
+
+```cpp
+// EZO-CO2 Embedded NDIR CO2 Sensor
+#include <sensors/AtlasScientificCO2.h> // Use this for both the Y502-A and Y504-A
+// Create and return the Atlas Scientific CO2 sensor object
+AtlasScientificCO2 atlasCO2(I2CPower, i2c_addr, measurementsToAverage);
+// Create the concentration and temperature variable objects
+Variable *atlasCO2 = new AtlasScientificCO2_CO2(&atlasCO2, "12345678-abcd-1234-efgh-1234567890ab");
+Variable *atlasCO2Temp = new AtlasScientificCO2_Temp(&atlasCO2, "12345678-abcd-1234-efgh-1234567890ab");
+//  Resolution is 1 ppm
+//  Accuracy is ± 3% or ± 30 ppm
+//  Range is 0 − 10000 ppm
+```
+
+
+### EZO-DO
+
+```cpp
+// EZO-DO Dissolved Oxygen Sensor
+#include <sensors/AtlasScientificDO.h> // Use this for both the Y502-A and Y504-A
+// Create and return the Atlas Scientific DO sensor object
+AtlasScientificDO atlasDO(I2CPower, i2c_addr, measurementsToAverage);
+// Create the concentration and percent saturation variable objects
+Variable *atlasDOconc = new AtlasScientificDO_DOmgL(&atlasDO, "12345678-abcd-1234-efgh-1234567890ab");
+Variable *atlasDOpct = new AtlasScientificDO_DOpct(&atlasDO, "12345678-abcd-1234-efgh-1234567890ab");
+//  Resolution is 0.01 mg/L or 0.1 % saturation
+//  Accuracy is ± 0.05 mg/L
+//  Range is 0.01 − 100+ mg/L (0.1 − 400+ % saturation)
+```
+
+
+### EZO-EC
+
+```cpp
+// EZO-EC Conductivity Sensor
+#include <sensors/AtlasScientificEC.h> // Use this for both the Y502-A and Y504-A
+// Create and return the Atlas Scientific EC sensor object
+AtlasScientificEC atlasEC(I2CPower, i2c_addr, measurementsToAverage);
+// Create the four variable objects
+Variable *atlasCond = new AtlasScientificEC_Cond(&atlasEC, "12345678-abcd-1234-efgh-1234567890ab");
+Variable *atlasTDS = new AtlasScientificEC_TDS(&atlasEC, "12345678-abcd-1234-efgh-1234567890ab");
+Variable *atlasSal = new AtlasScientificEC_Salinity(&atlasEC, "12345678-abcd-1234-efgh-1234567890ab");
+Variable *atlasGrav = new AtlasScientificEC_SpecificGravity(&atlasEC, "12345678-abcd-1234-efgh-1234567890ab");
+//  Resolution is 3 decimal places
+//  Accuracy is ± 2 %
+//  Range is 0.07 − 500,000+ μS/cm
+```
+
+
+### EZO-ORP
+
+```cpp
+// EZO-ORP Oxidation/Reduction Potential Sensor
+#include <sensors/AtlasScientificORP.h> // Use this for both the Y502-A and Y504-A
+// Create and return the Atlas Scientific ORP sensor object
+AtlasScientificORP atlasORP(I2CPower, i2c_addr, measurementsToAverage);
+// Create the ORP variable object
+Variable *atlasORPot = new AtlasScientificORP_Potential(&atlasORP, "12345678-abcd-1234-efgh-1234567890ab");
+//  Resolution is 0.1 mV
+//  Accuracy is ± 1 mV
+//  Range is -1019.9mV − 1019.9mV
+```
+
+
+### EZO-pH
+
+```cpp
+// EZO-pH Sensor
+#include <sensors/AtlasScientificpH.h> // Use this for both the Y502-A and Y504-A
+// Create and return the Atlas Scientific pH sensor object
+AtlasScientificpH atlaspH(I2CPower, i2c_addr, measurementsToAverage);
+// Create the pH variable object
+Variable *atlaspHpH = new AtlasScientificpH_pH(&atlaspH, "12345678-abcd-1234-efgh-1234567890ab");
+//  Resolution is 0.001
+//  Accuracy is ± 0.002
+//  Range is 0.001 − 14.000
+```
+
+
+### EZO-RTD
+
+```cpp
+// EZO-RTD Temperature Sensor
+#include <sensors/AtlasScientificRTD.h> // Use this for both the Y502-A and Y504-A
+// Create and return the Atlas Scientific RTD sensor object
+AtlasScientificRTD atlasRTD(I2CPower, i2c_addr, measurementsToAverage);
+// Create the pH variable object
+Variable *atlasTemp = new AtlasScientificRTD_Temp(&atlasRTD, "12345678-abcd-1234-efgh-1234567890ab");
+//  Resolution is 0.001 °C
+//  Accuracy is ± (0.10°C + 0.0017 x °C)
+//  Range is -126.000 °C − 1254 °C
+```
