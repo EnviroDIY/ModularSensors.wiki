@@ -15,8 +15,8 @@ bool modemWakeFxn(void)
     {
         digitalWrite(modemSleepRqPin, LOW);
         digitalWrite(redLED, HIGH);
-        delay(200); // 0.15-3.2s pulse for wake on SARA R4/N4
-        // delayMicroseconds(65); // 50-80µs pulse for wake on SARA/LISA U2/G2
+        delay(200);  // 0.15-3.2s pulse for wake on SARA R4/N4
+        // delayMicroseconds(65);  // 50-80µs pulse for wake on SARA/LISA U2/G2
         digitalWrite(modemSleepRqPin, HIGH);
         digitalWrite(redLED, LOW);
         return true;

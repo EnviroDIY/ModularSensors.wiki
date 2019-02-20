@@ -51,6 +51,6 @@ Then in the ```setup()``` function:
 
 ```cpp
 // Assign pins SERCOM functionality
-pinPeripheral(2, PIO_SERCOM); // Serial3 Tx = SERCOM2 Pad #2
+pinPeripheral(2, PIO_SERCOM);  // Serial3 Tx = SERCOM2 Pad #2
 pinPeripheral(5, PIO_SERCOM);  // Serial3 Rx = SERCOM2 Pad #3
 ```

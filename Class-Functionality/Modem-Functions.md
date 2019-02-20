@@ -30,7 +30,7 @@ _Below_ the modem definition, include TinyGSM.  Then set up a serial port and cr
 HardwareSerial &modemSerial = Serial1;  // Use hardware serial if possible
 
 // Create a variable for the modem baud rate - this will be used in the begin function for the port
-const long ModemBaud = 9600;
+const long modemBaud = 9600;
 
 // Create a new TinyGSM modem to run on that serial port and return a pointer to it
 TinyGsm *tinyModem = new TinyGsm(modemSerial);
