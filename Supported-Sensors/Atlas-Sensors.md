@@ -11,7 +11,7 @@ This library currently supports the following Atlas Scientific sensors:
 
 The chips have operating voltages between 3.3V and 5V; power can be stopped between measurements.  The probes and sensors can (and should) be calibrated using sketches provided by Atlas Scientific on their website.  Atlas Scientific recommends that you integrate their sensor chips into a board, so you can buy one from them or make your own (example: https://github.com/acgold/Atlas-Scientific-Carrier-Board).
 
-The code in ModularSensors _**requires the Atlas Sensors to communicate over I2C**_.  Atlas scientific sensors are shipped with probes and sensor chips that communicate using UART by default.  Data sheets, found of the Atlas Scientific website (example: https://www.atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf?), show how to manually switch the chips to I2C.  Legacy chips and EZO chips that do not support I2C are not supported.
+The code in ModularSensors _**requires the Atlas Sensors to communicate over I2C**_.  Atlas scientific sensors are shipped with probes and sensor chips that communicate using UART by default.  Data sheets, found of the Atlas Scientific website (example: https://www.atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf?), show how to manually switch the chips to I2C.  Before deploying your Atlas chip chip and sensor, I recommend locking the protocol (plock) to I2C so the sensors do not accidentally switch back to UART mode.  Legacy chips and EZO chips that do not support I2C are not supported.
 
 The only required input for the sensor constructor is a power pin.  You can also provide an I2C address if you wish to use anything other than the default and a number of readings to average.
 
