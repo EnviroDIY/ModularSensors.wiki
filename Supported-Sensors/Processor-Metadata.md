@@ -6,20 +6,20 @@ The main constructor for the sensor object is:
 
 ```cpp
 #include <sensors/ProcessorStats.h>
-// Create and return the main processor chip "sensor" - for general metadata
+// Create the main processor chip "sensor" - for general metadata
 ProcessorStats mcuBoard(mcuBoardVersion);
 ```
 
-The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The three available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
-// Create the battery voltage and free RAM variable objects for the processor and return variable-type pointers to them
-Variable *mcuBoardBatt = new ProcessorStats_Batt(&mcuBoard, "UUID", "customVarCode");  // Current battery voltage in volts
+// Create the sample number, battery voltage, and free RAM variable objects for the processor and return variable-type pointers to them
+Variable *mcuBoardBatt = new ProcessorStats_Batt(&mcuBoard, "UUID", "varCode");  // Current battery voltage in volts
 //  Resolution is 0.005V (10 bit ADC)
 //  Range is 0 to 5 V
-Variable *mcuBoardAvailableRAM = new ProcessorStats_FreeRam(&mcuBoard, "UUID", "customVarCode");  // Amount of free RAM in bits
+Variable *mcuBoardAvailableRAM = new ProcessorStats_FreeRam(&mcuBoard, "UUID", "varCode");  // Amount of free RAM in bits
 //  Resolution is 1 bit
 //  Accuracy is 1 bit
 //  Range is 0 to full RAM available on processor
-Variable *mcuBoardSampNo = new ProcessorStats_SampleNumber(&mcuBoard, "UUID", "customVarCode");  // Number of samples taken
+Variable *mcuBoardSampNo = new ProcessorStats_SampleNumber(&mcuBoard, "UUID", "varCode");  // Number of samples taken
 ```

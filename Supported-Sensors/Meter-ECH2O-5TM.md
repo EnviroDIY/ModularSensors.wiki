@@ -16,17 +16,17 @@ The main constructor for the sensor object is:
 Decagon5TM fivetm(TMSDI12address, SDI12Power, SDI12Data, measurementsToAverage);
 ```
 
-The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The three available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the Ea, Temperature, and Volumetric Water Content variables for the 5TM  and return variable-type pointers to them
-Variable *fivetmEA = new Decagon5TM_Ea(&fivetm, "UUID", "customVarCode");  // Ea/Matric Potential Variable in farads per meter
-Variable *fivetmTemp = new Decagon5TM_VWC(&fivetm, "UUID", "customVarCode");  // Volumetric water content as percent, calculated from Ea via TOPP equation
+Variable *fivetmEA = new Decagon5TM_Ea(&fivetm, "UUID", "varCode");  // Ea/Matric Potential Variable in farads per meter
+Variable *fivetmTemp = new Decagon5TM_VWC(&fivetm, "UUID", "varCode");  // Volumetric water content as percent, calculated from Ea via TOPP equation
 //  Resolution is 0.0008 m3/m3 (0.08% VWC) from 0 – 50% VW
 //  Accuracy for Generic calibration equation: ± 0.03 m3/m3 (± 3% VWC) typical
 //  Accuracy for Medium Specific Calibration: ± 0.02 m3/m3 (± 2% VWC)
 //  Range is 0 – 1 m3/m3 (0 – 100% VWC)
-Variable *fivetmVWC = new Decagon5TM_Temp(&fivetm, "UUID", "customVarCode");  // Temperature in °C
+Variable *fivetmVWC = new Decagon5TM_Temp(&fivetm, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1°C
 //  Accuracy is ± 1°C
 //  Range is - 40°C to + 50°C

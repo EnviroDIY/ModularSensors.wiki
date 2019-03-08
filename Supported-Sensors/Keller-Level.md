@@ -23,18 +23,18 @@ The sensor constructors require as input: the sensor modbus address,  a stream i
 KellerAcculevel acculevel(acculevelModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, acculevelNumberReadings);
 ```
 
-The two available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the pressure, temperature, and water height variable objects for the AccuLevel and return variable-type pointers to them
-Variable *acculevelPress = new KellerAcculevel_Pressure(&acculevel, "UUID", "customVarCode");  // vented & barometric pressure corrected water pressure in millibar
+Variable *acculevelPress = new KellerAcculevel_Pressure(&acculevel, "UUID", "varCode");  // vented & barometric pressure corrected water pressure in millibar
 //  Resolution is 0.002%
 //  Accuracy is ±0.25% basic range (Standard) or ±0.1% basic range (Optional)
 //  Range is 0-11 bar
-Variable *acculevelTemp = new KellerAcculevel_Temp(&acculevel, "UUID", "customVarCode");  // water temperature in °C
+Variable *acculevelTemp = new KellerAcculevel_Temp(&acculevel, "UUID", "varCode");  // water temperature in °C
 //  Resolution is 0.01°C
 //  Range is -10 to 60°C
-Variable *acculevelHeight = new KellerAcculevel_Height(&acculevel, "UUID", "customVarCode");  // water height above the sensor in meters
+Variable *acculevelHeight = new KellerAcculevel_Height(&acculevel, "UUID", "varCode");  // water height above the sensor in meters
 //  Resolution is 0.002%
 //  Accuracy is ±0.25% basic range (Standard) or ±0.1% basic range (Optional)
 //  Range is 0-275 meter
@@ -48,18 +48,18 @@ Variable *acculevelHeight = new KellerAcculevel_Height(&acculevel, "UUID", "cust
 KellerNanolevel nanolevel(nanolevelModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, nanolevelNumberReadings);
 ```
 
-The two available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the pressure, temperature, and water height variable objects for the AccuLevel and return variable-type pointers to them
-Variable *nanolevelPress = new KellerNanolevel_Pressure(&acculevel, "UUID", "customVarCode");  // vented & barometric pressure corrected water pressure in millibar
+Variable *nanolevelPress = new KellerNanolevel_Pressure(&acculevel, "UUID", "varCode");  // vented & barometric pressure corrected water pressure in millibar
 //  Resolution is 0.002%
 //  Accuracy is ±0.25% basic range (Standard) or ±0.1% basic range (Optional)
 //  Range is 0-300 mbar
-Variable *nanolevelTemp = new KellerNanolevel_Temp(&acculevel, "UUID", "customVarCode");  // water temperature in °C
+Variable *nanolevelTemp = new KellerNanolevel_Temp(&acculevel, "UUID", "varCode");  // water temperature in °C
 //  Resolution is 0.01°C
 //  Range is 10 to 50°C
-Variable *nanolevelHeight = new KellerNanolevel_Height(&acculevel, "UUID", "customVarCode");  // water height above the sensor in meters
+Variable *nanolevelHeight = new KellerNanolevel_Height(&acculevel, "UUID", "varCode");  // water height above the sensor in meters
 //  Resolution is 0.002%
 //  Accuracy is ±0.25% basic range (Standard) or ±0.1% basic range (Optional)
 //  Range is 0-3 meter

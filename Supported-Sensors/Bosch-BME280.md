@@ -10,24 +10,24 @@ The only input needed is the Arduino pin controlling power on/off; the i2cAddres
 BoschBME280 bme280(I2CPower, i2cAddressHex, measurementsToAverage);
 ```
 
-The four available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The four available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the four variable objects for the BME280 and return variable-type pointers to them
-Variable *bme280Temp = new BoschBME280_Temp(&bme280, "UUID", "customVarCode");  // Temperature in °C
+Variable *bme280Temp = new BoschBME280_Temp(&bme280, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.01°C
 //  Accuracy is ±0.5°C
 //  Range is -40°C to +85°C
-Variable *bme280Humid = new BoschBME280_Humidity(&bme280, "UUID", "customVarCode");  // Percent relative humidity
+Variable *bme280Humid = new BoschBME280_Humidity(&bme280, "UUID", "varCode");  // Percent relative humidity
 //  Resolution is 0.008 % RH (16 bit)
 //  Accuracy is ± 3 % RH
 //  Range is 0-100 % RH
-Variable *bme280Press = new BoschBME280_Pressure(&bme280, "UUID", "customVarCode");  // Barometric pressure in pascals
+Variable *bme280Press = new BoschBME280_Pressure(&bme280, "UUID", "varCode");  // Barometric pressure in pascals
 //  Resolution is 0.18Pa
 //  Absolute Accuracy is ±1hPa
 //  Relative Accuracy is ±0.12hPa
 //  Range is 300 to 1100 hPa
-Variable *bme280Alt = new BoschBME280_Altitude(&bme280, "UUID", "customVarCode");  // Altitude in meters, calculated from barometric pressure
+Variable *bme280Alt = new BoschBME280_Altitude(&bme280, "UUID", "varCode");  // Altitude in meters, calculated from barometric pressure
 //  Resolution is 1m
 //  Accuracy depends on geographic location
 ```

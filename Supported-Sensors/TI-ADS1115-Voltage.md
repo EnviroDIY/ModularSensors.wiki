@@ -11,11 +11,11 @@ The TI ADS1115 (also ADS1113 or ADS1114) is supported by default, but if you wis
 ExternalVoltage extvolt(ADSPower, ADSChannel, dividerGain, ADSi2c_addr, measurementsToAverage);
 ```
 
-The one available variable is:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The one available variable is:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the voltage variable and return a variable-type pointer to it
-Variable *extVoltage = new ExternalVoltage_Volt(&extvolt, "UUID", "customVarCode");  // raw voltage in volts
+Variable *extVoltage = new ExternalVoltage_Volt(&extvolt, "UUID", "varCode");  // raw voltage in volts
 // Range:
 //   NOTE:  Range is determined by supply voltage - No more than VDD + 0.3 V or
 //          5.5 V (whichever is smaller) must be applied to this device.

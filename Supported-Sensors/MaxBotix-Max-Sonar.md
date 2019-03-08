@@ -22,11 +22,11 @@ The main constructor for the sensor object is:  (The trigger pin and number of r
 MaxBotixSonar sonar(sonarStream, SonarPower, SonarTrigger, measurementsToAverage);
 ```
 
-The single available variable is:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The single available variable is:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the sonar range variable object and return a variable-type pointer to it
-Variable *hrxlRange = new MaxBotixSonar_Range(&sonar, "UUID", "customVarCode");  // Ultrasonic range in mm
+Variable *hrxlRange = new MaxBotixSonar_Range(&sonar, "UUID", "varCode");  // Ultrasonic range in mm
 //  Resolution is 1mm
 //  Accuracy is ± 1%
 //  Range is 300mm 5000mm or 500mm to 9999mm, depending on  model

@@ -11,7 +11,7 @@ bool modemWakeFxn(void)
 {
     if (modemVccPin >= 0)  // Turns on when power is applied
         return true;
-    else if(modemSleepRqPin >= 0)
+    else if (modemSleepRqPin >= 0)
     {
         digitalWrite(modemSleepRqPin, LOW);
         digitalWrite(redLED, HIGH);

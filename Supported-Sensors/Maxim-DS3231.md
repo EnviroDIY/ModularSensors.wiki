@@ -6,15 +6,15 @@ The only argument for the constructor is the number of readings to average, as t
 
 ```cpp
 #include <sensors/MaximDS3231.h>
-// Create and return the DS3231 sensor object
+// Create the DS3231 sensor object
 MaximDS3231 ds3231(measurementsToAverage);
 ```
 
-The only available variables is:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The only available variables is:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the temperature variable object for the DS3231 and return a variable-type pointer to it
-MaximDS3231_Temp(&ds3231, "UUID", "customVarCode");  // Temperature in °C
+MaximDS3231_Temp(&ds3231, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.25°C
 //  Accuracy is ±3°C
 //  Range is 0°C to +70°C

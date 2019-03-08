@@ -15,7 +15,7 @@ The code in ModularSensors _**requires the Atlas Sensors to communicate over I2C
 
 The only required input for the sensor constructor is a power pin.  You can also provide an I2C address if you wish to use anything other than the default and a number of readings to average.
 
-The various sensor and variable constructors are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The various sensor and variable constructors are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ### EZO-CO2
 

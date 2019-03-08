@@ -10,13 +10,13 @@ The only input needed for the sensor constructor is the Arduino pin controlling 
 MPL115A2 mpl115a2(I2CPower, measurementsToAverage);
 ```
 
-The two available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the pressure and temperature variable objects for the MPL115A2 and return variable-type pointers to them
-Variable *mpl115a2Press = new MPL115A2_Pressure(&mpl115a2, "UUID", "customVarCode");  // Baraometric pressure in kPa
+Variable *mpl115a2Press = new MPL115A2_Pressure(&mpl115a2, "UUID", "varCode");  // Baraometric pressure in kPa
 //  Resolution is 0.15 kPa
 //  Accuracy is ±1 kPa
 //  Range is 50 to 115 kPa
-Variable *mpl115a2Temp = new MPL115A2_Temp(&mpl115a2, "UUID", "customVarCode");  // Temperature in °C
+Variable *mpl115a2Temp = new MPL115A2_Temp(&mpl115a2, "UUID", "varCode");  // Temperature in °C
 ```

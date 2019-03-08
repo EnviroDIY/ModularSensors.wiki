@@ -9,13 +9,13 @@ The Arduino pin controlling power on/off is all that is required for the constru
 TIINA219 ina219(I2CPower, INA219i2c_addr, measurementsToAverage);
 ```
 
-The one available variable is:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The one available variable is:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the current, voltage, and power variable objects for the Nanolevel and return variable-type pointers to them
-Variable *inaCurrent = new TIINA219_Current(&ina219, "UUID", "customVarCode");  // current in milliamps
-Variable *inaVolt = new TIINA219_Volt(&ina219, "UUID", "customVarCode");  // bus voltage in volts
-Variable *inaPower = new TIINA219_Power(&ina219, "UUID", "customVarCode");  // power draw in milliwatts
+Variable *inaCurrent = new TIINA219_Current(&ina219, "UUID", "varCode");  // current in milliamps
+Variable *inaVolt = new TIINA219_Volt(&ina219, "UUID", "varCode");  // bus voltage in volts
+Variable *inaPower = new TIINA219_Power(&ina219, "UUID", "varCode");  // power draw in milliwatts
 // Range:  0±26V, ±3.2amps
 // Accuracy is < ± 1%
 // Resolution: 0.8mA (12-bit), 0.001V

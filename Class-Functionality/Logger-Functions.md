@@ -6,7 +6,7 @@ Our main reason to unify the output from many sensors and variables is to easily
 
 #### Setup and initialization functions:
 
-- **Logger(const char *loggerID, uint16_t loggingIntervalMinutes, int8_t SDCardPin, int8_t mcuWakePin, VariableArray *inputArray)** - The constructor; creates the logger object.  Note that the variableList[], and loggerID are pointers.  The SDCardPin is the pin of the chip select/slave select for the SPI connection to the SD card.
+- **Logger(const char *loggerID, uint16_t loggingIntervalMinutes, int8_t SDCardSSPin, int8_t mcuWakePin, VariableArray *inputArray)** - The constructor; creates the logger object.  Note that the variableList[], and loggerID are pointers.  The SDCardSSPin is the pin of the chip select/slave select for the SPI connection to the SD card.
 - **getLoggerID()** - Returns a pointer to the loggerID.  This is the same value that is entered in the constructor.
 - **setSamplingFeatureUUID(const char \*samplingFeatureUUID)** - Sets the universally unique identifier (UUID or GUID) of the sampling feature.  Note that the input is a pointer to the samplingFeatureUUID.
 - **getSamplingFeatureUUID()** - Returns a pointer to the universally unique identifier (UUID or GUID) of the sampling feature.
@@ -55,7 +55,6 @@ A note about timezones:  It is possible to create multiple logger objects in you
 
 #### Functions for the processor sleep modes:
 
-- **setupSleep()** - Sets up the processor sleep mode and the interrupts to wake the processor back up.  This should be called in the setup function.
 - **systemSleep()** - Puts the system into deep sleep mode.  This should be called at the very end of the loop function.  Please keep in mind that this does NOT call the wake and sleep functions of the sensors themselves; you must call those separately.  (This separation is for timing reasons.)
 
 #### Functions for logging data:

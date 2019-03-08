@@ -14,15 +14,15 @@ The main constructor for the sensor object is:
 ZebraTechDOpto dopto(*DOptoDI12address, SDI12Power, SDI12Data, measurementsToAverage);
 ```
 
-The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The three available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the dissolved oxygen percent, dissolved oxygen concentration, and temperature variable objects for the D-Opto and return variable-type pointers to them
-Variable *doptoTemp = new ZebraTechDOpto_Temp(&ctd, "UUID", "customVarCode");  // Temperature in °C
+Variable *doptoTemp = new ZebraTechDOpto_Temp(&ctd, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.01°C
 //  Accuracy is ± 0.1°C
-Variable *doptoDOpct = new ZebraTechDOpto_DOpct(&ctd, "UUID", "customVarCode");  // Dissolved oxygen percent saturation
-Variable *doptoDOmgl = new ZebraTechDOpto_DOmgL(&ctd, "UUID", "customVarCode");  // Dissolved oxygen concentration in ppm (mg/L)
+Variable *doptoDOpct = new ZebraTechDOpto_DOpct(&ctd, "UUID", "varCode");  // Dissolved oxygen percent saturation
+Variable *doptoDOmgl = new ZebraTechDOpto_DOmgL(&ctd, "UUID", "varCode");  // Dissolved oxygen concentration in ppm (mg/L)
 //  Resolution is 0.01% / 0.001 PPM
 //  Accuracy is 1% of reading or 0.02PPM, whichever is greater
 ```

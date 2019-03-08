@@ -33,7 +33,7 @@ These functions are also available for each sensor, but should be used with caut
 - **verifyAndAddMeasurementResult()** - This verifies that a measurement is OK (ie, not -9999) before adding it to the sensor's result array.  This is used to prevent real values from being averaged with -9999 returns.
 - **averageMeasurements()** - Averages the values in the sensor's result array.
 - **notifyVariables()** - Notifies attached variables of new values.  It is the sensor's job to notify variables!
-- **registerVariable()** - The compliment to a variable's "attachSensor(int varNum, Sensor \*parentSense)" function.  These functions tie the variable and sensor together.  This is generally called by the variable, not by the sensor.
+- **registerVariable()** - The compliment to a variable's "attachSensor(Sensor \*parentSense)" function.  These functions tie the variable and sensor together.  This is generally called by the variable, not by the sensor.
 - **checkPowerOn()** - Returns true if a sensors assigned power pin is currently "HIGH."
 - **isWarmedUp()** - Checks whether or not enough time has passed between the sensor receiving power and being ready to respond to logger commands.
 - **waitForWarmUp()** - Delays until time is passed for sensor warm-up.

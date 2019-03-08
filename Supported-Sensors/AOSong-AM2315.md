@@ -10,15 +10,15 @@ The only input needed for the sensor constructor is the Arduino pin controlling 
 AOSongAM2315 am2315(I2CPower, measurementsToAverage);
 ```
 
-The two available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the temperature and humidity variable objects for the AM2315 and return variable-type pointers to them
-Variable *am2315Humid = new AOSongAM2315_Humidity(&am2315, "UUID", "customVarCode");  // Percent relative humidity
+Variable *am2315Humid = new AOSongAM2315_Humidity(&am2315, "UUID", "varCode");  // Percent relative humidity
 //  Resolution is 0.1 % RH (16 bit)
 //  Accuracy is ± 2 % RH
 //  Range is 0 - 100 % RH
-Variable *am2315Temp= new AOSongAM2315_Temp(&am2315, "UUID", "customVarCode");  // Temperature in °C
+Variable *am2315Temp= new AOSongAM2315_Temp(&am2315, "UUID", "varCode");  // Temperature in °C
 // Resolution is 0.1°C (16 bit)
 // Accuracy is ±0.1°C
 // Range is -40°C to +125°C

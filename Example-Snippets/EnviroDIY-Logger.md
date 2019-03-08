@@ -3,9 +3,9 @@
 ```cpp
 // Import Logger Module
 #include <publishers/EnviroDIYPublisher.h>
-// Create a new logger instance
+// Create a logger instance
 #include <LoggerBase.h>
-Logger dataLogger(LoggerID, loggingInterval, sdCardPin, wakePin, &varArray);
+Logger dataLogger;
 
 // Create a data publisher for the EnviroDIY/WikiWatershed POST endpoint
 #include <publishers/DreamHostPublisher.h>
@@ -30,8 +30,8 @@ EnviroDIYPOST.setToken(registrationToken);
 // Attach the modem to the logger
 dataLogger.attachModem(modem);
 
-// Begin the logger;
-dataLogger.begin();
+// Begin the variable array[s], logger[s], and publisher[s];
+dataLogger.begin(LoggerID, loggingInterval, &varArray);
 ```
 
 _Within the main loop function_, all logging and sending of data can be done using a single program line.  Because the built-in log functions already handle sleeping and waking the board processor, **there cannot be nothing else within the loop function.**  This is a wonderful helper if you are setting up your logger to do only the "normal" things.  Please keep in mind, _this is not the only option_.

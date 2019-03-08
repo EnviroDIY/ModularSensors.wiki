@@ -12,23 +12,23 @@ The main constructor for the sensor object is:
 
 ```cpp
 #include <sensors/DecagonCTD.h>
-// Create and return the Decagon CTD sensor object
+// Create the Decagon CTD sensor object
 DecagonCTD ctd(CTDSDI12address, SDI12Power, SDI12Data, measurementsToAverage);
 ```
 
-The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The three available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the Conductivity, Temperature, and Water Depth variables for the CTD and return variable-type pointers to them
-Variable *ctdCond = new DecagonCTD_Cond(&ctd, "UUID", "customVarCode");  // Conductivity in µS/cm
+Variable *ctdCond = new DecagonCTD_Cond(&ctd, "UUID", "varCode");  // Conductivity in µS/cm
 //  Resolution is 0.001 mS/cm = 1 µS/cm
 //  Accuracy is ±0.01mS/cm or ±10% (whichever is greater)
 //  Range is 0 – 120 mS/cm (bulk)
-Variable *ctdTemp = new DecagonCTD_Temp(&ctd, "UUID", "customVarCode");  // Temperature in °C
+Variable *ctdTemp = new DecagonCTD_Temp(&ctd, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1°C
 //  Accuracy is ±1°C
 //  Range is -11°C to +49°C
-Variable *ctdDepth = new DecagonCTD_Depth(&ctd, "UUID", "customVarCode");  // Water depth in mm
+Variable *ctdDepth = new DecagonCTD_Depth(&ctd, "UUID", "varCode");  // Water depth in mm
 //  Resolution is 2 mm
 //  Accuracy is ±0.05% of full scale
 //  Range is 0 to 5 m or 0 to 10 m, depending on model

@@ -5,9 +5,9 @@ To set up logging, you must first include the appropriate logging module and cre
 ```cpp
 // Import Logger Module
 #include <LoggerBase.h>
-// Create a new logger instance
+// Create a logger instance
 #include <LoggerBase.h>
-Logger dataLogger(LoggerID, loggingInterval, sdCardPin, wakePin, &varArray);
+Logger dataLogger;
 Logger logger;
 ```
 
@@ -36,8 +36,8 @@ void setup()
     // OPTIONAL - specify a pin for entering testing mode
     setTestingModePin(int buttonPin);
     
-    // Begin the logger;
-    logger.begin();
+    // Begin the variable array[s], logger[s], and publisher[s];
+    logger.begin(LoggerID, loggingInterval, &varArray);
 }
 ```
 

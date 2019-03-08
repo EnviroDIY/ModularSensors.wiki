@@ -9,11 +9,11 @@ All constructor arguments are optional, but the first argument is for the I2C ad
 RainCounterI2C tip(RainCounterI2CAddress, depthPerTipEvent);
 ```
 
-The two available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the tips and rain depth variable objects for the rain counter and return variable-type pointers to them
-Variable *rainTips = new RainCounterI2C_Tips(&tip, "UUID", "customVarCode");  // raw count of tips
-Variable *rainDepth = new RainCounterI2C_Depth(&tip, "UUID", "customVarCode");  // rain depth in mm
+Variable *rainTips = new RainCounterI2C_Tips(&tip, "UUID", "varCode");  // raw count of tips
+Variable *rainDepth = new RainCounterI2C_Depth(&tip, "UUID", "varCode");  // rain depth in mm
 // Range, accuracy, and resolution depend on the actual tipping bucket module
 ```

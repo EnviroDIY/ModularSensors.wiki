@@ -18,7 +18,7 @@ The sensor constructor requires as input: the sensor modbus address,  a stream i
 
 By default, this library cuts power to the sensors between readings, causing them to lose track of their brushing interval.  The library manually activates the brushes as part of the "wake" command.  There are currently no other ways to set the brushing interval in this library.
 
-The various sensor and variable constructors are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The various sensor and variable constructors are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ### Y502-A or Y504-A Optical Dissolved Oxygen Sensor
 
@@ -28,15 +28,15 @@ The various sensor and variable constructors are:  (UUID and customVarCode are o
 // Create and return the Y504 DO sensor object
 YosemitechY504 y504(y504ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the dissolved oxygen percent, dissolved oxygen concentration, and temperature variable objects for the Y504 and return variable-type pointers to them
-Variable *y504DOpct = new YosemitechY504_DOpct(&y504, "UUID", "customVarCode");  // DO percent saturation
+Variable *y504DOpct = new YosemitechY504_DOpct(&y504, "UUID", "varCode");  // DO percent saturation
 //  Resolution is 0.00000005 %
 //  Accuracy is ± 1 %
 //  Range is 0-200% Saturation
-Variable *y504DOmgL = new YosemitechY504_DOmgL(&y504, "UUID", "customVarCode");  // DO concentration in mg/L, calculated from percent saturation
+Variable *y504DOmgL = new YosemitechY504_DOmgL(&y504, "UUID", "varCode");  // DO concentration in mg/L, calculated from percent saturation
 //  Resolution is 0.000000005 mg/L
 //  Accuracy is 1%
 //  Range is 0-20mg/L or 0-200% Air Saturation
-Variable *y504Temp = new YosemitechY504_Temp(&y504, "UUID", "customVarCode");  // Temperature in °C
+Variable *y504Temp = new YosemitechY504_Temp(&y504, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -50,11 +50,11 @@ Variable *y504Temp = new YosemitechY504_Temp(&y504, "UUID", "customVarCode");  /
 // Create and return the Y510-B turbidity sensor object
 YosemitechY510 y510(y510ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the turbidity and temperature variable objects for the Y510 and return variable-type pointers to them
-Variable *y510Turb = new YosemitechY510_Turbidity(&y510, "UUID", "customVarCode");  // Turbidity in NTU
+Variable *y510Turb = new YosemitechY510_Turbidity(&y510, "UUID", "varCode");  // Turbidity in NTU
 //  Resolution is 0.0000002 NTU
 //  Accuracy is ± 5 % or 0.3 NTU
 //  Range is 0.1 to 1000 NTU
-Variable *y510Temp = new YosemitechY510_Temp(&y510, "UUID", "customVarCode");  // Temperature in °C
+Variable *y510Temp = new YosemitechY510_Temp(&y510, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -68,11 +68,11 @@ Variable *y510Temp = new YosemitechY510_Temp(&y510, "UUID", "customVarCode");  /
 // Create and return the Y511-A turbidity sensor object
 YosemitechY511 y511(y511ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the turbidity and temperature variable objects for the Y511 and return variable-type pointers to them
-Variable *y511Turb = new YosemitechY511_Turbidity(&y511, "UUID", "customVarCode");  // Turbidity in NTU
+Variable *y511Turb = new YosemitechY511_Turbidity(&y511, "UUID", "varCode");  // Turbidity in NTU
 //  Resolution is 0.0000002 NTU
 //  Accuracy is ± 5 % or 0.3 NTU
 //  Range is 0.1 to 1000 NTU
-Variable *y511Temp = new YosemitechY511_Temp(&y511, "UUID", "customVarCode");  // Temperature in °C
+Variable *y511Temp = new YosemitechY511_Temp(&y511, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -86,11 +86,11 @@ Variable *y511Temp = new YosemitechY511_Temp(&y511, "UUID", "customVarCode");  /
 // Create and return the Y514 chlorophyll sensor object
 YosemitechY514 y514(y514ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the chlorophyll concentration and temperature variable objects for the Y514 and return variable-type pointers to them
-Variable *y514Chloro = new YosemitechY514_Chlorophyll(&y514, "UUID", "customVarCode");  // Chlorophyll concentration in µg/L
+Variable *y514Chloro = new YosemitechY514_Chlorophyll(&y514, "UUID", "varCode");  // Chlorophyll concentration in µg/L
 //  Resolution is 0.1 µg/L / 0.1 RFU
 //  Accuracy is ± 1 %
 //  Range is 0 to 400 µg/L or 0 to 100 RFU
-Variable *y514Temp = new YosemitechY514_Temp(&y514, "UUID", "customVarCode");  // Temperature in °C
+Variable *y514Temp = new YosemitechY514_Temp(&y514, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -104,11 +104,11 @@ Variable *y514Temp = new YosemitechY514_Temp(&y514, "UUID", "customVarCode");  /
 // Create and return the Y520 conductivity sensor object
 YosemitechY520 y520(y520ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the specific conductance and temperature variable objects for the Y520 and return variable-type pointers to them
-Variable *y520Cond = new YosemitechY520_Cond(&y520, "UUID", "customVarCode");  // Conductivity in µS/cm
+Variable *y520Cond = new YosemitechY520_Cond(&y520, "UUID", "varCode");  // Conductivity in µS/cm
 //  Resolution is 0.1 µS/cm
 //  Accuracy is ± 1 % Full Scale
 //  Range is 1 µS/cm to 200 mS/cm
-Variable *y520Temp = new YosemitechY520_Temp(&y520, "UUID", "customVarCode");  // Temperature in °C
+Variable *y520Temp = new YosemitechY520_Temp(&y520, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -122,15 +122,15 @@ Variable *y520Temp = new YosemitechY520_Temp(&y520, "UUID", "customVarCode");  /
 // Create and return the Y532 pH sensor object
 YosemitechY532 y532(y532ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the pH, voltage, and temperature variable objects for the Y532 and return variable-type pointers to them
-Variable *y532pH = new YosemitechY532_pH(&y532, "UUID", "customVarCode");  // pH
+Variable *y532pH = new YosemitechY532_pH(&y532, "UUID", "varCode");  // pH
 //  Resolution is 0.01 pH units
 //  Accuracy is ± 0.1 pH units
 //  Range is 2 to 12 pH units
-Variable *y532Volt = new YosemitechY532_Voltage(&y532, "UUID", "customVarCode");  // Electrode electrical potential in mV
+Variable *y532Volt = new YosemitechY532_Voltage(&y532, "UUID", "varCode");  // Electrode electrical potential in mV
 // Resolution is 1 mV
 // Accuracy is ± 20 mV
 // Range is -999 ~ 999 mV
-Variable *y532Temp = new YosemitechY532_Temp(&y532, "UUID", "customVarCode");  // Temperature in °C
+Variable *y532Temp = new YosemitechY532_Temp(&y532, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -144,15 +144,15 @@ Variable *y532Temp = new YosemitechY532_Temp(&y532, "UUID", "customVarCode");  /
 // Create and return the Y533 ORP sensor object
 YosemitechY533 y533(y533ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the pH, voltage, and temperature variable objects for the Y533 and return variable-type pointers to them
-Variable *y533pH = new YosemitechY533_pH(&y533, "UUID", "customVarCode");  // pH
+Variable *y533pH = new YosemitechY533_pH(&y533, "UUID", "varCode");  // pH
 //  Resolution is 0.01 pH units
 //  Accuracy is ± 0.1 pH units
 //  Range is 2 to 12 pH units
-Variable *y533Volt = new YosemitechY533_Voltage(&y533, "UUID", "customVarCode");  // Electrode electrical potential in mV
+Variable *y533Volt = new YosemitechY533_Voltage(&y533, "UUID", "varCode");  // Electrode electrical potential in mV
 // Resolution is 1 mV
 // Accuracy is ± 20 mV
 // Range is -999 ~ 999 mV
-Variable *y533Temp = new YosemitechY533_Temp(&y533, "UUID", "customVarCode");  // Temperature in °C
+Variable *y533Temp = new YosemitechY533_Temp(&y533, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
@@ -166,15 +166,15 @@ Variable *y533Temp = new YosemitechY533_Temp(&y533, "UUID", "customVarCode");  /
 // Create and return the Y5550 COD/UV254 sensor object
 YosemitechY550 y550(y550ModbusAddress, modbusSerial, powerPin1, powerPin2, max485EnablePin, measurementsToAverage);
 // Create the COD, turbidity, and temperature variable objects for the Y550 and return variable-type pointers to them
-Variable *y550COD = new YosemitechY550_COD(&y550, "UUID", "customVarCode");  // COD in mg/L equiv. KHP
+Variable *y550COD = new YosemitechY550_COD(&y550, "UUID", "varCode");  // COD in mg/L equiv. KHP
 //  Resolution is 0.01 mg/L COD
 //  Accuracy is ??
 //  Range is 0.75 to 370 mg/L COD (equiv. KHP) 0.2 - 150 mg/L TOC (equiv. KHP)
-Variable *y550Turb = new YosemitechY550_Turbidity(&y550, "UUID", "customVarCode");  // Turbidity in NTU
+Variable *y550Turb = new YosemitechY550_Turbidity(&y550, "UUID", "varCode");  // Turbidity in NTU
 //  Resolution is 0.0000002 NTU
 //  Accuracy is ± 5 % or 0.3 NTU
 //  Range is 0.1 to 1000 NTU
-Variable *y550Temp = new YosemitechY550_Temp(&y550, "UUID", "customVarCode");  // Temperature in °C
+Variable *y550Temp = new YosemitechY550_Temp(&y550, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.00000001 °C
 //  Accuracy is ± 0.2°C
 //  Range is 5°C to + 45°C
@@ -188,35 +188,35 @@ Variable *y550Temp = new YosemitechY550_Temp(&y550, "UUID", "customVarCode");  /
 // Create and return the Y4000 multiparameter sonde sensor object
 YosemitechY4000 y4000(YosemitechY4000, modbusSerial, modbusPower, max485EnablePin, measurementsToAverage);
 // Create all of the variable objects for the Y4000 and return variable-type pointers to them
-Variable *y4000DOmgl = new YosemitechY4000_DOmgL(&y4000, "UUID", "customVarCode");  // DO concentration in mg/L, calculated from percent saturation
+Variable *y4000DOmgl = new YosemitechY4000_DOmgL(&y4000, "UUID", "varCode");  // DO concentration in mg/L, calculated from percent saturation
 //  Resolution is 0.01 mg/L
 //  Accuracy is ± 0.3 mg/L
 //  Range is 0-20mg/L or 0-200% Air Saturation
-Variable *y4000Turb = new YosemitechY4000_Turbidity(&y4000, "UUID", "customVarCode");  // Turbidity in NTU
+Variable *y4000Turb = new YosemitechY4000_Turbidity(&y4000, "UUID", "varCode");  // Turbidity in NTU
 //  Resolution is 0.0000002 NTU
 //  Accuracy is ± 5 % or 0.3 NTU
 //  Range is 0.1 to 1000 NTU
-Variable *y4000Cond = new YosemitechY4000_Cond(&y4000, "UUID", "customVarCode");  // Conductivity in µS/cm
+Variable *y4000Cond = new YosemitechY4000_Cond(&y4000, "UUID", "varCode");  // Conductivity in µS/cm
 //  Resolution is 0.1 µS/cm
 //  Accuracy is ± 1 % Full Scale
 //  Range is 1 µS/cm to 200 mS/cm
-Variable *y4000pH = new YosemitechY4000_pH(&y4000, "UUID", "customVarCode");  // pH
+Variable *y4000pH = new YosemitechY4000_pH(&y4000, "UUID", "varCode");  // pH
 //  Resolution is 0.01 pH units
 //  Accuracy is ± 0.1 pH units
 //  Range is 2 to 12 pH units
-Variable *y4000Temp = new YosemitechY4000_Temp(&y4000, "UUID", "customVarCode");  // Temperature in °C
+Variable *y4000Temp = new YosemitechY4000_Temp(&y4000, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1 °C
 //  Accuracy is ± 0.2°C
 //  Range is 0°C to + 50°C
-Variable *y4000ORP = new YosemitechY4000_ORP(&y4000, "UUID", "customVarCode");  // Electrode electrical potential in mV
+Variable *y4000ORP = new YosemitechY4000_ORP(&y4000, "UUID", "varCode");  // Electrode electrical potential in mV
 // Resolution is 1 mV
 // Accuracy is ± 20 mV
 // Range is -999 ~ 999 mV
-Variable *y4000Chloro = new YosemitechY4000_Chlorophyll(&y4000, "UUID", "customVarCode");  // Chlorophyll concentration in µg/L
+Variable *y4000Chloro = new YosemitechY4000_Chlorophyll(&y4000, "UUID", "varCode");  // Chlorophyll concentration in µg/L
 //  Resolution is 0.1 µg/L / 0.1 RFU
 //  Accuracy is ± 1 %
 //  Range is 0 to 400 µg/L or 0 to 100 RFU
-Variable *y4000BGA = new YosemitechY4000_BGA(&y4000, "UUID", "customVarCode");  // blue-green algae concentration in µg/L
+Variable *y4000BGA = new YosemitechY4000_BGA(&y4000, "UUID", "varCode");  // blue-green algae concentration in µg/L
 //  Resolution is 0.01 µg/L / 0.01 RFU
 //  Accuracy is ±  0.04ug/L PC
 //  Range is 0 to 100 µg/L or 0 to 100 RFU

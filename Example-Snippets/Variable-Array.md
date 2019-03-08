@@ -6,12 +6,12 @@ The asterisk must be put in front of the variable name to indicate that it is a 
 
 ```cpp
 // Create new variable objects in an array named "variableList" using the "new" keyword
-// UUID's and customVarCodes are optional
+// UUID's and varCodes are optional
 Variable \*variableList[] = {
-    new Sensor1_Variable1(&parentSensor1, "UUID", "customVarCode1"),
-    new Sensor1_Variable2(&parentSensor1, "UUID", "customVarCode2"),
+    new Sensor1_Variable1(&parentSensor1, "UUID", "varCode1"),
+    new Sensor1_Variable2(&parentSensor1, "UUID", "varCode2"),
     ...
-    new SensorX_VariableX(&parentSensorX, "UUID", "customVarCodeX")
+    new SensorX_VariableX(&parentSensorX, "UUID", "varCodeX")
 };
 // Count the number of variables in the array (you can count them manually, too)
 int variableCount = sizeof(variableList) / sizeof(variableList[0]);
@@ -27,9 +27,9 @@ You can also create and name variable pointer objects outside of the array and t
 // NOTE:  We are actually creating subclasses of variables here (tied to particular
 // sensors) but returning pointers to the variable superclass as required for
 // the variable array.
-Variable *var1 = new sensor1_var1(&parentSensor1, "UUID", "customVarCode1");
-Variable *var2 = new sensor1_var2(&parentSensor1, "UUID", "customVarCode1");
-Variable *var3 = new sensor2_var1(&parentSensor2, "UUID", "customVarCode1");
+Variable *var1 = new sensor1_var1(&parentSensor1, "UUID", "varCode1");
+Variable *var2 = new sensor1_var2(&parentSensor1, "UUID", "varCode1");
+Variable *var3 = new sensor2_var1(&parentSensor2, "UUID", "varCode1");
 
 // Create a calculated measured variable object and return a pointer to it
 float calculationFunction(void)
@@ -41,7 +41,7 @@ Variable *calcVar4 = new Variable(calculationFunction, "varName",
                                   "UUID", "varCode");
 
 // Continue creating variables..
-Variable *varX = new sensorX_varX(&parentSensorX, "UUID", "customVarCodeX");
+Variable *varX = new sensorX_varX(&parentSensorX, "UUID", "varCodeX");
 
 // Put the already created variable type pointers into an array
 Variable \*variableList[] = {

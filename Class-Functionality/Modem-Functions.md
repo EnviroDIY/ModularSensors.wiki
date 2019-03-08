@@ -32,11 +32,11 @@ HardwareSerial &modemSerial = Serial1;  // Use hardware serial if possible
 // Create a variable for the modem baud rate - this will be used in the begin function for the port
 const long modemBaud = 9600;
 
-// Create a new TinyGSM modem to run on that serial port and return a pointer to it
+// Create a TinyGSM modem to run on that serial port
 TinyGsm *tinyModem = new TinyGsm(modemSerial);
 
-// Create a new TCP client on that modem and return a pointer to it
-TinyGsmClient *tinyClient = new TinyGsmClient(*tinyModem);
+// Create a TCP client on that modem
+TinyGsmClient tinyClient(tinyModem);
 
 ```
 
@@ -65,8 +65,8 @@ With the wake and sleep functions set, you can create the loggerModem instance w
 // Create the loggerModem instance
 #include <LoggerModem.h>
 // A "loggerModem" is a combination of a TinyGSM Modem, a Client, and functions for wake and sleep
-loggerModem modem(modemVccPin, modemStatusPin, modemStatusLevel, modemWakeFxn, modemSleepFxn, tinyModem, tinyClient, apn);  // for cellular modems
-// loggerModem modem(modemVccPin, modemStatusPin, modemStatusLevel, modemWakeFxn, modemSleepFxn, tinyModem, tinyClient, wifiId, wifiPwd);  // for WiFi modems
+loggerModem modem(modemVccPin, modemStatusPin, modemStatusLevel, modemWakeFxn, modemSleepFxn, &tinyModem, &tinyClient, apn);  // for cellular modems
+// loggerModem modem(modemVccPin, modemStatusPin, modemStatusLevel, modemWakeFxn, modemSleepFxn, &tinyModem, &tinyClient, wifiId, wifiPwd);  // for WiFi modems
 ```
 
 - The **vcc33Pin** is the pin that controls whether or not the modem itself is powered.  Use -1 if your modem is always receiving power or if you want to control modem power independently.  (And make sure that you really do power your modem!)
@@ -92,8 +92,8 @@ As mentioned above, the cellular modems themselves are also sensors with the fol
 ```cpp
 // Create the RSSI and signal strength variable objects for the modem and return
 // variable-type pointers to them
-Variable *modemRSSI = Modem_RSSI(&modem, "UUID", "customVarCode");  // Received Signal Strength Indication, in dB
-Variable *modemSinalPct = Modem_SignalPercent(&modem, "UUID", "customVarCode");  // "Percent" signal strength
+Variable *modemRSSI = Modem_RSSI(&modem, "UUID", "varCode");  // Received Signal Strength Indication, in dB
+Variable *modemSinalPct = Modem_SignalPercent(&modem, "UUID", "varCode");  // "Percent" signal strength
 ```
 
 The major difference between a "modem" sensor and any other sensor is the power-up method.  The normal ```powerUp()``` and ```powerDown()``` functions used by every other sensor do not work, the modem will only go on with the ```modemPowerUp()``` function and off with the ```modemSleepPowerDown()``` function.  This special functionality is in place because it is assumed that you will want the modem to be on to connect to the internet and send out data, even after the power has been cut to other sensors.

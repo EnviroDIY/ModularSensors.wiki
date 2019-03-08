@@ -11,11 +11,11 @@ The TI ADS1115 (also ADS1113 or ADS1114) is supported by default, but if you wis
 ApogeeSQ212 SQ212(SQ212Power, SQ212ADSChannel, ADSi2c_addr, measurementsToAverage);
 ```
 
-The one available variable is:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The one available variable is:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the PAR variable object for the Apogee SQ-212 and return a variable-type pointer to it
-Variable *sq212PAR = new ApogeeSQ212_PAR(&SQ212, "UUID", "customVarCode");  // Photosynthetically Active Radiation (PAR), in units of μmol m-2 s-1, or microeinsteins per square meter per second
+Variable *sq212PAR = new ApogeeSQ212_PAR(&SQ212, "UUID", "varCode");  // Photosynthetically Active Radiation (PAR), in units of μmol m-2 s-1, or microeinsteins per square meter per second
 //  Accuracy is ± 0.5%
 //  Range is 0 to 2500 µmol m-2 s-1
 //  Resolution:

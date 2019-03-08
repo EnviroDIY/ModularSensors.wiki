@@ -20,11 +20,11 @@ _If and only if you have exactly one sensor attached on your OneWire pin or bus_
 MaximDS18 ds18(powerPin, dataPin, measurementsToAverage);
 ```
 
-The single available variable is:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The single available variable is:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the temperature variable object for the DS18 and return a variable-type pointer to it
-MaximDS18_Temp(&ds18, "UUID", "customVarCode");  // Temperature in °C
+MaximDS18_Temp(&ds18, "UUID", "varCode");  // Temperature in °C
 // Resolution is between 0.0625°C (12 bit) and 0.5°C (9-bit)
 // Accuracy is ±0.5°C from -10°C to +85°C for DS18S20 and DS18B20, ±2°C for DS1822 and MAX31820
 // Range is -55°C to +125°C (-67°F to +257°F)

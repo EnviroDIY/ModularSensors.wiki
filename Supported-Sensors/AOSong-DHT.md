@@ -10,19 +10,19 @@ The Arduino pin controlling power on/off, the Arduino pin receiving data, and th
 AOSongDHT dht(DHTPower, DHTPin, dhtType, measurementsToAverage);
 ```
 
-The three available variables are:  (UUID and customVarCode are optional; UUID must always be listed first.)
+The three available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
 ```cpp
 // Create the temperature, humidity, and heat index variable objects for the DHT and return variable-type pointers to them
-Variable *dhtHumid = new AOSongDHT_Humidity(&dht, "UUID", "customVarCode");  // Percent relative humidity
+Variable *dhtHumid = new AOSongDHT_Humidity(&dht, "UUID", "varCode");  // Percent relative humidity
 //  Resolution is 0.1 % RH for DHT22 and 1 % RH for DHT11
 //  Accuracy is ± 2 % RH for DHT22 and ± 5 % RH for DHT11
 //  Range is 0 to 100 % RH
-Variable *dhtTemp = new AOSongDHT_Temp(&dht, "UUID", "customVarCode");  // Temperature in °C
+Variable *dhtTemp = new AOSongDHT_Temp(&dht, "UUID", "varCode");  // Temperature in °C
 //  Resolution is 0.1°C
 //  Accuracy is ±0.5°C for DHT22 and ± ±2°C for DHT11
 //  Range is -40°C to +80°C
-Variable *dhtHI = new AOSongDHT_HI(&dht, "UUID", "customVarCode");  // Calculated Heat Index
+Variable *dhtHI = new AOSongDHT_HI(&dht, "UUID", "varCode");  // Calculated Heat Index
 //  Resolution is 0.1°C
 //  Accuracy is ±0.5°C for DHT22 and ± ±2°C for DHT11
 //  Range is -40°C to +80°C
