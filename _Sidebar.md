@@ -19,7 +19,7 @@
   - [Specialized Loops](https://github.com/EnviroDIY/ModularSensors/wiki/Specialized-Loops)
 - FAQ's
   - [Arduino Streams](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)
-  - [Power Draw over Data Lines](https://github.com/EnviroDIY/ModularSensors/wiki/Parasitic-Power)
+  - [Power Draw over Data Lines](https://github.com/EnviroDIY/ModularSensors/wiki/Power-Parasites)
   - [Code Debugging](https://github.com/EnviroDIY/ModularSensors/wiki/Code-Debugging)
 - [Processor Compatibility](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Compatibility)
 - Supported Web Services
