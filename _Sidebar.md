@@ -45,7 +45,7 @@
   - [TI ADS1115 Voltage](https://github.com/EnviroDIY/ModularSensors/wiki/TI-ADS1115-Voltage)
   - [Freescale MPL115A2](https://github.com/EnviroDIY/ModularSensors/wiki/Freescale-MPL115A2)
   - [Keller Level Transmitters](https://github.com/EnviroDIY/ModularSensors/wiki/Keller-Level)
-  - [MaxBotix MaxSonar](https://github.com/EnviroDIY/ModularSensors/wiki/MaxBotix-MaxSonar)
+  - [MaxBotix MaxSonar](https://github.com/EnviroDIY/ModularSensors/wiki/MaxBotix-Max-Sonar)
   - [Maxim DS18](https://github.com/EnviroDIY/ModularSensors/wiki/Maxim-DS18)
   - [Maxim DS3231](https://github.com/EnviroDIY/ModularSensors/wiki/Maxim-DS3231)
   - [Measurement Specialties MS5803](https://github.com/EnviroDIY/ModularSensors/wiki/Measurement-Specialties-MS5803)
