@@ -27,10 +27,14 @@
   - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Functions)
 - Supported Sensors
   - Modems
-    - [Digi XBee's](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
+    - [Digi XBee](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
+    - [ESP8266](https://github.com/EnviroDIY/ModularSensors/wiki/ESP8266)
+    - [QuectelBG96](https://github.com/EnviroDIY/ModularSensors/wiki/QuectelBG96)
+    - [Sequans Monarch](https://github.com/EnviroDIY/ModularSensors/wiki/Sequans-Monarch)
+    - [SIM7000](https://github.com/EnviroDIY/ModularSensors/wiki/SIM7000)
+    - [SIM800](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800)
     - [Sodaq GPRSBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-GPRSBee)
     - [Sodaq uBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-uBee)
-    - [Adafruit Fona](https://github.com/EnviroDIY/ModularSensors/wiki/Adafruit-Fona)
   - [Apogee SQ-212](https://github.com/EnviroDIY/ModularSensors/wiki/Apogee-SQ212)
   - [AOSong AM2315](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-AM2315)
   - [AOSong DHT](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-DHT)

@@ -14,7 +14,7 @@ The three available variables are:  (UUID and varCode are optional; UUID must al
 
 ```cpp
 // Create the sample number, battery voltage, and free RAM variable objects for the processor and return variable-type pointers to them
-Variable *mcuBoardBatt = new ProcessorStats_Batt(&mcuBoard, "UUID", "varCode");  // Current battery voltage in volts
+Variable *mcuBoardBatt = new ProcessorStats_Battery(&mcuBoard, "UUID", "varCode");  // Current battery voltage in volts
 //  Resolution is 0.005V (10 bit ADC)
 //  Range is 0 to 5 V
 Variable *mcuBoardAvailableRAM = new ProcessorStats_FreeRam(&mcuBoard, "UUID", "varCode");  // Amount of free RAM in bits
