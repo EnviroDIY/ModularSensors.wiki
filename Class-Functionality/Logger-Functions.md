@@ -31,7 +31,7 @@ These return information about the VariableArray attached to the logger
 
 - **attachModem(loggerModem &modem)** - Attaches a loggerModem to the logger, which the logger then can use to send data to the internet.  See [Modem and Internet Functions](https://github.com/EnviroDIY/ModularSensors/wiki/Modem-Functions) for more information on how the modem must be set up before it is attached to the logger.  You must include an ampersand to tie in the already created modem!  If you do not attach a modem, you cannot send data to The EnviroDIY data portal!
 - **syncRTC()** - Takes advantage of the modem to synchronize the clock.  Returns true if successful.
-- **sendDataToRemotes()** - Calls all attached data publishers to send out the data.
+- **publishDataToRemotes()** - Calls all attached data publishers to send out the data.
 
 
 #### Timezone functions:
