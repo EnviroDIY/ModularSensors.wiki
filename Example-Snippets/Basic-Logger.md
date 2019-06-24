@@ -26,7 +26,7 @@ void setup()
     Serial.println(LoggerID);
 
     // Set the time zone and offset from the RTC
-    logger.setTimeZone(timeZone);
+    logger.setLoggerTimeZone(timeZone);
     logger.setTZOffset(offset);
 
     // OPTIONAL - specify a pin to give an alert when a measurement is taken

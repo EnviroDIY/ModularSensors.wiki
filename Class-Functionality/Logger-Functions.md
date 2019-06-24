@@ -36,19 +36,21 @@ These return information about the VariableArray attached to the logger
 
 #### Timezone functions:
 
-- **setTimeZone(int timeZone)** - Sets the timezone that you wish data to be logged in (in +/- hours from UTC).  _This must always be set!_
-- **getTimeZone()** - Returns the set timezone.
+- **setLoggerTimeZone(int timeZone)** - Sets the timezone that you wish data to be logged in (in +/- hours from UTC).  _This must always be set!_
+- **getLoggerTimeZone()** - Returns the setlogger timezone.
+- **setRTCTimeZone(int timeZone)** - Sets the timezone that your RTC is set in.  _I VERY STRONGLY recommend setting this to 0 - UTC!_
+- **getRTCTimeZone()** - Returns the set RTC timezone.
 - **setTZOffset(int offset)** - This sets the offset between the built-in clock and the timezone the data should be logged in.  If your clock is set in UTC, then the TZOffset should be the same as the TimeZone.  For example, if you would like your clock to be set in UTC but your data should be output in Eastern Standard Time, both setTimeZone and setTZOffset should be called with -5.  On the other hand, if your clock is already set EST, you do not need to call the setTZOffset function (or can call it with 0).
 A note about timezones:  It is possible to create multiple logger objects in your code if you want to log different sensors at different intervals, _but every logger object will always have the same timezone and timezone offset_.  If you attempt to call these functions more than once for different loggers, whatever value was called last will apply to every logger.
 - **getTZOffset()** - Returns the set timezone offset.
 
 #### Functions to access the clock in proper format and time zone:
 
-- **setRTClock(uint32_t timestamp)** - This synchronizes the real time clock with the provided timestamp, which should be a unix timestamp _in UTC_.
+- **setRTClock(uint32_t UTCEpochSeconds)** - This synchronizes the real time clock with the provided timestamp, which should be a unix timestamp _in UTC_.
 - **getNowEpoch()** - This gets the current epoch time (unix timestamp - number of seconds since Jan 1, 1970) and corrects it for the specified logger time zone offset.
-- **formatDateTime_ISO8601(DateTime dt)** - Formats a DateTime object into an ISO8601 formatted Arduino String.
-- **formatDateTime_ISO8601(uint32_t unixTime)** - Formats a unix timestamp into an ISO8601 formatted Arduino String.
-- **checkInterval()** - This returns true if the _current_ time is an even interval of the logging interval, otherwise false.  This uses getNowEpoch() to get the curernt time.
+- **formatDateTime_ISO8601(DateTime dt)** - Formats a DateTime object into an ISO8601 formatted Arduino String.  This function assumes the provided timestamp is in the LOGGER's timezone and adds the offset string accordingly.
+- **formatDateTime_ISO8601(uint32_t unixTime)** - Formats a unix timestamp into an ISO8601 formatted Arduino String.  This function assumes the provided timestamp is in the LOGGER's timezone and adds the offset string accordingly.
+- **checkInterval()** - This returns true if the _current_ time is an even interval of the logging interval, otherwise false.  This uses getNowEpoch() to get the current time.  NOTE:  when using this function, be aware that if your mcu takes more than 1ms to wake up, the checkInterval() function will not return a correctly.
 - **markTime()** - This sets static variables for the date/time - this is needed so that all data outputs (SD, EnviroDIY, serial printing, etc) print the same time for updating the sensors - even though the routines to update the sensors and to output the data may take several seconds.  It is not currently possible to output the instantaneous time an individual sensor was updated, just a single marked time.  By custom, this should be called before updating the sensors, not after.  If you do not call this function before saving or sending data, there will be no timestamps associated with your data.  This is called for you every time the checkInterval() function is run.
 - **checkMarkedInterval()** - This returns true if the _marked_ time is an even interval of the logging interval, otherwise false.  This uses the static time value set by markTime() to get the time.  It does not check the current time.
 

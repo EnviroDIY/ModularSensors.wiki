@@ -16,7 +16,7 @@ _Within the setup function_, you must then set the logger time zones and attach 
 
 ```cpp
 // Set the time zone and offset from the RTC
-EnviroDIYLogger.setTimeZone(timeZone);
+EnviroDIYLogger.setLoggerTimeZone(timeZone);
 EnviroDIYLogger.setTZOffset(offset);
 // OPTIONAL - specify a pin to give an alert when a measurement is taken
 // This should generally be a pin with an LED
