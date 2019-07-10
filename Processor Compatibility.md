@@ -3,6 +3,9 @@
 #### AtMega1284p ([EnviroDIY Mayfly](https://envirodiy.org/mayfly/), Sodaq Mbili, Mighty 1284)
 The Mayfly _is_ the test board for this library.  _Everything_ is designed to work with this processor.
 
+[Datasheet Summary](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-ATmega1284P-Datasheet-Summary.pdf)
+[Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-ATmega1284P-Datasheet.pdf)
+
 - If using a non-Mayfly 1284p board, an external DS3231 or DS3232 RTC is required and the interrupt pin from the clock must be connected to the MCU.  This RTC is already built into the Mayfly and the interrupt is connected at either pin A7 (default) or D10 (with solder jumper SJ1).
 - There is a single SPI port on pins 14 (MISO), 15 (SCK), and 13 (MOSI) on a Mayfly/Mbili or pins 6 (MISO), 7 (SCK), and 5 (MOSI) on a Mighty 1284 or other AtMega1284p.  Chip select/slave select is pin 12 on a Mayfly and card detect can be set to pin 18 with solder jumper 10.  CS/SS and CD pins may vary for other boards.
 - There is a single I2C (Wire) interface on pins 17 (SDA) and 16 (SCL).
@@ -16,6 +19,9 @@ ___
 
 #### AtSAMD21 (Arduino Zero, Adafruit Feather M0, Sodaq Autonomo)
 Fully supported
+
+[Datasheet Summary](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-SAMD21-Datasheet-Summary.pdf)
+[Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-SAMD21-Datasheet.pdf)
 
 - This processor has an internal real time clock (RTC) and does not require a DS3231 to be installed.  The built-in RTC is not as accurate as the DS3231, however, and should be synchronized more frequently to keep the time correct.  The processor clock will also reset if the system battery dies because unlike most external RTC's, there is no coin battery backing up the clock.  At this time, the AtSAMD21 is only supported using the internal clock, but support with a more accurate external RTC is planned.
 - This processor has built-in USB drivers.  Most boards connect the USB pins to a mini or microUSB connector for the computer connection.  Depending on the software core of the board, you send data to the USB port as either "USBSerial" or simply "Serial".
@@ -70,6 +76,9 @@ ___
 #### AtMega32u4 (Arduino Leonardo/Micro, Adafruit Flora/Feather, etc)
 All functions are supported, but processor doesn't have sufficient power to use all of the functionality of the library.  You will only be able to use a small number of sensors at one time and may not be able to log data.
 
+[Datasheet Summary](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-ATmega16U4-32U4-Datasheet-Summary.pdf)
+[Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-ATmega16U4-32U4-Datasheet.pdf)
+
 - An external DS3231 or DS3232 RTC is required.
 - There is a single SPI port on pins 14 (MISO), 15 (SCK), and 16 (MOSI).  Chip select/slave select and card detect pins vary by board.
 - There is a single I2C (Wire) interface on pins 2 (SDA) and 3 (SCL).
@@ -92,7 +101,9 @@ ___
     - SoftwareSerial_ExtInts is not supported on the AtSAM3X.
     - SDI-12 is not supported on the AtSAM3X
     - Any digital pin can be used with SDI-12.
+    - [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-AM3X-SAM3A-Datasheet.pdf)
 - **ATtiny** - Unsupported.  This chip has too little processing power and far too few pins and communication ports to ever use this library.
+    - [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Datasheets/Atmel-ATtiny25-45-85-Datasheet.pdf)
 - **Teensy 2.x/3.x** - Unsupported
 - **STM32** - Unsupported
 - **Nordic nRF52840** - Unsupported
