@@ -16,7 +16,7 @@ Although this library was written primarily for the [EnviroDIY Mayfly data logge
 ## Data can currently be sent to these web services:
 
 - [WikiWatershed/EnviroDIY Data Portal](https://github.com/EnviroDIY/ModularSensors/wiki/EnviroDIY-Portal-Functions)
-- [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Functions)
+- [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
 
 ## These sensors are currently supported:
 
