@@ -24,7 +24,7 @@
 - [Processor Compatibility](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Compatibility)
 - Supported Web Services
   - [WikiWatershed/EnviroDIY Data Portal](https://github.com/EnviroDIY/ModularSensors/wiki/EnviroDIY-Portal-Functions)
-  - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Functions)
+  - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
 - Supported Sensors
   - Modems
     - [Digi XBee](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
