@@ -71,6 +71,8 @@ build_flags =
     -DSDI12_EXTERNAL_PCINT
     -DNEOSWSERIAL_EXTERNAL_PCINT
     -DMQTT_MAX_PACKET_SIZE=240
+    -DTINY_GSM_RX_BUFFER=64
+    -DTINY_GSM_YIELD_MS=2
 
 
 [env:adafruit_feather_m0]
