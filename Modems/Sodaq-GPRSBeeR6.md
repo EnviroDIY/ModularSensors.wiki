@@ -19,7 +19,7 @@ Sodaq2GBeeR6 modem = modem2GB;
 ```
 ____
 
-## Pin Numbers for connecting a Sodaq GPRSBee **R6 and higher** to a Mayfly
+### Pin Numbers for connecting a Sodaq GPRSBee **R6 and higher** to a Mayfly
 
 This only applies to a GPRSBeeR4 or lower, which is based on a SIM900.
 

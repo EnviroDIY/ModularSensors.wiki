@@ -71,7 +71,7 @@ DigiXBee3GBypass modem = modemXB3GB;
 ```
 ____
 
-## Pin Numbers for connecting Digi XBee's Directly to a Mayfly
+### Pin Numbers for connecting Digi XBee's Directly to a Mayfly
 
 This applies to _all_ Digi XBees and XBee3's when attached directly to the Mayfly's bee slot.
 
@@ -94,7 +94,7 @@ const int8_t modemLEDPin = redLED;  // MCU pin connected an LED to show modem st
 ____
 
 
-## Pin Numbers for connecting Digi LTE XBee3's to a Mayfly via the LTE adapter board
+### Pin Numbers for connecting Digi LTE XBee3's to a Mayfly via the LTE adapter board
 
 ```cpp
 const int8_t modemVccPin = -1;    // MCU pin controlling modem power

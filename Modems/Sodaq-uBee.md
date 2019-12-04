@@ -44,7 +44,7 @@ ____
 Again, the NB IoT only board - based on the u-blox SARA N211 - is not supported.
 ____
 
-## Pin Numbers for connecting Sodaq UBees to a Mayfly
+### Pin Numbers for connecting Sodaq UBees to a Mayfly
 
 This applies to _all_ Sodaq UBee's
 

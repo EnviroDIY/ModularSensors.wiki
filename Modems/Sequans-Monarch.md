@@ -20,6 +20,6 @@ SequansMonarch modem = modemSVZM;
 ____
 
 
-## Connecting a BG96 to a Mayfly
+### Connecting a BG96 to a Mayfly
 
 To my knowledge, there are not any Sequans modules available that can directly connect to a Mayfly.  Although the Nimbelink board linked above would fit the pyhsical XBee footprint on the Mayfly, it will _not_ work without some additional interface or other modifications.  The power supply on the Mayfly is insufficient, the voltage reference is not implemented on the Mayfly, and the Nimbelink board requires 3 extra ground pins that aren't available on the Mayfly.

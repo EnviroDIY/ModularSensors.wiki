@@ -18,6 +18,6 @@ QuectelBG96 modem = modemBG96;
 ____
 
 
-## Connecting a BG96 to a Mayfly
+### Connecting a BG96 to a Mayfly
 
 To my knowledge, there are not any Quectel BG96 modules available that can directly connect to a Mayfly.  Although both the Dragino and Nimbelink boards linked above would fit the pyhsical XBee footprint on the Mayfly, neither will work without some additional interface or other modifications.  The Dragino module comes really close, but it will not actually work because the BG96 requires more power than the Mayfly can provide on its own but _cannot_ be connected directly to a LiPo because it cannot handle a voltage over 3.6V.  The Nimbelink module has the same power supply problem, voltage reference problems, and requires 3 extra ground pins that aren't available on the Mayfly.
