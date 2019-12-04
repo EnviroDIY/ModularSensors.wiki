@@ -33,7 +33,7 @@
     - [Sequans Monarch](https://github.com/EnviroDIY/ModularSensors/wiki/Sequans-Monarch)
     - [SIM7000](https://github.com/EnviroDIY/ModularSensors/wiki/SIM7000)
     - [SIM800](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800)
-    - [Sodaq GPRSBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-GPRSBee)
+    - [Sodaq GPRSBeeR6](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-GPRSBeeR6)
     - [Sodaq uBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-uBee)
   - [Apogee SQ-212](https://github.com/EnviroDIY/ModularSensors/wiki/Apogee-SQ212)
   - [AOSong AM2315](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-AM2315)

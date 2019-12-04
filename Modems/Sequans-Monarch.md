@@ -1,4 +1,4 @@
-## [Quectel BG96](https://www.quectel.com/product/bg96.htm)
+## [Sequans Monarch VZM20Q](https://www.sequans.com/products-solutions/streamlitelte/monarch-lte-platform/ezlinklte-vzm20q/)
 
 The Sequans Monarch [VZM20Q](https://www.sequans.com/products-solutions/streamlitelte/monarch-lte-platform/ezlinklte-vzm20q/) is another LTE CatM1 chip.  It's available in "bee" format from  [Nimbelink](https://nimbelink.com/products/4g-lte-m-verizon-sequans/).
 
@@ -17,3 +17,9 @@ SequansMonarch modemSVZM(&modemSerial,
 // Create an extra reference to the modem by a generic name (not necessary)
 SequansMonarch modem = modemSVZM;
 ```
+____
+
+
+## Connecting a BG96 to a Mayfly
+
+To my knowledge, there are not any Sequans modules available that can directly connect to a Mayfly.  Although the Nimbelink board linked above would fit the pyhsical XBee footprint on the Mayfly, it will _not_ work without some additional interface or other modifications.  The power supply on the Mayfly is insufficient, the voltage reference is not implemented on the Mayfly, and the Nimbelink board requires 3 extra ground pins that aren't available on the Mayfly.
