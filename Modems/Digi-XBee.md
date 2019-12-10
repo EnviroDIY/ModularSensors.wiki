@@ -76,10 +76,10 @@ ____
 This applies to _all_ Digi XBees and XBee3's when attached directly to the Mayfly's bee slot.
 
 ```cpp
-const int8_t modemVccPin = -1;    // MCU pin controlling modem power
-const bool useCTSforStatus = true;   // Flag to use the XBee CTS pin for status
-const int8_t modemStatusPin = 19; // MCU pin used to read modem status
-const int8_t modemResetPin = -1;  // MCU pin connected to modem reset pin
+const int8_t modemVccPin = -1;      // MCU pin controlling modem power
+const bool useCTSforStatus = true;  // Flag to use the XBee CTS pin for status
+const int8_t modemStatusPin = 19;   // MCU pin used to read modem status
+const int8_t modemResetPin = -1;    // MCU pin connected to modem reset pin
 const int8_t modemSleepRqPin = 23;  // MCU pin used for modem sleep/wake request
 const int8_t modemLEDPin = redLED;  // MCU pin connected an LED to show modem status
 ```
@@ -97,12 +97,12 @@ ____
 ### Pin Numbers for connecting Digi LTE XBee3's to a Mayfly via the LTE adapter board
 
 ```cpp
-const int8_t modemVccPin = -1;    // MCU pin controlling modem power
-const bool useCTSforStatus = false;   // Flag to use the XBee CTS pin for status
-const int8_t modemStatusPin = 19; // MCU pin used to read modem status
-const int8_t modemResetPin = 20;    // MCU pin connected to modem reset pin
-const int8_t modemSleepRqPin = 23;  // MCU pin used for modem sleep/wake request
-const int8_t modemLEDPin = redLED;  // MCU pin connected an LED to show modem status
+const int8_t modemVccPin = -1;       // MCU pin controlling modem power
+const bool useCTSforStatus = false;  // Flag to use the XBee CTS pin for status
+const int8_t modemStatusPin = 19;    // MCU pin used to read modem status
+const int8_t modemResetPin = 20;     // MCU pin connected to modem reset pin
+const int8_t modemSleepRqPin = 23;   // MCU pin used for modem sleep/wake request
+const int8_t modemLEDPin = redLED;   // MCU pin connected an LED to show modem status
 ```
 
 - The power is still not controllable unless you use both SJ7 on the Mayfly and SJ1 on the adapter.  Doing so, you could use pin A5 for modem Vcc.

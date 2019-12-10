@@ -24,9 +24,9 @@ ____
 This only applies to a GPRSBeeR4 or lower, which is based on a SIM900.
 
 ```cpp
-const int8_t modemVccPin = -1;    // MCU pin controlling modem power
-const int8_t vRefPin = -1         // MCU pin controlling voltage reference for modem communication
-const int8_t modemStatusPin = 19; // MCU pin used to read modem status
+const int8_t modemVccPin = -1;      // MCU pin controlling modem power
+const int8_t vRefPin = -1           // MCU pin controlling voltage reference for modem communication
+const int8_t modemStatusPin = 19;   // MCU pin used to read modem status
 const int8_t modemLEDPin = redLED;  // MCU pin connected an LED to show modem status
 ```
 

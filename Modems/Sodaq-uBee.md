@@ -37,7 +37,7 @@ SodaqUBeeR410M modemR410(&modemSerial,
 SodaqUBeeR410M modem = modemR410;
 ```
 
-NOTE:  This library doesn't currently support turning off the power supply to the R410M by setting UBee pin 1 low.  The library only support controlling the power via the power-supply enable switch connected to UBee pin 9.  If you can control UBee pin 1 with your mcu, you should set it to be continuously HIGH.
+NOTE:  This library doesn't currently support turning off the power supply to the R410M by setting UBee pin 1 low.  The library only supports controlling the power via the power-supply enable switch connected to UBee pin 9.  If you can control UBee pin 1 with your mcu, you should set it to be continuously HIGH.
 ____
 
 
@@ -49,9 +49,9 @@ ____
 This applies to _all_ Sodaq UBee's
 
 ```cpp
-const int8_t modemVccPin = 23;    // MCU pin controlling modem power
-const int8_t modemStatusPin = 19; // MCU pin used to read modem status
-const int8_t modemResetPin = -1;  // MCU pin connected to modem reset pin
+const int8_t modemVccPin = 23;      // MCU pin controlling modem power
+const int8_t modemStatusPin = 19;   // MCU pin used to read modem status
+const int8_t modemResetPin = -1;    // MCU pin connected to modem reset pin
 const int8_t modemSleepRqPin = 20;  // MCU pin used for modem sleep/wake request
 const int8_t modemLEDPin = redLED;  // MCU pin connected an LED to show modem status
 ```
