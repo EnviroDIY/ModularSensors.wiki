@@ -18,6 +18,16 @@ Although this library was written primarily for the [EnviroDIY Mayfly data logge
 - [WikiWatershed/EnviroDIY Data Portal](https://github.com/EnviroDIY/ModularSensors/wiki/EnviroDIY-Portal-Functions)
 - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
 
+## These radio modems are currently supported:
+- [Digi XBee](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
+- [ESP8266](https://github.com/EnviroDIY/ModularSensors/wiki/ESP8266)
+- [QuectelBG96](https://github.com/EnviroDIY/ModularSensors/wiki/QuectelBG96)
+- [Sequans Monarch](https://github.com/EnviroDIY/ModularSensors/wiki/Sequans-Monarch)
+- [SIM7000](https://github.com/EnviroDIY/ModularSensors/wiki/SIM7000)
+- [SIM800](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800)
+- [Sodaq GPRSBeeR6](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-GPRSBeeR6)
+- [Sodaq uBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-uBee)
+
 ## These sensors are currently supported:
 
 - [Apogee SQ-212: quantum light sensor, via TI ADS1115](https://github.com/EnviroDIY/ModularSensors/wiki/Apogee-SQ212)
