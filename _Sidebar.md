@@ -25,8 +25,7 @@
 - Supported Web Services
   - [WikiWatershed/EnviroDIY Data Portal](https://github.com/EnviroDIY/ModularSensors/wiki/EnviroDIY-Portal-Functions)
   - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
-- Supported Sensors
-  - Modems
+- Supported Modems
     - [Digi XBee](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
     - [ESP8266](https://github.com/EnviroDIY/ModularSensors/wiki/ESP8266)
     - [QuectelBG96](https://github.com/EnviroDIY/ModularSensors/wiki/QuectelBG96)
@@ -35,6 +34,7 @@
     - [SIM800](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800)
     - [Sodaq GPRSBeeR6](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-GPRSBeeR6)
     - [Sodaq uBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-uBee)
+- Supported Sensors
   - [Apogee SQ-212](https://github.com/EnviroDIY/ModularSensors/wiki/Apogee-SQ212)
   - [AOSong AM2315](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-AM2315)
   - [AOSong DHT](https://github.com/EnviroDIY/ModularSensors/wiki/AOSong-DHT)
