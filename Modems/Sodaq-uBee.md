@@ -37,6 +37,40 @@ SodaqUBeeR410M modemR410(&modemSerial,
 SodaqUBeeR410M modem = modemR410;
 ```
 
+- It is also good practice to select which network you'll be connecting to based on your SIM card and signal availability.  This should be added to the setup function of your program:
+
+```cpp
+    // Extra modem set-up
+    Serial.println(F("Waking modem and setting Cellular Carrier Options..."));
+    modem.modemWake(); // NOTE:  This will also set up the modem
+    // Turn off the cellular radio while making network changes
+    modem.gsmModem.sendAT(GF("+CFUN"), 0);
+    modem.waitResponse();
+    // Mobile Network Operator Profile - 0 = SW default
+    //                                 - 1 = SIM ICCID selected
+    //                                 - 2: ATT
+    //                                 - 6: China Telecom
+    //                                 - 100: Standard Europe
+    //                                 - 4: Telstra
+    //                                 - 5: T-Mobile US
+    //                                 - 19: Vodafone
+    //                                 - 3: Verizon
+    //                                 - 31: Deutsche Telekom
+    modem.gsmModem.sendAT(GF("+UMNOPROF="), 1);
+    modem.gsmModem.waitResponse();
+    // Selected network technology - 7: LTE Cat.M1
+    //                             - 8: LTE Cat.NB1
+    // Fallback network technology - 7: LTE Cat.M1
+    //                              - 8: LTE Cat.NB1
+    // NOTE:  As of 2020 in the USA, AT&T and Verizon only use LTE-M
+    // T-Mobile uses NB-IOT
+    modem.gsmModem.sendAT(GF("+URAT="), 7, ',', 8);
+    modem.gsmModem.waitResponse();
+    // Restart the module to apply changes
+    modem.gsmModem.sendAT(GF("+CFUN=1,1"));
+    modem.gsmModem.waitResponse(10000L);
+```
+
 NOTE:  This library doesn't currently support turning off the power supply to the R410M by setting UBee pin 1 low.  The library only supports controlling the power via the power-supply enable switch connected to UBee pin 9.  If you can control UBee pin 1 with your mcu, you should set it to be continuously HIGH.
 ____
 

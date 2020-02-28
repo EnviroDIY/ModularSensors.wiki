@@ -23,7 +23,7 @@ ____
 ### [XBee Cellular](https://www.digi.com/products/embedded-systems/cellular-modems)
 
 - This can be used for _all_ cellular modems!
-- NOTE:  The u-blox based Digi XBee's (3G global and LTE-M global) may be more stable used in bypass mode (below).  The Telit based Digi XBees (LTE Cat1) can only use this mode.
+- NOTE:  The u-blox based Digi XBee's (3G global and LTE-M global) may be more stable used in bypass mode (below).  The Telit based Digi XBees (LTE Cat1 both Verizon and AT&T) can only use this mode.
 
 ```cpp
 #include <modems/DigiXBeeCellularTransparent.h>
@@ -34,6 +34,42 @@ DigiXBeeCellularTransparent modemXBCT(&modemSerial,
                                       apn);
 // Create an extra reference to the modem by a generic name (not necessary)
 DigiXBeeCellularTransparent modem = modemXBCT;
+```
+
+- If using an LTE-M based XBee, it is also good practice to select which network you'll be connecting to based on your SIM card and signal availability.  This should be added to the setup function of your program:
+
+```cpp
+    // Extra modem set-up
+    Serial.println(F("Waking modem and setting Cellular Carrier Options..."));
+    modem.modemWake(); // NOTE:  This will also set up the modem
+    // Go back to command mode to set carrier options
+    modem.gsmModem.commandMode();
+    // Carrier Profile - 0 = Automatic selection
+    //                 - 1 = No profile/SIM ICCID selected
+    //                 - 2 = AT&T
+    //                 - 3 = Verizon
+    // NOTE:  To select T-Mobile, you must enter bypass mode!
+    modem.gsmModem.sendAT(GF("CP"), 1);
+    modem.gsmModem.waitResponse();
+    // Cellular network technology - 0 = LTE-M with NB-IoT fallback
+    //                             - 1 = NB-IoT with LTE-M fallback
+    //                             - 2 = LTE-M only
+    //                             - 3 = NB-IoT only
+    // NOTE:  As of 2020 in the USA, AT&T and Verizon only use LTE-M
+    // T-Mobile uses NB-IOT
+    modem.gsmModem.sendAT(GF("N#"), 0);
+    modem.gsmModem.waitResponse();
+    // Write changes to flash and apply them
+    Serial.println(F("Wait while applying changes..."));
+    // Write changes to flash
+    modem.gsmModem.writeChanges();
+    // Reset the cellular component to ensure network settings are changed
+    modem.gsmModem.sendAT(GF("!R)"));
+    modem.gsmModem.waitResponse(30000L);
+    // Force reset of the Digi component as well
+    // This effectively exits command mode
+    modem.gsmModem.sendAT(GF("FR"));
+    modem.gsmModem.waitResponse(5000L);
 ```
 ____
 
@@ -51,6 +87,40 @@ DigiXBeeLTEBypass modemXBLTEB(&modemSerial,
                               apn);
 // Create an extra reference to the modem by a generic name (not necessary)
 DigiXBeeLTEBypass modem = modemXBLTEB;
+```
+
+- It is also good practice to select which network you'll be connecting to based on your SIM card and signal availability.  This should be added to the setup function of your program:
+
+```cpp
+    // Extra modem set-up
+    Serial.println(F("Waking modem and setting Cellular Carrier Options..."));
+    modem.modemWake(); // NOTE:  This will also set up the modem
+    // Turn off the cellular radio while making network changes
+    modem.gsmModem.sendAT(GF("+CFUN"), 0);
+    modem.waitResponse();
+    // Mobile Network Operator Profile - 0 = SW default
+    //                                 - 1 = SIM ICCID selected
+    //                                 - 2: ATT
+    //                                 - 6: China Telecom
+    //                                 - 100: Standard Europe
+    //                                 - 4: Telstra
+    //                                 - 5: T-Mobile US
+    //                                 - 19: Vodafone
+    //                                 - 3: Verizon
+    //                                 - 31: Deutsche Telekom
+    modem.gsmModem.sendAT(GF("+UMNOPROF="), 1);
+    modem.gsmModem.waitResponse();
+    // Selected network technology - 7: LTE Cat.M1
+    //                             - 8: LTE Cat.NB1
+    // Fallback network technology - 7: LTE Cat.M1
+    //                              - 8: LTE Cat.NB1
+    // NOTE:  As of 2020 in the USA, AT&T and Verizon only use LTE-M
+    // T-Mobile uses NB-IOT
+    modem.gsmModem.sendAT(GF("+URAT="), 7, ',', 8);
+    modem.gsmModem.waitResponse();
+    // Restart the module to apply changes
+    modem.gsmModem.sendAT(GF("+CFUN=1,1"));
+    modem.gsmModem.waitResponse(10000L);
 ```
 ____
 
