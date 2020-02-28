@@ -96,7 +96,7 @@ DigiXBeeLTEBypass modem = modemXBLTEB;
     Serial.println(F("Waking modem and setting Cellular Carrier Options..."));
     modem.modemWake(); // NOTE:  This will also set up the modem
     // Turn off the cellular radio while making network changes
-    modem.gsmModem.sendAT(GF("+CFUN"), 0);
+    modem.gsmModem.sendAT(GF("+CFUN=0"));
     modem.gsmModem.waitResponse();
     // Mobile Network Operator Profile - 0 = SW default
     //                                 - 1 = SIM ICCID selected
