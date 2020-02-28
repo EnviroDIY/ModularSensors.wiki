@@ -97,7 +97,7 @@ DigiXBeeLTEBypass modem = modemXBLTEB;
     modem.modemWake(); // NOTE:  This will also set up the modem
     // Turn off the cellular radio while making network changes
     modem.gsmModem.sendAT(GF("+CFUN"), 0);
-    modem.waitResponse();
+    modem.gsmModem.waitResponse();
     // Mobile Network Operator Profile - 0 = SW default
     //                                 - 1 = SIM ICCID selected
     //                                 - 2: ATT
