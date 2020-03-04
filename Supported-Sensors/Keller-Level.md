@@ -45,7 +45,7 @@ Variable *acculevelHeight = new KellerAcculevel_Height(&acculevel, "UUID", "varC
 ```cpp
 #include <sensors/KellerNanolevel.h>
 // Create and return the Keller NanoLevel sensor object
-KellerNanolevel nanolevel(nanolevelModbusAddress, modbusSerial, rs485AdapterPower, modbusSensorPower, max485EnablePin, nanolevelNumberReadings);
+KellerNanolevel nanolevel(nanolevelModbusAddress, nanolevelSerial, AdapterPower, modbusSensorPower, max485EnablePin, nanolevelNumberReadings);
 ```
 
 The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
