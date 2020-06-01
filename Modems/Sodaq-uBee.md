@@ -12,7 +12,7 @@ SodaqUBeeU201 modemU201(&modemSerial,
                         modemVccPin, modemStatusPin,
                         modemResetPin, modemSleepRqPin,
                         apn);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 SodaqUBeeU201 modem = modemU201;
 ```
 ____
@@ -33,7 +33,7 @@ SodaqUBeeR410M modemR410(&modemSerial,
                          modemVccPin, modemStatusPin,
                          modemResetPin, modemSleepRqPin,
                          apn);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 SodaqUBeeR410M modem = modemR410;
 ```
 

@@ -1,6 +1,6 @@
 ## Data Sending Services
 
-While data on an SD card is very nice, being able to see live data is much better.  The "dataPublisher" objects add the functionality to send data to remote web services.  The currently supported services are the [WikiWatershed Data Portal](http://data.envirodiy.org/) and [ThingSpeak](https://thingspeak.com/).
+While data on an SD card is very nice, being able to see live data is much better.  The "dataPublisher" objects add the functionality to send data to remote web services.  The currently supported services are the [Monitor My Watershed data portal](http://data.envirodiy.org/) and [ThingSpeak](https://thingspeak.com/).
 
 ### Functions Available for a dataPublisher Object:
 

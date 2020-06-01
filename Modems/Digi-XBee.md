@@ -14,7 +14,7 @@ DigiXBeeWifi modemXBWF(&modemSerial,
                        modemVccPin, modemStatusPin, useCTSforStatus,
                        modemResetPin, modemSleepRqPin,
                        wifiId, wifiPwd);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 DigiXBeeWifi modem = modemXBWF;
 ```
 ____
@@ -32,7 +32,7 @@ DigiXBeeCellularTransparent modemXBCT(&modemSerial,
                                       modemVccPin, modemStatusPin, useCTSforStatus,
                                       modemResetPin, modemSleepRqPin,
                                       apn);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 DigiXBeeCellularTransparent modem = modemXBCT;
 ```
 
@@ -85,7 +85,7 @@ DigiXBeeLTEBypass modemXBLTEB(&modemSerial,
                               modemVccPin, modemStatusPin, useCTSforStatus,
                               modemResetPin, modemSleepRqPin,
                               apn);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 DigiXBeeLTEBypass modem = modemXBLTEB;
 ```
 
@@ -136,7 +136,7 @@ DigiXBeeLTEBypass modemXB3GB(&modemSerial,
                              modemVccPin, modemStatusPin, useCTSforStatus,
                              modemResetPin, modemSleepRqPin,
                              apn);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 DigiXBee3GBypass modem = modemXB3GB;
 ```
 ____

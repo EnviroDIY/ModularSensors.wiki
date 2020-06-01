@@ -1,12 +1,18 @@
-## Developer setup
+[//]: # ( @page for_developers Developer Setup )
+## Developer Setup
 
 If you want to fork this repository and work with it, you'll need to set PlatformIO up a bit differently than you would to merely use this library.
 
-First, fork this repository into your own GitHub space.  Clone it to your local computer.
+First, fork this repository into your own GitHub space.
+Clone it to your local computer.
 
-Open the folder you've cloned this repo into with either VSCode or Atom.  Have PlatformIO create a new project for you, but instead of allowing it to create a new folder, select the folder you've already cloned this repo into.
+Open the folder you've cloned this repo into with either VSCode or Atom.
+Have PlatformIO create a new project for you, but instead of allowing it to create a new folder, select the folder you've already cloned this repo into.
 
-Create a new source program to work with in a new directory.  This is the directory you should reference in the ```src_dir``` line of your platformio.ini.  _Also add this directory to your .gitignore file_ so you can test and play with your code without publishing personal passwords or other messiness to the web.  I recommend you start with one of the programs in the compile_tests folder rather than one of the examples because the compiler test programs are _much_ more extensive and include all sensors and many modems in them.
+Create a new source program to work with in a new directory.
+This is the directory you should reference in the ```src_dir``` line of your platformio.ini.
+_Also add this directory to your .gitignore file_ so you can test and play with your code without publishing personal passwords or other messiness to the web.
+I recommend you start with one of the programs in the compile_tests folder rather than one of the examples because the compiler test programs are _much_ more extensive and include all sensors and many modems in them.
 
 Set your platformio.ini configuration file up like this:
 
@@ -28,7 +34,8 @@ lib_ignore = .git, .pioenvs, .piolibdeps, .vscode, include, doc, examples, senso
 ; source code and won't read the dependencies from the library.json like a
 ; typical user would
 lib_deps =
-    EnviroDIY_DS3231
+.
+ EnviroDIY_DS3231
     EnableInterrupt
     SdFat
     ADS1X15
@@ -85,7 +92,8 @@ lib_ldf_mode = deep++
 ; SAMD boards need RTCZero for the real time clock and sleeping
 lib_deps = ${common.lib_deps}
            RTCZero
-; Most of the software serial libraries won't compile.  Use the SERCOM's; they're better anyway
+; Most of the software serial libraries won't compile.
+; Use the SERCOM's; they're better anyway
 lib_ignore = ${common.lib_ignore}
             SoftwareSerial_ExtInts
             AltSoftSerial
@@ -98,4 +106,6 @@ build_flags =
     -DMQTT_MAX_PACKET_SIZE=240
 ```
 
-While you're working on development, there is *extensive* debugging text built into this library.  More on that is in the [Code Debugging](https://github.com/EnviroDIY/ModularSensors/wiki/Code-Debugging) page.  In fact, there is _so much_ debugging that turning it on universally through a build flag will cause the program to be too big to fit on a Mayfly and will likely crash a SAMD board's on-board USB drivers.
+While you're working on development, there is *extensive* debugging text built into this library.
+More on that is in the [Code Debugging](https://github.com/EnviroDIY/ModularSensors/wiki/Code-Debugging) page.
+In fact, there is _so much_ debugging that turning it on universally through a build flag will cause the program to be too big to fit on a Mayfly and will likely crash a SAMD board's on-board USB drivers.

@@ -14,7 +14,7 @@ SequansMonarch modemSVZM(&modemSerial,
                          modemVccPin, modemStatusPin,
                          modemResetPin, modemSleepRqPin,
                          apn);
-// Create an extra reference to the modem by a generic name (not necessary)
+// Create an extra reference to the modem by a generic name
 SequansMonarch modem = modemSVZM;
 ```
 ____

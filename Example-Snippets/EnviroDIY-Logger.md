@@ -1,4 +1,4 @@
-## Code Snippets for a Logger Sending Data to WikiWatershed
+## Code Snippets for a Logger Sending Data to Monitor My Watershed
 
 ```cpp
 // Import Logger Module
@@ -7,7 +7,7 @@
 #include <LoggerBase.h>
 Logger dataLogger;
 
-// Create a data publisher for the EnviroDIY/WikiWatershed POST endpoint
+// Create a data publisher for the Monitor My Watershed/EnviroDIY POST endpoint
 #include <publishers/DreamHostPublisher.h>
 EnviroDIYPublisher EnviroDIYPOST(dataLogger);
 ```
