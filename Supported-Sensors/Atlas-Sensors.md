@@ -1,4 +1,5 @@
-## [Atlas Scientific EZO Environmental Sensors ](https://www.atlas-scientific.com/)
+[//]: # ( @page atlas_page Atlas Scientific EZO Environmental Sensors )
+# [Atlas Scientific EZO Environmental Sensors](https://www.atlas-scientific.com/)
 
 This library currently supports the following Atlas Scientific sensors:
 

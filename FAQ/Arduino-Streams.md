@@ -20,7 +20,7 @@ Again, _always use a hardware serial port for communication if possible!_
 If the [proper pins](https://www.pjrc.com/teensy/td_libs_AltSoftSerial.html) are available, **[AltSoftSerial](https://github.com/PaulStoffregen/AltSoftSerial)** by Paul Stoffregen is also superior to SoftwareSerial, especially at slow baud rates.
 Neither hardware serial nor AltSoftSerial require any modifications.
 Because of the limited number of serial ports available on most boards, I suggest giving first priority (i.e. the first (or only) hardware serial port, "Serial") to your debugging stream going to your PC (if you intend to debug), second priority to the stream for the modem, and third priority to any sensors that require a stream for communication.
-See the section on [Processor Compatibility](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Compatibility) for more specific notes on what serial ports are available on the various supported processors.
+See the section on [Processor/Board Compatibility](https://envirodiy.github.io/ModularSensors/processor_compatibility.html) for more specific notes on what serial ports are available on the various supported processors.
 
 Another possible serial port emulator is [NeoSWSerial](https://github.com/SRGDamia1/NeoSWSerial).
 While not as stable as AltSoftSerial, it supports using any pin with pin change interrupts for communication. To use NeoSWSerial, you must add the line ```-D-DNEOSWSERIAL_EXTERNAL_PCINT``` to the build flags section of your platformio.ini file (or open the NeoSWSerial.h file and find and uncomment the line ```//#define NEOSWSERIAL_EXTERNAL_PCINT```) and then recompile the library.

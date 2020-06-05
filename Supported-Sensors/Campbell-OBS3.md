@@ -25,11 +25,11 @@ The two available variables are (called once each for high and low range):
 
 ```cpp
 // Create and return the low-range variable object and return a variable-type pointer to it
-Variable *obs3lowTurbid = new CampbellOBS3_Turbidity(&osb3low, "UUID", "customLowVarCode");  // Low Range Turbidity in NTU
+Variable *obs3lowTurbid = new CampbellOBS3_Turbidity(&osb3low, "UUID", "customLowVarCode");  // *Low* Range  Turbidity in NTU
 // Create and return the low-range variable object and return a variable-type pointer to it
 Variable *obs3lowVotage = new CampbellOBS3_Voltage(&osb3low, "UUID", "customLowVarCode");  // Raw voltage in volts
 // Create the high-range variable object and return a variable-type pointer to it
-Variable *obs3highTurbid = new CampbellOBS3_Turbidity(&osb3high, "UUID", "customHighVarCode");  // High Range Turbidity in NTU
+Variable *obs3highTurbid = new CampbellOBS3_Turbidity(&osb3high, "UUID", "customHighVarCode");  // *High* Range  Turbidity in NTU
 // Create and return the low-range variable object and return a variable-type pointer to it
 Variable *obs3highVotage = new CampbellOBS3_Voltage(&osb3high, "UUID", "customLowVarCode");  // Raw voltage in volts
 //  Ranges: (depends on sediment size, particle shape, and reflectivity)

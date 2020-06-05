@@ -1,10 +1,10 @@
 [//]: # ( @page library_terminology Library Terminology )
 # Library Terminology
 
-[//]: # ( @section library_terminology_terms The variable array )
+[//]: # ( @section library_terminology_terms The Terms )
 ## Terms
 
-Within this library, a sensor, a variable, and a logger mean very specific things:
+Within this library, a Sensor, a Variable, and a Logger mean very specific things:
 
 [//]: # ( @tableofcontents )
 
@@ -21,6 +21,7 @@ Within this library, a sensor, a variable, and a logger mean very specific thing
 
 [//]: # ( @subsection library_terminology_sensor Sensor )
 ### Sensor
+
 A Sensor is some sort of device that is capable of taking one or more measurements using some sort of method.
 Most often we can think of these as probes or other instruments that can give back information about the world around them.
 Sensors can usually be given power or have that power cut.
@@ -28,7 +29,7 @@ They may be awoken or activated and then returned to a sleeping/low power use st
 The may need to be asked to begin a single reading or they may continuously return data.
 They _**must**_ be capable of returning the value of their readings to a logger of some type.
 
-The list of functions available to each Sensor is here:  https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Functions
+The detailed Sensor class documentation is here:  https://envirodiy.github.io/ModularSensors/class_sensor.html
 
 [//]: # ( @subsection library_terminology_variable Variable )
 ### Variable
@@ -45,18 +46,18 @@ The variable named "specificConductance" has _units_ of microsiemens per centime
 Each measured variable is explicitly tied to the "parent" sensor that "notifies" the variable when a new value has been measured.
 Each calculated variable has a parent function returning a float which is the value for that variable.
 
-The list of functions available for each Variable is here:  https://github.com/EnviroDIY/ModularSensors/wiki/Variable-Functions.
+The Variable class documentation is here:  https://envirodiy.github.io/ModularSensors/class_variable.html
 
 Variables are grouped together into VariableArrays.
-The list of functions available to a VariableArray is available here:  https://github.com/EnviroDIY/ModularSensors/wiki/Variable-Array-Functions
+The VariableArray class documentation is here:  https://envirodiy.github.io/ModularSensors/class_variable_array.html
 
 [//]: # ( @subsection library_terminology_logger Logger )
 ### Logger
 
-A logger is a circuit boad with a processor or microcontroller unit (MCU) that can control all functions of the modem and sensors that are attached to it and save the values of all variables measured by those sensors to an attached SD card.
+A logger is a circuit board with a processor or microcontroller unit (MCU) that can control all functions of the modem and sensors that are attached to it and save the values of all variables measured by those sensors to an attached SD card.
 In this library, all loggers are Arduino-style small processor circuit boards.
 
-The list of functions available for a logger is here:  https://github.com/EnviroDIY/ModularSensors/wiki/Logger-Functions
+The Logger class documentation is here:  https://envirodiy.github.io/ModularSensors/class_logger.html
 
 [//]: # ( @subsection library_terminology_modem Modem )
 ### Modem
@@ -71,7 +72,7 @@ The two communcicate via serial lines.
 Within this library, the modem is represented as a loggerModem object.
 All loggerModem functions are heavily dependent on the [TinyGSM](https://github.com/EnviroDIY/TinyGSM) library.
 
-The list of functions available to a loggerModem object is available here:  https://github.com/EnviroDIY/ModularSensors/wiki/Modem-Functions
+The loggerModem class documentation is available here:  https://envirodiy.github.io/ModularSensors/classlogger_modem.html
 
 
 [//]: # ( @subsection library_terminology_publiser DataPublisher )
@@ -81,7 +82,7 @@ Unlike the other components, a dataPublisher object doesn't represent any physic
 It's an object only in the sense of object oriented programming - not something you could hold.
 Within the functioning of the library, the dataPublisher "watches" the logger for new data and correctly formats and sends that data to some online web service.
 
-The list of functions available to a dataPublisher is available here:  https://github.com/EnviroDIY/ModularSensors/wiki/Data-Publishers
+The dataPublisher class documentation is available here:  https://envirodiy.github.io/ModularSensors/classdata_publisher.html
 
 
 [//]: # ( @section library_terminology_structure Library Structure )
