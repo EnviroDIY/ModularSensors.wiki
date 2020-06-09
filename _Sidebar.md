@@ -1,3 +1,5 @@
+[//]: # ( @page wiki_sidebar Wiki Sidebar/TOC )
+
 - [Home](https://github.com/EnviroDIY/ModularSensors/wiki/Home)
 - [Getting Started](https://github.com/EnviroDIY/ModularSensors/wiki/Getting-Started)
   - [Terminology](https://github.com/EnviroDIY/ModularSensors/wiki/Terminology)

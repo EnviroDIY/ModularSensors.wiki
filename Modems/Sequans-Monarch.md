@@ -2,9 +2,9 @@
 # [Sequans Monarch VZM20Q](https://www.sequans.com/products-solutions/streamlitelte/monarch-lte-platform/ezlinklte-vzm20q/)
 
 The Sequans Monarch [VZM20Q](https://www.sequans.com/products-solutions/streamlitelte/monarch-lte-platform/ezlinklte-vzm20q/) is another LTE CatM1 chip.
-It's available in "bee" format from  [Nimbelink](https://nimbelink.com/products/4g-lte-m-verizon-sequans/).
+It's available in "Skywire" (XBee-like) format from  [Nimbelink](https://nimbelink.com/products/4g-lte-m-verizon-sequans/).
 
-Example code for Sequans Monarch can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_monarch).
+Example code for the Sequans Monarch can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_monarch).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_sequans_monarch.html
 ____

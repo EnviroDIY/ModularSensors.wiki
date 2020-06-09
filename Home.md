@@ -1,3 +1,4 @@
+[//]: # ( @page wiki_home Wiki Home Page )
 # ModularSensors
 
 ### [Just getting started?](https://github.com/EnviroDIY/ModularSensors/wiki/Getting-Started)
@@ -19,14 +20,14 @@ Although this library was written primarily for the [EnviroDIY Mayfly data logge
 - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
 
 ## These radio modems are currently supported:
-- [Digi XBee](https://github.com/EnviroDIY/ModularSensors/wiki/Digi-XBee)
-- [ESP8266](https://github.com/EnviroDIY/ModularSensors/wiki/ESP8266)
-- [QuectelBG96](https://github.com/EnviroDIY/ModularSensors/wiki/QuectelBG96)
-- [Sequans Monarch](https://github.com/EnviroDIY/ModularSensors/wiki/Sequans-Monarch)
-- [SIM7000](https://github.com/EnviroDIY/ModularSensors/wiki/SIM7000)
+- [Digi XBee](https://envirodiy.github.io/ModularSensors/digi_xbees.html)
+- [ESP8266](https://envirodiy.github.io/ModularSensors/esp8266_page.html)
+- [QuectelBG96](https://envirodiy.github.io/ModularSensors/bg96_page.html)
+- [Sequans Monarch](https://envirodiy.github.io/ModularSensors/monarch_page.html)
+- [SIM7000](https://envirodiy.github.io/ModularSensors/sim7000_page.html)
 - [SIM800](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800)
-- [Sodaq GPRSBeeR6](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-GPRSBeeR6)
-- [Sodaq uBee](https://github.com/EnviroDIY/ModularSensors/wiki/Sodaq-uBee)
+- [Sodaq GPRSBeeR6](https://envirodiy.github.io/ModularSensors/gprsbee_page.html)
+- [Sodaq uBee](https://envirodiy.github.io/ModularSensors/ubee_page.html)
 
 ## These sensors are currently supported:
 

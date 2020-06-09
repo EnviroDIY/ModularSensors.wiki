@@ -1,28 +1,43 @@
-[//]: # ( @page am2315_page AOSong AM2315 Encased I2C Temperature/Humidity Sensor )
-# [AOSong AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) Encased I2C Temperature/Humidity Sensor
+[//]: # ( @page am2315_page AOSong AM2315 Encased I2C Temperature/Humidity %Sensor )
+# AOSong AM2315 Encased I2C Temperature/Humidity Sensor
 
-The AOSong AM2315 and [CM2311](http://www.aosong.com/en/products/details.asp?id=193) communicate with the board via I2C.  Because this sensor can have only one I2C address (0xB8), it is only possible to connect one of these sensors to your system.  This sensor should be attached to a 3.3-5.5V power source and the power supply to the sensor can be stopped between measurements.
+[//]: # ( @tableofcontents )
 
+The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](http://www.aosong.com/en/products/details.asp?id=193) communicate with the board via I2C.  Because this sensor can have only one I2C address (0xB8), it is only possible to connect one of these sensors to your system.  This sensor should be attached to a 3.3-5.5V power source and the power supply to the sensor can be stopped between measurements.
+
+[//]: # ( @subsection am2315_md_datasheet Sensor Datasheet )
+## Datasheet
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/AOSong-AM2315-Product-Manual.pdf)
 
-The only input needed for the sensor constructor is the Arduino pin controlling power on/off and optionally the number of readings to average:
 
-```cpp
-#include <sensors/AOSongAM2315.h>
-// Create and return the AM2315 sensor object
-AOSongAM2315 am2315(I2CPower, measurementsToAverage);
-```
+[//]: # ( @subsection am2315_md_timing Sensor Timing )
+## Sensor Timing
+- warm up estimated at 500ms
+- stablization estimated at 500ms
+- measurements take 2s to complete
 
-The two available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
 
-```cpp
-// Create the temperature and humidity variable objects for the AM2315 and return variable-type pointers to them
-Variable *am2315Humid = new AOSongAM2315_Humidity(&am2315, "UUID", "varCode");  // Percent relative humidity
-//  Resolution is 0.1 % RH (16 bit)
-//  Accuracy is ± 2 % RH
-//  Range is 0 - 100 % RH
-Variable *am2315Temp= new AOSongAM2315_Temp(&am2315, "UUID", "varCode");  // Temperature in °C
-// Resolution is 0.1°C (16 bit)
-// Accuracy is ±0.1°C
-// Range is -40°C to +125°C
-```
+[//]: # ( @subsection am2315_md_temperature Temperature Output )
+## Temperature Output
+- Range is -40°C to +125°C
+- Accuracy is ±0.1°C
+- Result stored in sensorValues[1]
+- Resolution is 0.1°C (16 bit)
+- Reported as degrees Celsius
+- Default variable code is AM2315Temp
+
+
+[//]: # ( @subsection am2315_md_humidity Relative Humidity Output )
+## Relative Humidity Output
+- Range is 0 to 100% RH
+- Accuracy is ± 2 % RH at 25°C
+- Result stored in sensorValues[0]
+- Resolution is 0.1 % RH (16 bit)
+- Reported as percent relative humidity
+- Default variable code is AM2315Humidity
+
+
+[//]: # ( @subsection am2315_md_examples Example Code )
+## Example Code
+
+The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#double_log_am2315) example.

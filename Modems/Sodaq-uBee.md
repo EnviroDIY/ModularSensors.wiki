@@ -1,9 +1,10 @@
-[//]: # ( @page ubee_page Sodaq GPRSBee )
-# [Sodaq UBee](https://support.sodaq.com/sodaq-one/ubee/)
+[//]: # ( @page ubee_page Sodaq UBee )
+# Sodaq UBee
 
-There are several variants of the UBee available.
+There are several variants of the [Sodaq UBee](https://support.sodaq.com/sodaq-one/ubee/) available.
 This library supports 2G [SARA G3xx], 3G [SARA Uxx] and LTE M1 [SARA R4xx], but _not_ NB IoT only [SARA N2xx].
 
+[//]: # ( @section ubee_2g 3G and 2G UBee's )
 ## 3G and 2G UBee's
 
 The default baud rate for the SARA U201 is 9600.
@@ -16,6 +17,7 @@ Example code for the 3G Global (u-blox SARA U201) or 2G (u-blox SARA G3) variant
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_sodaq_u_bee_u201.html
 
+[//]: # ( @section ubee_ltem LTE-M UBee's )
 ## LTE-M UBee's
 
 The default baud rate for the SARA R410M is 115200.
@@ -45,7 +47,8 @@ ____
 Again, the NB IoT only board - based on the u-blox SARA N211 - is not supported.
 ____
 
-### Pin Numbers for connecting Sodaq UBees to a Mayfly
+[//]: # ( @section ubee_pins Pin Numbers for connecting Sodaq UBees to a Mayfly )
+## Pin Numbers for connecting Sodaq UBees to a Mayfly
 
 This applies to _all_ Sodaq UBee's
 

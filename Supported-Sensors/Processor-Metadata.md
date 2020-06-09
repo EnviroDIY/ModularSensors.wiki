@@ -1,25 +1,55 @@
-## Processor On-Board Sensors and MetaData
+[//]: # ( @page processor_sensor_page Processor On-Board Sensors and MetaData )
+# Processor On-Board Sensors and MetaData
 
 The processor can return the number of "samples" it has taken, the amount of RAM it has available and, for some boards, the battery voltage (EnviroDIY Mayfly, Sodaq Mbili, Ndogo, Autonomo, and One, Adafruit Feathers).  The version of the board is required as input (ie, for a EnviroDIY Mayfly: "v0.3" or "v0.4" or "v0.5").  Use a blank value (ie, "") for un-versioned boards.  Please note that while you can opt to average more than one sample, it really makes no sense to do so for the processor.  The number of "samples" taken will increase by one for each time another processor "measurement" is taken so averaging multiple measurements from the processor will result in the number of samples increasing by more than one with each loop.
 
-The main constructor for the sensor object is:
+[//]: # ( @subsection processor_md_datasheet Sensor Datasheet )
+## Datasheet
+[Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/AOSong-AM2315-Product-Manual.pdf)
 
-```cpp
-#include <sensors/ProcessorStats.h>
-// Create the main processor chip "sensor" - for general metadata
-ProcessorStats mcuBoard(mcuBoardVersion);
-```
 
-The three available variables are:  (UUID and varCode are optional; UUID must always be listed first.)
+[//]: # ( @subsection processor_md_timing Sensor Timing )
+## Sensor Timing
+- timing values don't apply to the main processor
+- wake and sleep for the main processor is controlled by the logger class, not by the ProcessorStats class
 
-```cpp
-// Create the sample number, battery voltage, and free RAM variable objects for the processor and return variable-type pointers to them
-Variable *mcuBoardBatt = new ProcessorStats_Battery(&mcuBoard, "UUID", "varCode");  // Current battery voltage in volts
-//  Resolution is 0.005V (10 bit ADC)
-//  Range is 0 to 5 V
-Variable *mcuBoardAvailableRAM = new ProcessorStats_FreeRam(&mcuBoard, "UUID", "varCode");  // Amount of free RAM in bits
-//  Resolution is 1 bit
-//  Accuracy is 1 bit
-//  Range is 0 to full RAM available on processor
-Variable *mcuBoardSampNo = new ProcessorStats_SampleNumber(&mcuBoard, "UUID", "varCode");  // Number of samples taken
-```
+
+[//]: # ( @subsection processor_md_temperature Battery Voltage )
+## Battery Voltage
+This is the voltage as measured on the battery attached to the MCU using the inbuilt ADC, if applicable.
+- Range is assumed to be 0 to 5V
+- Accuracy is processor dependent
+- Result stored in sensorValues[0]
+- Resolution is 0.005V
+  - 0-5V with a 10bit ADC
+- Reported as volts
+- Default variable code is batteryVoltage
+
+
+[//]: # ( @subsection processor_md_humidity Free RAM )
+## Free RAM
+This is the amount of free space on the processor when running the program.
+This is just a diagnostic value.
+This number *should not change* after compiling.
+If this number is not constant over time, there is a memory leak and something wrong with your logging program.
+- Result stored in sensorValues[1]
+- Resolution is 1 bit
+- Range is 0 to full RAM available on processor
+- Reported in bits
+- Default variable code is freeSRAM
+
+
+[//]: # ( @subsection processor_md_humidity Sample Number )
+## Sample Number
+This is _**roughly**_ the number of samples measured since the processor was last restarted.
+This value simply increments up by one every time the addSingleMeasurementResult() function is called for the processor sensor.
+It is intended only as a rough diagnostic to show when the processor restarts.
+- Result stored in sensorValues[2]
+- Reported as a dimensionless sequence number
+- Default variable code is SampNum
+
+
+[//]: # ( @subsection processor_md_examples Example Code )
+## Example Code
+
+The processor is used as a sensor in almost all of the examples.

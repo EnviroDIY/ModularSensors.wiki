@@ -157,3 +157,12 @@ This example also shows how to stop power draw from an RS485 adapter with automa
 
 To start getting data from the wild, you'll need some [stuff](https://github.com/EnviroDIY/ModularSensors/wiki/Physical-Dependencies) to power your logger and keep it safe from the elements.
 There are [video instructions](https://www.envirodiy.org/videos/) on the EnviroDIY website showing how to prepare and install a typical steam-side logger box and seniors.
+
+
+[//]: # ( @section getting_started_other Other Pages to Help when Starting Out )
+
+[//]: # ( @subpage library_dependencies )
+
+[//]: # ( @subpage physical_dependencies )
+
+[//]: # ( @subpage library_terminology )
