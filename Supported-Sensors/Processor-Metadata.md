@@ -1,6 +1,8 @@
 [//]: # ( @page processor_sensor_page Processor On-Board Sensors and MetaData )
 # Processor On-Board Sensors and MetaData
 
+[//]: # ( @tableofcontents )
+
 The processor can return the number of "samples" it has taken, the amount of RAM it has available and, for some boards, the battery voltage (EnviroDIY Mayfly, Sodaq Mbili, Ndogo, Autonomo, and One, Adafruit Feathers).  The version of the board is required as input (ie, for a EnviroDIY Mayfly: "v0.3" or "v0.4" or "v0.5").  Use a blank value (ie, "") for un-versioned boards.  Please note that while you can opt to average more than one sample, it really makes no sense to do so for the processor.  The number of "samples" taken will increase by one for each time another processor "measurement" is taken so averaging multiple measurements from the processor will result in the number of samples increasing by more than one with each loop.
 
 [//]: # ( @subsection processor_md_datasheet Sensor Datasheet )
@@ -52,4 +54,4 @@ It is intended only as a rough diagnostic to show when the processor restarts.
 [//]: # ( @subsection processor_md_examples Example Code )
 ## Example Code
 
-The processor is used as a sensor in almost all of the examples.
+The processor is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#processor_sensor_page) example.
