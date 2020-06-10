@@ -1,6 +1,7 @@
-## [Yosemitech Brand Environmental Sensors ](http://www.yosemitech.com/en/)
+[//]: # ( @page yosemitech_page Yosemitech Brand Environmental Sensors )
+# Yosemitech Brand Environmental Sensors
 
-This library currently supports the following Yosemitech sensors:
+This library currently supports the following [Yosemitech](http://www.yosemitech.com/en/) sensors:
 
 - [Y502-A or Y504-A Optical Dissolved Oxygen Sensors](http://www.yosemitech.com/en/product-10.html)
 - [Y510-B Optical Turbidity Sensor](http://www.yosemitech.com/en/product-17.html)

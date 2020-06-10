@@ -1,8 +1,13 @@
-## [Meter Environmental ECH2O 5TM](https://www.metergroup.com/environment/products/ech2o-5tm-soil-moisture/) Soil Moisture and Temperature Sensor
+[//]: # ( @page meter_soil_page Meter Environmental Soil Moisture Sensors )
+# Meter Environmental Soil Moisture Sensors
 
-NOTE:  Meter Environmental was formerly known as Decagon Devices and sold this sensor as the 5TM.
+Meter Environmental makes two series of soil moisture sensors, the [ECH2O series](https://www.metergroup.com/environment/products/?product_category=9525) and the Meter Environmental makes two series of soil moisture sensors, the [ECH2O series](https://www.metergroup.com/environment/products/?product_category=9525) and the Terros series.
 
-The 5TM soil moisture sensor communicates with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  It requires a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.
+NOTE:  Meter Environmental was formerly known as Decagon Devices and sold the a very similar sensor to the current EC-5 sensor as the 5TM.
+
+Both series of sensors communicate with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  They require a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.
+
+@todo Update the Meter soil page
 
 [Manual](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Decagon-5TM-Manual.pdf)
 [Integrator's Guide](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Decagon-5TM-Integrators-Guide.pdf)

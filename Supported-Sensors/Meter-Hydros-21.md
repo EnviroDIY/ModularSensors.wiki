@@ -1,4 +1,5 @@
-## [Meter Environmental Hydros 21](https://www.metergroup.com/environment/products/hydros-21-water-level-monitoring/) 3-in-1 Water Level Sensor (Electrical Conductivity, Temperature, and Depth Sensor)
+[//]: # ( @page hydros21_page Meter Environmental Hydros 21 3-in-1 Water Level %Sensor )
+# [Meter Environmental Hydros 21](https://www.metergroup.com/environment/products/hydros-21-water-level-monitoring/) 3-in-1 Water Level Sensor (Electrical Conductivity, Temperature, and Depth Sensor)
 
 The Meter Environmental Hydros 21 communicates with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  It requires a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.
 

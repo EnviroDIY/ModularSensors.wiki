@@ -1,5 +1,7 @@
-## External Voltage, via [TI INA219](http://www.ti.com/product/INA219)
-The TI INA219 is a bi-directional, high-side, current/power monitor that communicates with the board via I2C.  The default I2C address of INA219 is 0x40 but see the datasheet for the 15 other options.  The INA219 requires an input voltage of 3.0-5.5V.  The gain of this sensor can be increased to increase sensitivity (at the expense of range) but this library assumes the maximum range.
+[//]: # ( @page ina219_page TI INA219 Power and Current Monitor )
+# TI INA219 Power and Current Monitor
+
+The [TI INA219](http://www.ti.com/product/INA219) is a bi-directional, high-side, current/power monitor that communicates with the board via I2C.  The default I2C address of INA219 is 0x40 but see the datasheet for the 15 other options.  The INA219 requires an input voltage of 3.0-5.5V.  The gain of this sensor can be increased to increase sensitivity (at the expense of range) but this library assumes the maximum range.
 
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/TI-INA219-High-Side-Power-Monitor.pdf)
 
