@@ -10,6 +10,12 @@ The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/AOSong-AM2315-Product-Manual.pdf)
 
 
+[//]: # ( @subsection am2315_md_inputs Constructor Inputs )
+## Constructor Inputs
+- *int8_t powerPin* - The pin on the mcu controlling power to the AOSong AM2315.  Use -1 if the sensor is continuously powered.
+- *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
+
+
 [//]: # ( @subsection am2315_md_timing Sensor Timing )
 ## Sensor Timing
 - warm up estimated at 500ms
@@ -40,4 +46,4 @@ The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](
 [//]: # ( @subsection am2315_md_examples Example Code )
 ## Example Code
 
-The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#double_log_am2315) example.
+The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#double_log_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_am2315) example.

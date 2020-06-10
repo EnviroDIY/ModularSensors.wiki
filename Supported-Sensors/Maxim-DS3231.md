@@ -19,6 +19,11 @@ The only argument for the constructor is the number of readings to average, as t
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Maxim-DS3231-Real-Time-Clock.pdf)
 
 
+[//]: # ( @subsection ds3231_md_inputs Constructor Inputs )
+## Constructor Inputs
+- *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
+
+
 [//]: # ( @subsection ds3231_md_timing Sensor Timing )
 ## Sensor Timing
 - Wake and sleep variables do not apply to the RTC as it needs to be continuously active
