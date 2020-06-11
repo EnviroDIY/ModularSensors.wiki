@@ -44,3 +44,5 @@ The only argument for the constructor is the number of readings to average, as t
 ## Example Code
 
 The ds3231 is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#menu_ds3231) example.
+
+[//]: # ( @snippet{lineno} menu_a_la_carte.ino ds3231 )

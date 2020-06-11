@@ -47,3 +47,5 @@ The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](
 ## Example Code
 
 The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#double_log_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_am2315) example.
+
+[//]: # ( @snippet{lineno} menu_a_la_carte.ino am2315 )

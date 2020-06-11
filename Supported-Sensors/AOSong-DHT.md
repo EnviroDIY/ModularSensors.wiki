@@ -59,3 +59,5 @@ This module will work with an AOSong [DHT11/CHT11](http://www.aosong.com/en/prod
 ## Example Code
 
 The dht is used in the [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_dht) example.
+
+[//]: # ( @snippet{lineno} menu_a_la_carte.ino dht )

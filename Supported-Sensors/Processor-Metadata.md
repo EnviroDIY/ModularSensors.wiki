@@ -65,3 +65,5 @@ It is intended only as a rough diagnostic to show when the processor restarts.
 ## Example Code
 
 The processor is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#processor_sensor_page) example.
+
+[//]: # ( @snippet{lineno} menu_a_la_carte.ino processor_sensor )
