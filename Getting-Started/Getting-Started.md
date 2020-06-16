@@ -11,6 +11,7 @@
   - [Writing Your Logger Program](#writing-your-logger-program)
   - [Modifying the Examples](#modifying-the-examples)
   - [Deploying your Station](#deploying-your-station)
+
 [//]: # ( End GitHub Only )
 
 Note: These instructions pertain almost entirely to using this specific library. There is an [extensive manual](https://www.envirodiy.org/mayfly-sensor-station-manual/) , set of [appendices](https://www.envirodiy.org/mayfly-sensor-station-manual/appendices/), and [video tutorials](https://www.envirodiy.org/videos/) for planning, installing, and maintaining a stream-side sensor station on the EnviroDIY website.

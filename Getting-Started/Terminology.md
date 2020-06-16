@@ -17,6 +17,7 @@ Within this library, a Sensor, a Variable, and a Logger mean very specific thing
     - [Modem](#modem)
     - [DataPublisher](#datapublisher)
   - [Library Structure](#library-structure)
+
 [//]: # ( End GitHub Only )
 
 [//]: # ( @subsection library_terminology_sensor Sensor )

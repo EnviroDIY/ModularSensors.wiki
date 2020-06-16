@@ -10,9 +10,10 @@
   - [Power Requirements of Supported Modems](#power-requirements-of-supported-modems)
   - [Sleep and Reset Pin Labels](#sleep-and-reset-pin-labels)
   - [Pin Numbers to Use when Connecting to the Mayfly](#pin-numbers-to-use-when-connecting-to-the-mayfly)
+
 [//]: # ( End GitHub Only )
 
-If you are having troupble, please see the pages for the specific modems and the TinyGSM [getting started](https://github.com/vshymanskyy/TinyGSM#getting-started) and [troubleshooting](https://github.com/vshymanskyy/TinyGSM#troubleshooting) sections.
+If you are having trouble, please see the pages for the specific modems and the TinyGSM [getting started](https://github.com/vshymanskyy/TinyGSM#getting-started) and [troubleshooting](https://github.com/vshymanskyy/TinyGSM#troubleshooting) sections.
 
 
 [//]: # ( @section modem_notes_classes Summary of Classes to use for Various Manufactured Modules )

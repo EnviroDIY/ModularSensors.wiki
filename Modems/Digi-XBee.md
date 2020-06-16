@@ -19,6 +19,7 @@ Full documentation of the XBee parent class is available here:  https://envirodi
   - [Mayfly and Digi XBee Connections](#mayfly-and-digi-xbee-connections)
     - [Pin Numbers for connecting Digi XBee's Directly to a Mayfly](#pin-numbers-for-connecting-digi-xbees-directly-to-a-mayfly)
     - [Pin Numbers for connecting Digi LTE XBee3's to a Mayfly via the LTE adapter board](#pin-numbers-for-connecting-digi-lte-xbee3s-to-a-mayfly-via-the-lte-adapter-board)
+
 [//]: # ( End GitHub Only )
 
 [//]: # ( @section xbees_xbee_cellular_transparent XBee Cellular )

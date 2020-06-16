@@ -1,6 +1,8 @@
 [//]: # ( @page atlas_page Atlas Scientific EZO Environmental %Sensors )
 # [Atlas Scientific EZO Environmental Sensors](https://www.atlas-scientific.com/)
 
+[//]: # ( @tableofcontents )
+
 This library currently supports the following Atlas Scientific sensors:
 
 - [EZO-CO2 Embedded NDIR CO2 Sensor](https://www.atlas-scientific.com/product_pages/probes/ezo-co2.html)
@@ -21,15 +23,27 @@ This library currently supports the following Atlas Scientific sensors:
     - [Circuit Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/AtlasScientific_EZO_RTD_Datasheet.pdf)
     - [Probe Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/AtlasScientific_PT-1000-probe.pdf)
 
-The chips have operating voltages between 3.3V and 5V; power can be stopped between measurements.  The probes and sensors can (and should) be calibrated using sketches provided by Atlas Scientific on their website.  Atlas Scientific recommends that you integrate their sensor chips into a board, so you can buy one from them or make your own (example: https://github.com/acgold/Atlas-Scientific-Carrier-Board).
+The chips have operating voltages between 3.3V and 5V; power can be stopped between measurements.
+The probes and sensors can (and should) be calibrated using sketches provided by Atlas Scientific on their website.
+Atlas Scientific recommends that you integrate their sensor chips into a board, so you can buy one from them or make your own (example: https://github.com/acgold/Atlas-Scientific-Carrier-Board).
 
-The code in ModularSensors _**requires the Atlas Sensors to communicate over I2C**_.  Atlas scientific sensors are shipped with probes and sensor chips that communicate using UART by default.  Data sheets, found of the Atlas Scientific website (example: https://www.atlas-scientific.com/_files/_datasheets/_circuit/DO_EZO_Datasheet.pdf?), show how to manually switch the chips to I2C.  Before deploying your Atlas chip chip and sensor, I recommend locking the protocol (plock) to I2C so the sensors do not accidentally switch back to UART mode.  Legacy chips and EZO chips that do not support I2C are not supported.
+The code in ModularSensors _**requires the Atlas Sensors to communicate over I2C**_.
+Atlas scientific sensors are shipped with probes and sensor chips that communicate using UART by default.
+Data sheets, found on the Atlas Scientific website, show how to manually switch the chips to I2C.
+Before deploying your Atlas chip chip and sensor, I recommend locking the protocol (plock) to I2C so the sensors do not accidentally switch back to UART mode.
+Legacy chips and EZO chips that do not support I2C are not supported.
 
-The only required input for the sensor constructor is a power pin.  You can also provide an I2C address if you wish to use anything other than the default and a number of readings to average.
+The only required input for the sensor constructor is a power pin.
+You can also provide an I2C address if you wish to use anything other than the default and a number of readings to average.
 
-The various sensor and variable constructors are:  (UUID and varCode are optional; UUID must always be listed first.)
 
-### EZO-CO2
+[//]: # ( @subsection atlas_md_inputs Constructor Inputs )
+## Constructor Inputs
+- *int8_t powerPin* - The pin on the mcu controlling power to the Atlas EZO circuit _and_ sensor.  Use -1 if the circuit is continuously powered.
+- *iuint8_t i2cAddressHex* - The I2C address of the EZO circuit; optional with default of the default I2C address provided by Atlas.
+- *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
+
+## EZO-CO2
 
 ```cpp
 // EZO-CO2 Embedded NDIR CO2 Sensor
