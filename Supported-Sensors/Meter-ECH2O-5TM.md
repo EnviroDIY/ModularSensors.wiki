@@ -1,7 +1,7 @@
 [//]: # ( @page meter_soil_page Meter Environmental Soil Moisture Sensors )
 # Meter Environmental Soil Moisture Sensors
 
-Meter Environmental makes two series of soil moisture sensors, the [ECH2O series](https://www.metergroup.com/environment/products/?product_category=9525) and the Meter Environmental makes two series of soil moisture sensors, the [ECH2O series](https://www.metergroup.com/environment/products/?product_category=9525) and the Terros series.
+Meter Environmental makes two series of soil moisture sensors, the [ECH2O series](https://www.metergroup.com/environment/products/?product_category=9525) and the [Teros series](https://www.metergroup.com/environment/products/teros-12/).
 
 NOTE:  Meter Environmental was formerly known as Decagon Devices and sold the a very similar sensor to the current EC-5 sensor as the 5TM.
 
@@ -14,9 +14,8 @@ Both series of sensors communicate with the board using the [SDI-12 protocol](ht
 
 The SDI-12 address of the sensor, the Arduino pin controlling power on/off, and the Arduino pin sending and receiving data are required for the sensor constructor.  Optionally, you can include a number of distinct readings to average.  The data pin must be a pin that supports pin-change interrupts.
 
-The SDI-12 protocol specifies that all new devices should come from the manufacturer with a pre-programmed address of "0".  If you are connecting only 1 SDI-12 sensor,  there is no reason to change the address.  If you want to use more than one SDI-12 sensor, you must ensure that each sensor has a different address.  To find or change the SDI-12 address of your sensor, load and run example [b_address_change](https://github.com/EnviroDIY/Arduino-SDI-12/tree/master/examples/b_address_change) within the SDI-12 library.
-
-Keep in mind that SDI12 is a slow communication protocol (only 1200 baud) and _ALL interrupts are turned off during communication_.  This means that if you have any interrupt driven sensors (like a tipping bucket) attached with an SDI12 sensor, no interrupts (or tips) will be registered during SDI12 communication.
+[//]: # ( @section fivetm_section Meter ECH2O Soil Moisture Sensor )
+# Meter ECH2O Soil Moisture Sensor
 
 The main constructor for the sensor object is:
 
@@ -41,3 +40,6 @@ Variable *fivetmVWC = new Decagon5TM_Temp(&fivetm, "UUID", "varCode");  // Tempe
 //  Accuracy is ± 1°C
 //  Range is - 40°C to + 50°C
 ```
+
+[//]: # ( @section teros_section Meter Teros Soil Moisture Sensor )
+# Meter Teros Soil Moisture Sensor

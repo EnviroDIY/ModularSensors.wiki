@@ -1,29 +1,41 @@
 [//]: # ( @page am2315_page AOSong AM2315 Encased I2C Temperature/Humidity %Sensor )
-# AOSong AM2315 Encased I2C Temperature/Humidity Sensor
+# AOSong AM2315 and CM2311 Encased I2C Temperature/Humidity Sensors
+
+[//]: # ( Start GitHub Only )
+- [AOSong AM2315 and CM2311 Encased I2C Temperature/Humidity Sensors](#aosong-am2315-and-cm2311-encased-i2c-temperaturehumidity-sensors)
+  - [Quick Notes](#quick-notes)
+  - [Datasheet](#datasheet)
+  - [Sensor Timing](#sensor-timing)
+  - [Temperature Output](#temperature-output)
+  - [Relative Humidity Output](#relative-humidity-output)
+  - [Classes and Constructors](#classes-and-constructors)
+  - [Example Code](#example-code)
+
+[//]: # ( End GitHub Only )
 
 [//]: # ( @tableofcontents )
 
-The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](http://www.aosong.com/en/products/details.asp?id=193) communicate with the board via I2C.  Because this sensor can have only one I2C address (0xB8), it is only possible to connect one of these sensors to your system.  This sensor should be attached to a 3.3-5.5V power source and the power supply to the sensor can be stopped between measurements.
+[//]: # ( @section am2315_md_notes Quick Notes )
+## Quick Notes
+- Applies to both the AOSong AM2315 and CM2311 capacitive relative humidity and temperature sensors
+- Communicate via I2C
+  - only one address possible, 0xB8
+- **Only 1 can be connected to a system at a time**
+- Requires a 3.3 - 5.5V power source
 
-[//]: # ( @subsection am2315_md_datasheet Sensor Datasheet )
+[//]: # ( @section am2315_md_datasheet Sensor Datasheet )
 ## Datasheet
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/AOSong-AM2315-Product-Manual.pdf)
 
 
-[//]: # ( @subsection am2315_md_inputs Constructor Inputs )
-## Constructor Inputs
-- *int8_t powerPin* - The pin on the mcu controlling power to the AOSong AM2315.  Use -1 if the sensor is continuously powered.
-- *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
-
-
-[//]: # ( @subsection am2315_md_timing Sensor Timing )
+[//]: # ( @section am2315_md_sensor Sensor Timing )
 ## Sensor Timing
 - warm up estimated at 500ms
-- stablization estimated at 500ms
+- stabilization estimated at 500ms
 - measurements take 2s to complete
 
 
-[//]: # ( @subsection am2315_md_temperature Temperature Output )
+[//]: # ( @section am2315_md_temperature Temperature Output )
 ## Temperature Output
 - Range is -40°C to +125°C
 - Accuracy is ±0.1°C
@@ -33,7 +45,7 @@ The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](
 - Default variable code is AM2315Temp
 
 
-[//]: # ( @subsection am2315_md_humidity Relative Humidity Output )
+[//]: # ( @section am2315_md_humidity Relative Humidity Output )
 ## Relative Humidity Output
 - Range is 0 to 100% RH
 - Accuracy is ± 2 % RH at 25°C
@@ -43,9 +55,30 @@ The AOSong [AM2315](www.aosong.com/asp_bin/Products/en/AM2315.pdf) and [CM2311](
 - Default variable code is AM2315Humidity
 
 
-[//]: # ( @subsection am2315_md_examples Example Code )
+[//]: # ( @section am2315_md_inputs Classes and Constructors )
+## Classes and Constructors
+AOSongAM2315(int8_t powerPin, uint8_t measurementsToAverage)
+
+[//]: # ( @copydetails AOSongAM2315::AOSongAM2315 )
+
+___
+
+AOSongAM2315_Humidity(AOSongAM2315* parentSense, const char* uuid, const char* varCode)
+
+[//]: # ( @copydetails AOSongAM2315_Humidity::AOSongAM2315_Humidity )
+
+___
+
+AOSongAM2315_Temp(AOSongAM2315* parentSense, const char* uuid, const char* varCode)
+
+[//]: # ( @copydetails AOSongAM2315_Temp::AOSongAM2315_Temp )
+
+___
+
+
+[//]: # ( @section am2315_md_examples Example Code )
 ## Example Code
 
 The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#double_log_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_am2315) example.
 
-[//]: # ( @snippet{lineno} menu_a_la_carte.ino am2315 )
+[//]: # ( @menusnip{am2315} )
