@@ -23,13 +23,13 @@ The calibration factor this library uses to convert from raw voltage to PAR is t
 If needed, this calibration factor can be modified by compiling with the build flag ```-D SQ212_CALIBRATION_FACTOR=x``` where x is the calibration factor.
 This allows you to adjust the calibration or change to another Apogee sensor (e.g. SQ-215 or SQ225) as needed.
 
-[//]: # ( @subsection sq212_md_datasheet Sensor Datasheet )
+[//]: # ( @section sq212_md_datasheet Sensor Datasheet )
 ## Datasheet
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Apogee SQ-212-215 Manual.pdf)
 
 
-[//]: # ( @subsection sq212_md_inputs Constructor Inputs )
-## Constructor Inputs
+[//]: # ( @section sq212_md_inputs Classes and Constructors )
+## Classes and Constructors
 - *int8_t powerPin* - The pin on the mcu controlling power to the SQ-212.  Use -1 if the sensor is continuously powered.
   - NOTE:  The ADS is expected to be either continuously powered or have its power controlled by the same pins as the SQ-212.  This library does not support any other configuration.
   - The SQ-212 requires 3.3 to 24 V DC; current draw 10 µA
@@ -39,25 +39,25 @@ This allows you to adjust the calibration or change to another Apogee sensor (e.
 - *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
 
 
-[//]: # ( @subsection sq212_md_timing Sensor Timing )
+[//]: # ( @section sq212_md_sensor Sensor Timing )
 ## Sensor Timing
 - Response time (of the ADC): < 1ms
 - Resample time: max of ADC (860/sec)
 
 
-[//]: # ( @subsection sq212_md_humidity PAR Output )
+[//]: # ( @section sq212_md_humidity PAR Output )
 ## PAR Output
 - Range is 0 to 2500 µmol m-2 s-1
 - Accuracy is ± 0.5%
 - Resolution:
   - 16-bit ADC: 0.3125 µmol m-2 s-1 (ADS1115)
   - 12-bit ADC: 5 µmol m-2 s-1 (ADS1015)
-- Reported as microeinsteins per square meter per second
+- Reported as microeinsteins per square meter per second (µE m-2 s-1 or µmol m-2 s-1)
 - Result stored in sensorValues[0]
 - Default variable code is radiationIncomingPAR
 
 
-[//]: # ( @subsection sq212_md_voltage Raw Voltage Output )
+[//]: # ( @section sq212_md_voltage Raw Voltage Output )
 ## Raw Voltage Output
 - Range is 0 to 3.6V [when ADC is powered at 3.3V]
 - Accuracy is ± 0.5%
@@ -67,14 +67,14 @@ This allows you to adjust the calibration or change to another Apogee sensor (e.
   1 (0-4.096V)]:
   - 16-bit ADC: 0.125 mV (ADS1115)
   - 12-bit ADC: 2 mV (ADS1015)
-- Reported as volts
+- Reported as volts (V)
 - Result stored in sensorValues[1]
 - Default variable code is SQ212Voltage
 
 
-[//]: # ( @subsection sq212_md_examples Example Code )
+[//]: # ( @section sq212_md_examples Example Code )
 ## Example Code
 
 The SQ-212 is used in the [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_sq212) example.
 
-[//]: # ( @snippet{lineno} menu_a_la_carte.ino dht )
+[//]: # ( @menusnip{dht} )

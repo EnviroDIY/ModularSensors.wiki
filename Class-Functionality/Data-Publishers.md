@@ -13,4 +13,4 @@ While data on an SD card is very nice, being able to see live data is much bette
 - **setSendFrequency(uint8_t sendEveryX, uint8_t sendOffset)** - Sets the parameters for frequency of sending and any offset, if needed.  NOTE:  These parameters are not currently used in any way!!
 - **begin(Logger& baseLogger, Client \*inClient)** - Sets the client and the logger.
 - **begin(Logger& baseLogger)** - Sets the logger.
-- **publishData(Client \*_outClient)** - Sends properly formatted data out on the input Arduino Client instance.
+- **publishData(Client \*outClient)** - Sends properly formatted data out on the input Arduino Client instance.
