@@ -4,7 +4,8 @@
 The Quectel BG96 is another LTE CatM1/NB1 chip.
 This same constructor should work for most boards based on this chip, including the [Dragino](https://www.dragino.com/products/nb-iot/item/132-nb-iot-bee.html) and [Nimbelink](https://nimbelink.com/products/4g-lte-m-global-quectel/) boards.
 
-This is the **only** cellular module that I have found to function well on only a 500mA power supply - provided the cellular signal is strong and 2G fallback isn't required.  To enable 2G fallback, expect power draws of up to 2A.
+This is the **only** cellular module that I have found to function well on only a 500mA power supply - provided the cellular signal is strong and 2G fallback isn't required.
+To enable 2G fallback, expect power draws of up to 2A.
 
 Example code for a BG96 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_bg96).
 

@@ -1,7 +1,9 @@
 [//]: # ( @page mpl115a2_page Freescale Semiconductor MPL115A2 Miniature I2C Digital Barometer )
 # [Freescale Semiconductor MPL115A2](https://www.nxp.com/docs/en/data-sheet/MPL115A2.pdf) Miniature I2C Digital Barometer
 
-The MPL115A2 communicates with the board via I2C.  Because this sensor can have only one I2C address (0x60), it is only possible to connect one of these sensors to your system.  This sensor should be attached to a 2.375-5.5V power source and the power supply to the sensor can be stopped between measurements.
+The MPL115A2 communicates with the board via I2C.
+Because this sensor can have only one I2C address (0x60), it is only possible to connect one of these sensors to your system.
+This sensor should be attached to a 2.375-5.5V power source and the power supply to the sensor can be stopped between measurements.
 
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Freescale-Semiconductor-MPL115A2.pdf)
 

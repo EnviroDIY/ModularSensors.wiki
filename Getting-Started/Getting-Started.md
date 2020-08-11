@@ -14,7 +14,8 @@
 
 [//]: # ( End GitHub Only )
 
-Note: These instructions pertain almost entirely to using this specific library. There is an [extensive manual](https://www.envirodiy.org/mayfly-sensor-station-manual/) , set of [appendices](https://www.envirodiy.org/mayfly-sensor-station-manual/appendices/), and [video tutorials](https://www.envirodiy.org/videos/) for planning, installing, and maintaining a stream-side sensor station on the EnviroDIY website.
+Note: These instructions pertain almost entirely to using this specific library.
+There is an [extensive manual](https://www.envirodiy.org/mayfly-sensor-station-manual/) , set of [appendices](https://www.envirodiy.org/mayfly-sensor-station-manual/appendices/), and [video tutorials](https://www.envirodiy.org/videos/) for planning, installing, and maintaining a stream-side sensor station on the EnviroDIY website.
 
 [//]: # ( @section getting_started_ide IDE and Driver Installation )
 ## IDE and Driver Installation
@@ -69,7 +70,9 @@ NOTE:  These steps are only for AVR boards, for those of you using a SAMD board,
 
 - Attach the DS3231 to your main board - they'll talk over I2C.
 If you're using a Mayfly, the DS3231 is built into the board and you don't need to do anything.
-- Put a coin battery in the supplemental power slot for the DS3231 (or you'll lose the time as soon as you unplug). The Mayfly has this battery shot right next to the clock chip. Every other DS3231 breakout I've seen has a similar way to power the chip.
+- Put a coin battery in the supplemental power slot for the DS3231 (or you'll lose the time as soon as you unplug).
+The Mayfly has this battery shot right next to the clock chip.
+Every other DS3231 breakout I've seen has a similar way to power the chip.
 On the Mayfly, the (+) side of the battery (with the words on it) goes up.
 - Create a new PlatformIO project from the PlatformIO menu or home page.
 Pick whatever board you'll be working with from the drop down.
@@ -113,7 +116,8 @@ Put the ino into the src directory of your project.
 Delete main.cpp in that folder.
 Do a test build before changing the example just to make sure it compiles.
 Note: before compiling the first time, PlatformIO has to download the library and is dependencies so be patient.
-The download only happens once. If the build succeeds, you're ready to move on.
+The download only happens once.
+If the build succeeds, you're ready to move on.
 
 
 [//]: # ( @section getting_started_examples Modifying the Examples )
@@ -135,12 +139,14 @@ It is also over 1500 lines long.
     - This shows making use of the unified set of commands to print data from a MaxBotix ultrasonic range finder to the serial port.
 It also shows creating a calculated variable which is the water depth.
 - [DRWI_CitSci](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/)
-    - This example uses the sensors and equipment standard groups participating in the DWRI Citizen Science project with the Stroud Water Research Center. It includes a Meter Hydros 21 (formerly know as a Decagon CTD), a Campbell OBS3+, and a Sodaq GPRSBee for communication.
+    - This example uses the sensors and equipment standard groups participating in the DWRI Citizen Science project with the Stroud Water Research Center.
+It includes a Meter Hydros 21 (formerly know as a Decagon CTD), a Campbell OBS3+, and a Sodaq GPRSBee for communication.
 The results are saved to the SD card and posted to the Monitor My Watershed data portal.
 - [DRWI_NoCellular](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/DRWI_NoCellular)
     - This also uses the sensors and equipment standard to the DWRI Citizen Science grant but omits the modem for circumstances where there is no cellular signal.
 - [logging_to_ThingSpeak](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/logging_to_ThingSpeak)
-    - This uses an ESP8266 to send data to ThingSpeak. It also includes a Meter Hydros 21 (formerly know as a Decagon CTD) and a Campbell OBS3+.
+    - This uses an ESP8266 to send data to ThingSpeak.
+It also includes a Meter Hydros 21 (formerly know as a Decagon CTD) and a Campbell OBS3+.
 - [baro_rho_correction](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/baro_rho_correction)
     - This example demonstrates how to work with calculated variables and calculates water depth by correcting the total pressure measured by a Measurement Specialties MS5803 with the atmospheric pressure measured by a Bosch BME280 environmental sensor and the temperature measured by a Maxim DS18 temperature probe.
 - [double_logger](https://github.com/EnviroDIY/ModularSensors/tree/master/examples/double_logger)

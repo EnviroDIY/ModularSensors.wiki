@@ -143,7 +143,8 @@ ___
 Pins 4, 10 and pin 52 can be used for CS/SS.
     - There are I2C (Wire) interfaces on pins 20 (SDA) and 21 (SCL) and 70 (SDA1) and 71 (SCL1).
     - This processor has one hardware serial port, USBSerial, which can _only_ be used for USB communication with a computer
-    - There are three additional 3.3V TTL serial ports: Serial1 on pins 19 (RX) and 18 (TX); Serial2 on pins 17 (RX) and 16 (TX), Serial3 on pins 15 (RX) and 14 (TX). Pins 0 and 1 are also connected to the corresponding pins of the ATmega16U2 USB-to-TTL Serial chip, which is connected to the USB debug port.
+    - There are three additional 3.3V TTL serial ports: Serial1 on pins 19 (RX) and 18 (TX); Serial2 on pins 17 (RX) and 16 (TX), Serial3 on pins 15 (RX) and 14 (TX).
+Pins 0 and 1 are also connected to the corresponding pins of the ATmega16U2 USB-to-TTL Serial chip, which is connected to the USB debug port.
     - AltSoftSerial is not directly supported on the AtSAM3X.
     - SoftwareSerial_ExtInts is not supported on the AtSAM3X.
     - SDI-12 is not supported on the AtSAM3X

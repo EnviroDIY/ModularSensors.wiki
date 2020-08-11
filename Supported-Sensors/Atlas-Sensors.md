@@ -39,7 +39,8 @@ You can also provide an I2C address if you wish to use anything other than the d
 
 [//]: # ( @subsection atlas_md_inputs Classes and Constructors )
 ## Classes and Constructors
-- *int8_t powerPin* - The pin on the mcu controlling power to the Atlas EZO circuit _and_ sensor.  Use -1 if the circuit is continuously powered.
+- *int8_t powerPin* - The pin on the mcu controlling power to the Atlas EZO circuit _and_ sensor.
+Use -1 if the circuit is continuously powered.
 - *iuint8_t i2cAddressHex* - The I2C address of the EZO circuit; optional with default of the default I2C address provided by Atlas.
 - *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
 

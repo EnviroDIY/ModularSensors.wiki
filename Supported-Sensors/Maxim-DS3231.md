@@ -14,35 +14,35 @@ This improves the timekeeping accuracy and reduces time drift.
 
 The only argument for the constructor is the number of readings to average, as the RTC requires constant power and is connected via I2C:
 
-[//]: # ( @subsection ds3231_md_datasheet Sensor Datasheet )
+[//]: # ( @section ds3231_md_datasheet Sensor Datasheet )
 ## Datasheet
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Maxim-DS3231-Real-Time-Clock.pdf)
 
 
-[//]: # ( @subsection ds3231_md_inputs Constructor Inputs )
-## Constructor Inputs
+[//]: # ( @section ds3231_md_inputs Classes and Constructors )
+## Classes and Constructors
 - *uint8_t measurementsToAverage* The number of measurements to average; optional with default value of 1.
 
 
-[//]: # ( @subsection ds3231_md_timing Sensor Timing )
+[//]: # ( @section ds3231_md_sensor Sensor Timing )
 ## Sensor Timing
 - Wake and sleep variables do not apply to the RTC as it needs to be continuously active
 - The temperature conversion typically takes 125 ms, with a max time of 200 ms.
 
 
-[//]: # ( @subsection ds3231_md_temperature Temperature Output )
+[//]: # ( @section ds3231_md_temperature Temperature Output )
 ## Temperature Output
 - Range is 0°C to +70°C
 - Accuracy is ±3°C
 - Result stored in sensorValues[0]
 - Resolution is 0.25°C
-- Reported as degrees Celsius
+- Reported as degrees Celsius (°C)
 - Default variable code is BoardTemp
 
 
-[//]: # ( @subsection ds3231_md_examples Example Code )
+[//]: # ( @section ds3231_md_examples Example Code )
 ## Example Code
 
 The ds3231 is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#menu_ds3231) example.
 
-[//]: # ( @snippet{lineno} menu_a_la_carte.ino ds3231 )
+[//]: # ( @menusnip{ds3231} )

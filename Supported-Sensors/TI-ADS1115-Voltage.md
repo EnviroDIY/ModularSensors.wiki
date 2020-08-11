@@ -1,12 +1,19 @@
-[//]: # ( @page ads1115_page TI ADS1115 I2C Voltage %Sensor )
+[//]: # ( @page ads1x15_page TI ADS1115 I2C Voltage %Sensor )
 # [TI ADS1115](http://www.ti.com/product/ADS1115) I2C Voltage Sensor
 
-The TI ADS1115 ADD is a high resolution ADS that communicates with the board via I2C.  In the majority of break-out boards, and on the Mayfly, the I2C address of the ADS1x15 is set as 0x48 by tying the address pin to ground.  Up to four of these ADD's be used by changing the address value by changing the connection of the address pin on the ADS1x15.  The ADS1x15 requires an input voltage of 2.0-5.5V, but this library assumes the ADS is powered with 3.3V.  For measuring raw external voltages, this library also allows you to give a gain factor/multiplier to account for use of a voltage divider, such as the [Seeed Grove Voltage Divider](http://wiki.seeedstudio.com/Grove-Voltage_Divider/).
+The TI ADS1115 ADD is a high resolution ADS that communicates with the board via I2C.
+In the majority of break-out boards, and on the Mayfly, the I2C address of the ADS1x15 is set as 0x48 by tying the address pin to ground.
+Up to four of these ADD's be used by changing the address value by changing the connection of the address pin on the ADS1x15.
+The ADS1x15 requires an input voltage of 2.0-5.5V, but this library assumes the ADS is powered with 3.3V.
+For measuring raw external voltages, this library also allows you to give a gain factor/multiplier to account for use of a voltage divider, such as the [Seeed Grove Voltage Divider](http://wiki.seeedstudio.com/Grove-Voltage_Divider/).
 
 [ADS1115 Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/TI-ADS101x-Analog-to-Digital-Converter.pdf)
 [ADS1015 Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/TI-ADS111x-Analog-to-Digital-Converter.pdf)
 
-The Arduino pin controlling power on/off and the analog data channel _on the TI ADS1115_ are required for the sensor constructor.  If using a voltage divider to increase the measurable voltage range, enter the gain multiplier as the third argument.  If your ADD converter is not at the standard address of 0x48, you can enter its actual address as the fourth argument.  The number of measurements to average, if more than one is desired, goes as the fifth argument.
+The Arduino pin controlling power on/off and the analog data channel _on the TI ADS1115_ are required for the sensor constructor.
+If using a voltage divider to increase the measurable voltage range, enter the gain multiplier as the third argument.
+If your ADD converter is not at the standard address of 0x48, you can enter its actual address as the fourth argument.
+The number of measurements to average, if more than one is desired, goes as the fifth argument.
 
 The TI ADS1115 (also ADS1113 or ADS1114) is supported by default, but if you wish to use a 12 bit TI ADS1015 (also ADS1013 or ADS1014) you can compile with the build flag ```-DMS_USE_ADS1015```.
 
@@ -31,7 +38,8 @@ Variable *extVoltage = new ExternalVoltage_Volt(&extvolt, "UUID", "varCode");  /
 //   16-bit ADC: < 0.25% (gain error), <0.25 LSB (offset errror)
 //   12-bit ADC: < 0.15% (gain error), <3 LSB (offset errror)
 // Resolution: 16-bit ADC:
-//   NOTE:  1 bit of resolution is lost in single-ended reading.  The maximum
+//   NOTE:  1 bit of resolution is lost in single-ended reading.
+The maximum
 //          possible resolution is over the differential range from
 //          negative to positive full scale, a single ended reading is only over
 //          the range from 0 to positive full scale)

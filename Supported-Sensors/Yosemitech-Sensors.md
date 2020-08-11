@@ -13,11 +13,38 @@ This library currently supports the following [Yosemitech](http://www.yosemitech
 - [Y550-B UV254/COD Sensor with Wiper](http://www.yosemitech.com/en/product-21.html)
 - [Y4000 Multiparameter Sonde](http://www.yosemitech.com/en/product-20.html)
 
-All of these sensors require a 5-12V power supply and the power supply can be stopped between measurements.  (_Note that any user settings (such as brushing frequency) will be lost if the sensor loses power._)  They communicate via [Modbus RTU](https://en.wikipedia.org/wiki/Modbus) over [RS-485](https://en.wikipedia.org/wiki/RS-485).  To interface with them, you will need an RS485-to-TTL adapter.  The white wire of the Yosemitech sensor will connect to the "B" pin of the adapter and the green wire will connect to "A".  The red wire from the sensor should connect to the 5-12V power supply and the black to ground.  The Vcc pin on the adapter should be connected to another power supply (voltage depends on the specific adapter) and the ground to the same ground.  The red wire from the sensor _does not_ connect to the Vcc of the adapter.  The R/RO/RXD pin from the adapter connects to the TXD on the Arduino board and the D/DI/TXD pin from the adapter connects to the RXD.  If applicable, tie the RE and DE (receive/data enable) pins together and connect them to another pin on your board.  While this library supports an external enable pin, we have had very bad luck with most of them.  Adapters with automatic direction control tend to use very slightly more power, but have more stable communication.  There are a number of RS485-to-TTL adapters available.  When shopping for one, be mindful of the logic level of the TTL output by the adapter.  The MAX485, one of the most popular adapters, has a 5V logic level in the TTL signal.  This will _fry_ any board like the Mayfly that uses 3.3V logic.  You would need a voltage shifter in between the Mayfly and the MAX485 to make it work.
+All of these sensors require a 5-12V power supply and the power supply can be stopped between measurements.
+(_Note that any user settings (such as brushing frequency) will be lost if the sensor loses power._)  They communicate via [Modbus RTU](https://en.wikipedia.org/wiki/Modbus) over [RS-485](https://en.wikipedia.org/wiki/RS-485).
+To interface with them, you will need an RS485-to-TTL adapter.
+The white wire of the Yosemitech sensor will connect to the "B" pin of the adapter and the green wire will connect to "A".
+The red wire from the sensor should connect to the 5-12V power supply and the black to ground.
+The Vcc pin on the adapter should be connected to another power supply (voltage depends on the specific adapter) and the ground to the same ground.
+The red wire from the sensor _does not_ connect to the Vcc of the adapter.
+The R/RO/RXD pin from the adapter connects to the TXD on the Arduino board and the D/DI/TXD pin from the adapter connects to the RXD.
+If applicable, tie the RE and DE (receive/data enable) pins together and connect them to another pin on your board.
+While this library supports an external enable pin, we have had very bad luck with most of them.
+Adapters with automatic direction control tend to use very slightly more power, but have more stable communication.
+There are a number of RS485-to-TTL adapters available.
+When shopping for one, be mindful of the logic level of the TTL output by the adapter.
+The MAX485, one of the most popular adapters, has a 5V logic level in the TTL signal.
+This will _fry_ any board like the Mayfly that uses 3.3V logic.
+You would need a voltage shifter in between the Mayfly and the MAX485 to make it work.
 
-The sensor constructor requires as input: the sensor modbus address,  a stream instance for data (ie, ```Serial```), and one or two power pins.  The Arduino pin controlling the receive and data enable on your RS485-to-TTL adapter and the number of readings to average are optional.  (Use -1 for the second power pin and -1 for the enable pin if these don't apply and you want to average more than one reading.)  For all of these sensors except pH, Yosemitech strongly recommends averaging 10 readings for each measurement.  Please see the section "[Notes on Arduino Streams and Software Serial](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)" for more information about what streams can be used along with this library.  In tests on these sensors, SoftwareSerial_ExtInts _did not work_ to communicate with these sensors, because it isn't stable enough.  AltSoftSerial and HardwareSerial work fine.  Up to two power pins are provided so that the RS485 adapter, the sensor and/or an external power relay can be controlled separately.  If the power to everything is controlled by the same pin, use -1 for the second power pin or omit the argument.  If they are controlled by different pins _and no other sensors are dependent on power from either pin_ then the order of the pins doesn't matter.  If the RS485 adapter, sensor, or relay are controlled by different pins _and any other sensors are controlled by the same pins_ you should put the shared pin first and the un-shared pin second.  Both pins _cannot_ be shared pins.
+The sensor constructor requires as input: the sensor modbus address,  a stream instance for data (ie, ```Serial```), and one or two power pins.
+The Arduino pin controlling the receive and data enable on your RS485-to-TTL adapter and the number of readings to average are optional.
+(Use -1 for the second power pin and -1 for the enable pin if these don't apply and you want to average more than one reading.)  For all of these sensors except pH, Yosemitech strongly recommends averaging 10 readings for each measurement.
+Please see the section "[Notes on Arduino Streams and Software Serial](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)" for more information about what streams can be used along with this library.
+In tests on these sensors, SoftwareSerial_ExtInts _did not work_ to communicate with these sensors, because it isn't stable enough.
+AltSoftSerial and HardwareSerial work fine.
+Up to two power pins are provided so that the RS485 adapter, the sensor and/or an external power relay can be controlled separately.
+If the power to everything is controlled by the same pin, use -1 for the second power pin or omit the argument.
+If they are controlled by different pins _and no other sensors are dependent on power from either pin_ then the order of the pins doesn't matter.
+If the RS485 adapter, sensor, or relay are controlled by different pins _and any other sensors are controlled by the same pins_ you should put the shared pin first and the un-shared pin second.
+Both pins _cannot_ be shared pins.
 
-By default, this library cuts power to the sensors between readings, causing them to lose track of their brushing interval.  The library manually activates the brushes as part of the "wake" command.  There are currently no other ways to set the brushing interval in this library.
+By default, this library cuts power to the sensors between readings, causing them to lose track of their brushing interval.
+The library manually activates the brushes as part of the "wake" command.
+There are currently no other ways to set the brushing interval in this library.
 
 The various sensor and variable constructors are:  (UUID and varCode are optional; UUID must always be listed first.)
 
@@ -223,7 +250,8 @@ Variable *y4000BGA = new YosemitechY4000_BGA(&y4000, "UUID", "varCode");  // blu
 //  Range is 0 to 100 µg/L or 0 to 100 RFU
 ```
 
-In addition to the constructors for the sensor and variable, you must remember to "begin" your stream instance within the main setup function.  The baud rate must be set to 9600 for all Yosemitech sensors.
+In addition to the constructors for the sensor and variable, you must remember to "begin" your stream instance within the main setup function.
+The baud rate must be set to 9600 for all Yosemitech sensors.
 
 ```cpp
 modbusSerial.begin(9600);

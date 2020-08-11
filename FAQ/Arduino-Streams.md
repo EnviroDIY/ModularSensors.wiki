@@ -23,7 +23,8 @@ Because of the limited number of serial ports available on most boards, I sugges
 See the section on [Processor/Board Compatibility](https://envirodiy.github.io/ModularSensors/processor_compatibility.html) for more specific notes on what serial ports are available on the various supported processors.
 
 Another possible serial port emulator is [NeoSWSerial](https://github.com/SRGDamia1/NeoSWSerial).
-While not as stable as AltSoftSerial, it supports using any pin with pin change interrupts for communication. To use NeoSWSerial, you must add the line ```-D NEOSWSERIAL_EXTERNAL_PCINT``` to the build flags section of your platformio.ini file (or open the NeoSWSerial.h file and find and remove the two slashes from the start of the line ```//#define NEOSWSERIAL_EXTERNAL_PCINT```) and then recompile the library.
+While not as stable as AltSoftSerial, it supports using any pin with pin change interrupts for communication.
+To use NeoSWSerial, you must add the line ```-D NEOSWSERIAL_EXTERNAL_PCINT``` to the build flags section of your platformio.ini file (or open the NeoSWSerial.h file and find and remove the two slashes from the start of the line ```//#define NEOSWSERIAL_EXTERNAL_PCINT```) and then recompile the library.
 There are instructions in the NeoSWSerial ReadMe on how to use EnableInterrupt to activate NeoSWSerial.
 Note that NeoSWSerial is generally incompatible with the SDI-12 communication library on most 8MHz processors (including the EnviroDIY Mayfly).
 The two libraries can be compiled together, but because they are in competition for a timer, they cannot be used together.

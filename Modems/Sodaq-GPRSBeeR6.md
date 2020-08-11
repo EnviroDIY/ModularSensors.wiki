@@ -1,9 +1,14 @@
 [//]: # ( @page gprsbee_page Sodaq GPRSBee )
 # [Sodaq GPRSBee](https://support.sodaq.com/sodaq-one/gprsbee-5/)
 
-This constructor is for the Sodaq GPRSBee **R6 and higher**.  This board is based on the [SIMCom SIM800H](https://simcom.ee/modules/gsm-gprs/sim800/), but adds an extra transistor to the `PWR_KEY` so it is turned on and off in a different way.  For earlier Sodaq GPRSBee's, use the standard SIM800 [constructor](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800).
+This constructor is for the Sodaq GPRSBee **R6 and higher**.
+This board is based on the [SIMCom SIM800H](https://simcom.ee/modules/gsm-gprs/sim800/), but adds an extra transistor to the `PWR_KEY` so it is turned on and off in a different way.
+For earlier Sodaq GPRSBee's, use the standard SIM800 [constructor](https://github.com/EnviroDIY/ModularSensors/wiki/SIM800).
 
-The modem constructor follows the typical modem pattern, except that the Sodaq GPRSBee's do not expose the SIM800's reset pin or its sleep request (`PWRKEY`) pin.  The SIM800H's `PWRKEY` is always held at the inverse of the main power.  It cannot be controlled.  Thus the GPRSBeeR6 can only be "put to sleep" by cutting the power to the SIM800H.
+The modem constructor follows the typical modem pattern, except that the Sodaq GPRSBee's do not expose the SIM800's reset pin or its sleep request (`PWRKEY`) pin.
+The SIM800H's `PWRKEY` is always held at the inverse of the main power.
+It cannot be controlled.
+Thus the GPRSBeeR6 can only be "put to sleep" by cutting the power to the SIM800H.
 
 **IMPORTANT NOTE:  The power pin of the GPRSBee R6 and R7 is wired to the XBee socket pin usually used as the sleep request pin!!**  *The XBee socket pin usually used for Vin (pin 1) is used for communication reference voltage only on the GPRSBee!*
 
@@ -25,7 +30,9 @@ const int8_t modemStatusPin = 19;   // MCU pin used to read modem status
 const int8_t modemLEDPin = redLED;  // MCU pin connected an LED to show modem status
 ```
 
-- Power (Vcc) to the SIM800H in the GPRSBee is controlled by bee pin 9 which is connected to Mayfly pin 23.  Note: SJ1 on the GPRSBee must be set to "pin 9" (the default).
-- The reference voltage for modem communcation is set by bee pin 1.  On the Mayfly this is always set to 3.3V and cannot be controlled.
+- Power (Vcc) to the SIM800H in the GPRSBee is controlled by bee pin 9 which is connected to Mayfly pin 23.
+Note: SJ1 on the GPRSBee must be set to "pin 9" (the default).
+- The reference voltage for modem communcation is set by bee pin 1.
+On the Mayfly this is always set to 3.3V and cannot be controlled.
 - The SIM800H's `STATUS` pin is connected to Bee socket pin 12 which is connected to Mayfly pin 19.
 - I like to use the red LED to show the bee wake/sleep in addition to the GPRSBee's LED (which is connected to the SIM800H's `NETLIGHT`).

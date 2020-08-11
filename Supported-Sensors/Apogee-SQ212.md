@@ -30,8 +30,10 @@ This allows you to adjust the calibration or change to another Apogee sensor (e.
 
 [//]: # ( @section sq212_md_inputs Classes and Constructors )
 ## Classes and Constructors
-- *int8_t powerPin* - The pin on the mcu controlling power to the SQ-212.  Use -1 if the sensor is continuously powered.
-  - NOTE:  The ADS is expected to be either continuously powered or have its power controlled by the same pins as the SQ-212.  This library does not support any other configuration.
+- *int8_t powerPin* - The pin on the mcu controlling power to the SQ-212.
+Use -1 if the sensor is continuously powered.
+  - NOTE:  The ADS is expected to be either continuously powered or have its power controlled by the same pins as the SQ-212.
+This library does not support any other configuration.
   - The SQ-212 requires 3.3 to 24 V DC; current draw 10 µA
   - The ADS1115 requires 2.0-5.5V but is assumed to be powered at 3.3V
 - *uint8_t adsChannel* The analog data channel the Apogee SQ-212 is connected to _on the TI ADS1x15_ (0-3).

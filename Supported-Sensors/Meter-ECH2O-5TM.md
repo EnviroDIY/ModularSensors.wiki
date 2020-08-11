@@ -5,14 +5,20 @@ Meter Environmental makes two series of soil moisture sensors, the [ECH2O series
 
 NOTE:  Meter Environmental was formerly known as Decagon Devices and sold the a very similar sensor to the current EC-5 sensor as the 5TM.
 
-Both series of sensors communicate with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).  They require a 3.5-12V power supply, which can be turned off between measurements.  While contrary to the manual, they will run with power as low as 3.3V.  On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.  On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.
+Both series of sensors communicate with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).
+They require a 3.5-12V power supply, which can be turned off between measurements.
+While contrary to the manual, they will run with power as low as 3.3V.
+On the 5TM with a stereo cable, the power is connected to the tip, data to the ring, and ground to the sleeve.
+On the bare-wire version, the power is connected to the _white_ cable, data to _red_, and ground to the unshielded cable.
 
 @todo Update the Meter soil page
 
 [Manual](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Decagon-5TM-Manual.pdf)
 [Integrator's Guide](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Decagon-5TM-Integrators-Guide.pdf)
 
-The SDI-12 address of the sensor, the Arduino pin controlling power on/off, and the Arduino pin sending and receiving data are required for the sensor constructor.  Optionally, you can include a number of distinct readings to average.  The data pin must be a pin that supports pin-change interrupts.
+The SDI-12 address of the sensor, the Arduino pin controlling power on/off, and the Arduino pin sending and receiving data are required for the sensor constructor.
+Optionally, you can include a number of distinct readings to average.
+The data pin must be a pin that supports pin-change interrupts.
 
 [//]: # ( @section fivetm_section Meter ECH2O Soil Moisture Sensor )
 # Meter ECH2O Soil Moisture Sensor

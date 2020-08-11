@@ -6,7 +6,8 @@ This library currently supports the following Keller pressure and water level se
 - [Nanolevel](https://www.kelleramerica.com/submersible-level-transmitters/nanolevel-ceramic-capacitive-level-transmitter.html)
 - Any Keller Series 30, Class 5, Group 20 sensors that are Software version 5.20-12.28 and later (i.e. made after the 2012 in the 28th week)
 
-These sensors communicate via Modbus RTU over RS485 at 9600 baud.  More documentation for our implementation of the Keller Modbus communication commands and responses, along with information about the various variables, can be found in the [EnviroDIY KellerModbus library](https://github.com/EnviroDIY/KellerModbus).
+These sensors communicate via Modbus RTU over RS485 at 9600 baud.
+More documentation for our implementation of the Keller Modbus communication commands and responses, along with information about the various variables, can be found in the [EnviroDIY KellerModbus library](https://github.com/EnviroDIY/KellerModbus).
 
 Sensors ship with default Slave addresses set to 0x01, which can be set by the user.
 
@@ -14,9 +15,19 @@ The Keller sensors expect an input voltage of 9-28 VDC, so they also require a v
 
 Digital communication with Keller sensors configured for SDI12 communication protocols are not supported by this library.
 
-The sensor constructors require as input: the sensor modbus address,  a stream instance for data (ie, ```Serial```), and one or two power pins.  The Arduino pin controlling the receive and data enable on your RS485-to-TTL adapter and the number of readings to average are optional.  (Use -1 for the second power pin and -1 for the enable pin if these don't apply and you want to average more than one reading.)  Please see the section "[Notes on Arduino Streams and Software Serial](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)" for more information about what streams can be used along with this library.  In tests on these sensors, SoftwareSerial_ExtInts _did not work_ to communicate with these sensors, because it isn't stable enough.  AltSoftSerial and HardwareSerial work fine.  Up to two power pins are provided so that the RS485 adapter, the sensor and/or an external power relay can be controlled separately.  If the power to everything is controlled by the same pin, use -1 for the second power pin or omit the argument.  If they are controlled by different pins _and no other sensors are dependent on power from either pin_ then the order of the pins doesn't matter.  If the RS485 adapter, sensor, or relay are controlled by different pins _and any other sensors are controlled by the same pins_ you should put the shared pin first and the un-shared pin second.  Both pins _cannot_ be shared pins.
+The sensor constructors require as input: the sensor modbus address,  a stream instance for data (ie, ```Serial```), and one or two power pins.
+The Arduino pin controlling the receive and data enable on your RS485-to-TTL adapter and the number of readings to average are optional.
+(Use -1 for the second power pin and -1 for the enable pin if these don't apply and you want to average more than one reading.)  Please see the section "[Notes on Arduino Streams and Software Serial](https://github.com/EnviroDIY/ModularSensors/wiki/Arduino-Streams)" for more information about what streams can be used along with this library.
+In tests on these sensors, SoftwareSerial_ExtInts _did not work_ to communicate with these sensors, because it isn't stable enough.
+AltSoftSerial and HardwareSerial work fine.
+Up to two power pins are provided so that the RS485 adapter, the sensor and/or an external power relay can be controlled separately.
+If the power to everything is controlled by the same pin, use -1 for the second power pin or omit the argument.
+If they are controlled by different pins _and no other sensors are dependent on power from either pin_ then the order of the pins doesn't matter.
+If the RS485 adapter, sensor, or relay are controlled by different pins _and any other sensors are controlled by the same pins_ you should put the shared pin first and the un-shared pin second.
+Both pins _cannot_ be shared pins.
 
-### Acculevel
+[//]: # ( @section acculevel_section Keller Acculevel High Accuracy Submersible Level Transmitter )
+### Keller Acculevel High Accuracy Submersible Level Transmitter
 
 ```cpp
 #include <sensors/KellerAcculevel.h>
@@ -41,7 +52,8 @@ Variable *acculevelHeight = new KellerAcculevel_Height(&acculevel, "UUID", "varC
 //  Range is 0-275 meter
 ```
 
-### Nanolevel
+[//]: # ( @section nanolevel_section Nanolevel Ceramic Capacitive Level Transmitter )
+### Nanolevel Ceramic Capacitive Level Transmitter
 
 ```cpp
 #include <sensors/KellerNanolevel.h>
@@ -66,7 +78,8 @@ Variable *nanolevelHeight = new KellerNanolevel_Height(&acculevel, "UUID", "varC
 //  Range is 0-3 meter
 ```
 
-In addition to the constructors for the sensor and variable, you must remember to "begin" your stream instance within the main setup function.  The baud rate must be set to 9600 for all Keller sensors.
+In addition to the constructors for the sensor and variable, you must remember to "begin" your stream instance within the main setup function.
+The baud rate must be set to 9600 for all Keller sensors.
 
 ```cpp
 modbusSerial.begin(9600);

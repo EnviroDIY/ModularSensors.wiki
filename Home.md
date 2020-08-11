@@ -3,13 +3,16 @@
 
 ### [Just getting started?](https://github.com/EnviroDIY/ModularSensors/wiki/Getting-Started)
 
-This Arduino library gives environmental sensors a common interface of functions for use with Arduino-compatible dataloggers, such as the EnviroDIY Mayfly. The ModularSensors library is specifically designed to support wireless, solar-powered environmental data logging applications, that is, to:
+This Arduino library gives environmental sensors a common interface of functions for use with Arduino-compatible dataloggers, such as the EnviroDIY Mayfly.
+The ModularSensors library is specifically designed to support wireless, solar-powered environmental data logging applications, that is, to:
 * Retrieve data from many physical sensors;
 * Save that data to a SD memory card;
 * Transmit that data wirelessly to a web server; and
 * Put the processor, sensors and all other peripherals to sleep between readings to conserve power.
 
-The ModularSensors library coordinates these tasks by "wrapping" native sensor libraries into a common interface of functions and returns. These [wrapper functions](https://en.wikipedia.org/wiki/Wrapper_function) serve to harmonize and simplify the process of iterating through and logging data from a diverse set of sensors and variables.  Using the common sensor and variable interface, the library attempts to optimize measurement timing as much as possible to reduce logger "on-time" and power consumption.
+The ModularSensors library coordinates these tasks by "wrapping" native sensor libraries into a common interface of functions and returns.
+These [wrapper functions](https://en.wikipedia.org/wiki/Wrapper_function) serve to harmonize and simplify the process of iterating through and logging data from a diverse set of sensors and variables.
+Using the common sensor and variable interface, the library attempts to optimize measurement timing as much as possible to reduce logger "on-time" and power consumption.
 
 Although this library was written primarily for the [EnviroDIY Mayfly data logger board](https://envirodiy.org/mayfly/), it is also designed to be [compatible with a variety of other Arduino-based boards](https://github.com/EnviroDIY/ModularSensors/wiki/Processor-Compatibility) as well.
 
@@ -75,9 +78,13 @@ Please note that the documentation in this wiki may have information that pertai
 
 
 ## Contributing
-Open an [issue](https://github.com/EnviroDIY/ModularSensors/issues) to suggest and discuss potential changes/additions.  Feel free to open issues about any bugs you find or any sensors you would like to have added.
+Open an [issue](https://github.com/EnviroDIY/ModularSensors/issues) to suggest and discuss potential changes/additions.
+Feel free to open issues about any bugs you find or any sensors you would like to have added.
 
-If you would like to directly help with the coding development of the library, there are some [tips here](https://github.com/EnviroDIY/ModularSensors/wiki/Developer-Setup) on how to set up PlatformIO so you can fork the library and test programs while in the library repo.  Please also take time to familiarize yourself with the classes and data structures this library uses.  This library is built to fully take advantage of Objecting Oriented Programing (OOP) approaches and is larger and somewhat more complicated than many Arduino libraries.  Make sure to familiarize yourself with the [terminology](https://github.com/EnviroDIY/ModularSensors/wiki/Terminology) and data structures the library uses.
+If you would like to directly help with the coding development of the library, there are some [tips here](https://github.com/EnviroDIY/ModularSensors/wiki/Developer-Setup) on how to set up PlatformIO so you can fork the library and test programs while in the library repo.
+Please also take time to familiarize yourself with the classes and data structures this library uses.
+This library is built to fully take advantage of Objecting Oriented Programing (OOP) approaches and is larger and somewhat more complicated than many Arduino libraries.
+Make sure to familiarize yourself with the [terminology](https://github.com/EnviroDIY/ModularSensors/wiki/Terminology) and data structures the library uses.
 
 
 
