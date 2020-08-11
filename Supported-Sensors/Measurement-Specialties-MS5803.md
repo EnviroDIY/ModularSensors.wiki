@@ -11,7 +11,8 @@ The sensor address is determined by how the sensor is soldered onto its breakout
 To connect two of these sensors to your system, you must ensure they are soldered so as to have different I2C addresses.
 No more than two can be attached.
 These sensors should be attached to a 1.7-3.6V power source and the power supply to the sensor can be stopped between measurements.
-NOTE:  These I2C addresses are the same as those available for the Bosch BME280 Barometric Pressure Sensor!  If you are also using one of those sensors, make sure that the address for that sensor does not conflict with the address of this sensor.
+NOTE:  These I2C addresses are the same as those available for the Bosch BME280 Barometric Pressure Sensor!
+If you are also using one of those sensors, make sure that the address for that sensor does not conflict with the address of this sensor.
 
 [Datasheet](https://github.com/EnviroDIY/ModularSensors/wiki/Sensor-Datasheets/Measurement-Specialities-MS5803-14ba-Pressure-Sensor.pdf)
 
