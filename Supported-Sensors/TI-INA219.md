@@ -1,4 +1,4 @@
-[//]: # ( @page ina219_page TI INA219 Power and Current Monitor )
+[//]: # ( @page page_ina219 TI INA219 Power and Current Monitor )
 # TI INA219 Power and Current Monitor
 
 The [TI INA219](http://www.ti.com/product/INA219) is a bi-directional, high-side, current/power monitor that communicates with the board via I2C.

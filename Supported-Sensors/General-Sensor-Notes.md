@@ -1,4 +1,4 @@
-[//]: # ( @page sensor_notes_page Notes about Sensors )
+[//]: # ( @page page_sensor_notes Notes about Sensors )
 # Notes about Sensors
 
 There are a number of sensors supported by this library.
@@ -13,44 +13,44 @@ Please, please, when setting up multiple sensors on a logger, be smart about it.
 Don't try to connect too many sensors all at once or you're likely to exceed your logger's power regulator or come across strange interferences between them.
 _**TEST YOUR LOGGER WITH ALL SENSORS ATTACHED BEFORE DEPLOYING IT TO THE FIELD!**_  Don't even think about skipping the in-lab testing!  Theoretically every single sensor possible could be attached to the same processor, but the reality is that boards have finite numbers of pins, solar panels can only create so much charge, and not all sensors like each other very much.
 
-[//]: # ( @subpage am2315_page )
+[//]: # ( @subpage page_am2315 )
 
-[//]: # ( @subpage dht_page )
+[//]: # ( @subpage page_dht )
 
-[//]: # ( @subpage sq212_page )
+[//]: # ( @subpage page_sq212 )
 
-[//]: # ( @subpage atlas_page )
+[//]: # ( @subpage page_atlas )
 
-[//]: # ( @subpage bme280_page )
+[//]: # ( @subpage page_bme280 )
 
-[//]: # ( @subpage obs3_page )
+[//]: # ( @subpage page_obs3 )
 
-[//]: # ( @subpage es2_page )
+[//]: # ( @subpage page_es2 )
 
-[//]: # ( @subpage mpl115a2_page )
+[//]: # ( @subpage page_mpl115a2 )
 
-[//]: # ( @subpage i2c_rain_page )
+[//]: # ( @subpage page_i2c_rain )
 
-[//]: # ( @subpage keller_page )
+[//]: # ( @subpage page_keller )
 
-[//]: # ( @subpage maxbotics_page )
+[//]: # ( @subpage page_maxbotics )
 
-[//]: # ( @subpage ds18_page )
+[//]: # ( @subpage page_ds18 )
 
-[//]: # ( @subpage ds3231_page )
+[//]: # ( @subpage page_ds3231 )
 
-[//]: # ( @subpage ms5803_page )
+[//]: # ( @subpage page_ms5803 )
 
-[//]: # ( @subpage meter_soil_page )
+[//]: # ( @subpage page_meter_soil )
 
-[//]: # ( @subpage hydros21_page )
+[//]: # ( @subpage page_hydros21 )
 
-[//]: # ( @subpage processor_sensor_page )
+[//]: # ( @subpage page_processor_sensor )
 
-[//]: # ( @subpage ads1x15_page )
+[//]: # ( @subpage page_ads1x15 )
 
-[//]: # ( @subpage ina219_page )
+[//]: # ( @subpage page_ina219 )
 
-[//]: # ( @subpage yosemitech_page )
+[//]: # ( @subpage page_yosemitech )
 
-[//]: # ( @subpage dopto_page )
+[//]: # ( @subpage page_dopto )

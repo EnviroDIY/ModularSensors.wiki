@@ -1,4 +1,4 @@
-[//]: # ( @page gprsbee_page Sodaq GPRSBee )
+[//]: # ( @page page_gprsbee Sodaq GPRSBee )
 # [Sodaq GPRSBee](https://support.sodaq.com/sodaq-one/gprsbee-5/)
 
 This constructor is for the Sodaq GPRSBee **R6 and higher**.
@@ -14,7 +14,7 @@ Thus the GPRSBeeR6 can only be "put to sleep" by cutting the power to the SIM800
 
 If you are capable of controlling the voltage reference pin (Bee socket pin 1) of the GPRSBee, you can set that pin using the function ```setVRefPin(int8_t vRefPin)```.
 
-Example code for a GPRSBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_gprsbee).
+Example code for a GPRSBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_gprsbee).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_sodaq2_g_bee_r6.html
 ____

@@ -1,4 +1,4 @@
-[//]: # ( @page library_dependencies Library Dependencies )
+[//]: # ( @page page_library_dependencies Library Dependencies )
 # Library Dependencies
 
 In order to support multiple functions and sensors, there are quite a lot of sub-libraries that this library depends on.

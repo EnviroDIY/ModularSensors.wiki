@@ -1,4 +1,4 @@
-[//]: # ( @page bme280_page Bosch BME280 Integrated Environmental %Sensor )
+[//]: # ( @page page_bme280 Bosch BME280 Integrated Environmental %Sensor )
 # [Bosch BME280](https://www.bosch-sensortec.com/bst/products/all_products/bme280) Integrated Environmental Sensor
 
 Although this sensor has the option of either I2C or SPI communication, this library only supports I2C.

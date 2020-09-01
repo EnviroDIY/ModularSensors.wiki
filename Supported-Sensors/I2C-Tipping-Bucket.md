@@ -1,4 +1,4 @@
-[//]: # ( @page i2c_rain_page Arduino-based I2C Rain Tipping Bucket Counter )
+[//]: # ( @page page_i2c_rain Arduino-based I2C Rain Tipping Bucket Counter )
 # [Arduino-based I2C Rain Tipping Bucket Counter](https://github.com/EnviroDIY/TippingBucketRainCounter)
 This module is for use with a simple external I2C tipping bucket counter.
 This is *NOT* for direct counting of tips using an interrupt on the main processor.

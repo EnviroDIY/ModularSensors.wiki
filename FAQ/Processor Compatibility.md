@@ -1,4 +1,4 @@
-[//]: # ( @page processor_compatibility Processor Compatibility )
+[//]: # ( @page page_processor_compatibility Processor Compatibility )
 ## Processor Compatibility
 
 [//]: # ( @section processor_1284p AtMega1284p ([EnviroDIY Mayfly, Sodaq Mbili, Mighty 1284) )

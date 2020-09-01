@@ -1,4 +1,4 @@
-[//]: # ( @page dopto_page Zebra-Tech D-Opto Dissolved Oxygen %Sensor )
+[//]: # ( @page page_dopto Zebra-Tech D-Opto Dissolved Oxygen %Sensor )
 # Zebra-Tech D-Opto Dissolved Oxygen Sensor
 
 The [Zebra-Tech D-Opto](http://www.zebra-tech.co.nz/d-opto-sensor/) sensor communicates with the board using the [SDI-12 protocol](http://www.sdi-12.org/) (and the [Arduino SDI-12 library](https://github.com/EnviroDIY/Arduino-SDI-12)).

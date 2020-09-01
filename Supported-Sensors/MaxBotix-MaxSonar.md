@@ -1,4 +1,4 @@
-[//]: # ( @page maxbotics_page MaxBotix MaxSonar HRXL WR or WRS Series Ultrasonic Rangefinders )
+[//]: # ( @page page_maxbotics MaxBotix MaxSonar HRXL WR or WRS Series Ultrasonic Rangefinders )
 # [MaxBotix MaxSonar](http://www.maxbotix.com/Ultrasonic_Sensors/High_Accuracy_Sensors.htm) HRXL WR or WRS Series Ultrasonic Rangefinders
 
 The IP67 rated HRXL-MaxSonar-WR ultrasonic rangefinders offer 1mm resolution, 2.7-5.5VDC operation, a narrow beam pattern, high power output, noise rejection, automatic calibration, and temperature compensation.

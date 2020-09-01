@@ -1,4 +1,4 @@
-[//]: # ( @page ds18_page Maxim DS18 Temperature Probes )
+[//]: # ( @page page_ds18 Maxim DS18 Temperature Probes )
 # [Maxim DS18 Temperature Probes](https://www.maximintegrated.com/en/products/analog/sensors-and-sensor-interface/DS18S20.html)
 
 The Maxim temperature probes communicate using the OneWire library, which can be used on any digital pin on any of the supported boards.

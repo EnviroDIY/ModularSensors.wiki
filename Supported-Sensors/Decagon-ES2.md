@@ -1,4 +1,4 @@
-[//]: # ( @page es2_page Decagon Devices ES-2 Electrical Conductivity %Sensor )
+[//]: # ( @page page_es2 Decagon Devices ES-2 Electrical Conductivity %Sensor )
 # [Decagon Devices ES-2](http://www.decagon.com/en/hydrology/water-level-temperature-electrical-conductivity/es-2-electrical-conductivity-temperature/) Electrical Conductivity Sensor
 
 _NOTE:  Decagon Devices has become Meter Environmental and no longer sells this sensor._

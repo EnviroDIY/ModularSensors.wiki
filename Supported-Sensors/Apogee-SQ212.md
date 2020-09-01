@@ -1,4 +1,4 @@
-[//]: # ( @page sq212_page Apogee SQ-212 Quantum Light %Sensor )
+[//]: # ( @page page_sq212 Apogee SQ-212 Quantum Light %Sensor )
 # Apogee SQ-212 Quantum Light Sensor
 
 [//]: # ( @tableofcontents )
@@ -77,6 +77,6 @@ This library does not support any other configuration.
 [//]: # ( @section sq212_md_examples Example Code )
 ## Example Code
 
-The SQ-212 is used in the [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_sq212) example.
+The SQ-212 is used in the [menu a la carte](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_sq212) example.
 
 [//]: # ( @menusnip{dht} )

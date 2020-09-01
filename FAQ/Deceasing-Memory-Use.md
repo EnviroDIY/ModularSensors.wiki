@@ -1,4 +1,4 @@
-[//]: # ( @page memory_use Decreasing Memory Footprint )
+[//]: # ( @page page_memory_use Decreasing Memory Footprint )
 ## Decreasing Memory Footprint
 
 There are things you could do to decrease memory use.

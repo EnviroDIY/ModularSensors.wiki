@@ -1,4 +1,4 @@
-[//]: # ( @page ubee_page Sodaq UBee )
+[//]: # ( @page page_ubee Sodaq UBee )
 # Sodaq UBee
 
 There are several variants of the [Sodaq UBee](https://support.sodaq.com/sodaq-one/ubee/) available.
@@ -13,7 +13,7 @@ Power draw is up to 2A.
 The Sodaq UBee's provide extra battery sockets to supply the additional power.
 These _MUST_ be used.
 
-Example code for the 3G Global (u-blox SARA U201) or 2G (u-blox SARA G3) variants can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_ubeeu201).
+Example code for the 3G Global (u-blox SARA U201) or 2G (u-blox SARA G3) variants can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_ubeeu201).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_sodaq_u_bee_u201.html
 
@@ -31,12 +31,12 @@ For those, any Stream instance may be used.
 Power draw is just about 500mA.
 A larger supply is preferred.
 
-Example code for the LTE Cat M1 UBee (u-blox SARA R410M) variants can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_ubeer410).
+Example code for the LTE Cat M1 UBee (u-blox SARA R410M) variants can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_ubeer410).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_sodaq_u_bee_r410_m.html
 
 It is also good practice to select which network you'll be connecting to based on your SIM card and signal availability.
-Example code for this can also be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#setup_r4_carrrier).
+Example code for this can also be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#setup_r4_carrrier).
 
 NOTE:  This library doesn't currently support turning off the power supply to the R410M by setting UBee pin 1 low.
 The library only supports controlling the power via the power-supply enable switch connected to UBee pin 9.

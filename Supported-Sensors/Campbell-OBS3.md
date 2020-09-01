@@ -1,4 +1,4 @@
-[//]: # ( @page obs3_page Campbell Scientific OBS-3+ Analog Turbidity %Sensor )
+[//]: # ( @page page_obs3 Campbell Scientific OBS-3+ Analog Turbidity %Sensor )
 # [Campbell Scientific OBS-3+](https://www.campbellsci.com/obs-3plus) Analog Turbidity Sensor
 
 The version of the OBS-3+ that this library supports sends out a simple analog signal between 0 and 2.5V.

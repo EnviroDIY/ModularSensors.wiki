@@ -1,4 +1,4 @@
-[//]: # ( @page modem_notes_page Notes about Modems )
+[//]: # ( @page page_modem_notes Notes about Modems )
 # Notes about Modems
 
 [//]: # ( @tableofcontents )
@@ -151,18 +151,18 @@ This will enable you to use A4 as the reset pin and A3 as the sleep request pin.
 With those connections made, the Dragino BG96 becomes the *only* LTE module that can be run using only the 500mA regulator on the Mayfly (ie, without a separate battery connection for the modem).
 
 
-[//]: # ( @subpage digi_xbees )
+[//]: # ( @subpage page_digi_xbees )
 
-[//]: # ( @subpage esp8266_page )
+[//]: # ( @subpage page_esp8266 )
 
-[//]: # ( @subpage bg96_page )
+[//]: # ( @subpage page_bg96 )
 
-[//]: # ( @subpage monarch_page )
+[//]: # ( @subpage page_monarch )
 
-[//]: # ( @subpage sim800_page )
+[//]: # ( @subpage page_sim800 )
 
-[//]: # ( @subpage sim7000_page )
+[//]: # ( @subpage page_sim7000 )
 
-[//]: # ( @subpage gprsbee_page )
+[//]: # ( @subpage page_gprsbee )
 
-[//]: # ( @subpage ubee_page )
+[//]: # ( @subpage page_ubee )

@@ -1,4 +1,4 @@
-[//]: # ( @page am2315_page AOSong AM2315 Encased I2C Temperature/Humidity %Sensor )
+[//]: # ( @page page_am2315 AOSong AM2315 Encased I2C Temperature/Humidity %Sensor )
 # AOSong AM2315 and CM2311 Encased I2C Temperature/Humidity Sensors
 
 [//]: # ( Start GitHub Only )
@@ -79,6 +79,6 @@ ___
 [//]: # ( @section am2315_md_examples Example Code )
 ## Example Code
 
-The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#double_log_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_am2315) example.
+The AM2315 is used in the [double logger](https://envirodiy.github.io/ModularSensors/example_double_log.html#double_log_am2315) and [menu a la carte](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_am2315) example.
 
 [//]: # ( @menusnip{am2315} )

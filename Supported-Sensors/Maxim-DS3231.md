@@ -1,4 +1,4 @@
-[//]: # ( @page ds3231_page Maxim DS3231 Real Time Clock )
+[//]: # ( @page page_ds3231 Maxim DS3231 Real Time Clock )
 # [Maxim DS3231](https://www.maximintegrated.com/en/products/digital/real-time-clocks/DS3231.html) Real Time Clock
 
 [//]: # ( @tableofcontents )
@@ -43,6 +43,6 @@ The only argument for the constructor is the number of readings to average, as t
 [//]: # ( @section ds3231_md_examples Example Code )
 ## Example Code
 
-The ds3231 is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#menu_ds3231) example.
+The ds3231 is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/example_double_log.html#menu_ds3231) example.
 
 [//]: # ( @menusnip{ds3231} )

@@ -1,4 +1,4 @@
-[//]: # ( @page getting_started Getting Started )
+[//]: # ( @page page_getting_started Getting Started )
 # Getting Started
 
 [//]: # ( @tableofcontents )
@@ -166,10 +166,10 @@ To start getting data from the wild, you'll need some [stuff](https://github.com
 There are [video instructions](https://www.envirodiy.org/videos/) on the EnviroDIY website showing how to prepare and install a typical steam-side logger box and seniors.
 
 
-[//]: # ( @section getting_started_other Other Pages to Help when Starting Out )
+[//]: # ( @section page_getting_started_other Other Pages to Help when Starting Out )
 
-[//]: # ( @subpage library_dependencies )
+[//]: # ( @subpage page_library_dependencies )
 
-[//]: # ( @subpage physical_dependencies )
+[//]: # ( @subpage page_physical_dependencies )
 
 [//]: # ( @subpage library_terminology )

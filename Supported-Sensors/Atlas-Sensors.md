@@ -1,4 +1,4 @@
-[//]: # ( @page atlas_page Atlas Scientific EZO Environmental %Sensors )
+[//]: # ( @page page_atlas Atlas Scientific EZO Environmental %Sensors )
 # [Atlas Scientific EZO Environmental Sensors](https://www.atlas-scientific.com/)
 
 [//]: # ( @tableofcontents )

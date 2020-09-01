@@ -1,4 +1,4 @@
-[//]: # ( @page processor_sensor_page Processor On-Board Sensors and MetaData )
+[//]: # ( @page page_processor_sensor Processor On-Board Sensors and MetaData )
 # Processor On-Board Sensors and MetaData
 
 [//]: # ( @tableofcontents )
@@ -69,6 +69,6 @@ It is intended only as a rough diagnostic to show when the processor restarts.
 [//]: # ( @section processor_md_examples Example Code )
 ## Example Code
 
-The processor is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/double_log_walkthrough.html#processor_sensor_page) example.
+The processor is used as a sensor in almost all of the examples including the [menu a la carte](https://envirodiy.github.io/ModularSensors/example_double_log.html#processor_sensor_page) example.
 
 [//]: # ( @menusnip{processor_sensor} )

@@ -1,4 +1,4 @@
-[//]: # ( @page digi_xbees Digi XBee's )
+[//]: # ( @page page_digi_xbees Digi XBee's )
 # Digi XBee's
 
 All of the various cellular XBee's and XBee3's are supported by this library.
@@ -35,7 +35,7 @@ The 3G module *must* have **2 amps** of power available.
 Most of the others can get by with ~1amp (which is still 2x what a standard USB port of Arduino board can provide.)
 The LTE-M module can just about almost get by on 500mA, but it definitely not ideal.
 
-Example code for a transparent cellular XBee or XBee3 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_xbee_cell_trans).
+Example code for a transparent cellular XBee or XBee3 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_xbee_cell_trans).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_digi_x_bee_l_t_e_bypass.html
 
@@ -54,7 +54,7 @@ Bypass refers to the fact that XBee3's main processor is bypassed - acting only 
 
 This LTE-M module can just about almost get by with only 500mA power supplied, but it definitely not ideal.
 
-Example code for a bypass LTE-M XBee3 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_xbee_ltem_by).
+Example code for a bypass LTE-M XBee3 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_xbee_ltem_by).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_digi_x_bee_l_t_e_bypass.html
 
@@ -72,7 +72,7 @@ Bypass refers to the fact that XBee3's main processor is bypassed - acting only 
 The 3G module *must* have **2 amps** of power available.
 
 
-Example code for a bypass 3G XBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_digi_3gby).
+Example code for a bypass 3G XBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_digi_3gby).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_digi_x_bee3_g_bypass.html
 ____
@@ -84,7 +84,7 @@ Digi's wifi XBee is implemented as a DigiXBeeWifi object - a subclass of DigiXBe
 The S6B is run in Digi's "transparent" mode.
 The maxiumum power draw is ~300mA.
 
-Example code for a wifi XBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_xbee_wifi).
+Example code for a wifi XBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_xbee_wifi).
 
 Full class documentation can be found here: https://envirodiy.github.io/ModularSensors/class_digi_x_bee_wifi.html
 ____

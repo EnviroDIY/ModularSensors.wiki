@@ -1,4 +1,4 @@
-[//]: # ( @page wiki_home Wiki Home Page )
+[//]: # ( @page page_wiki_home Wiki Home Page )
 # ModularSensors
 
 ### [Just getting started?](https://github.com/EnviroDIY/ModularSensors/wiki/Getting-Started)
@@ -23,7 +23,7 @@ Although this library was written primarily for the [EnviroDIY Mayfly data logge
 - [ThingSpeak](https://github.com/EnviroDIY/ModularSensors/wiki/ThingSpeak-Logger-Functions)
 
 ## These radio modems are currently supported:
-- [Digi XBee](https://envirodiy.github.io/ModularSensors/digi_xbees.html)
+- [Digi XBee](https://envirodiy.github.io/ModularSensors/page_digi_xbees.html)
 - [ESP8266](https://envirodiy.github.io/ModularSensors/esp8266_page.html)
 - [QuectelBG96](https://envirodiy.github.io/ModularSensors/bg96_page.html)
 - [Sequans Monarch](https://envirodiy.github.io/ModularSensors/monarch_page.html)

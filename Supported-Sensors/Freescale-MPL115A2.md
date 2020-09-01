@@ -1,4 +1,4 @@
-[//]: # ( @page mpl115a2_page Freescale Semiconductor MPL115A2 Miniature I2C Digital Barometer )
+[//]: # ( @page page_mpl115a2 Freescale Semiconductor MPL115A2 Miniature I2C Digital Barometer )
 # [Freescale Semiconductor MPL115A2](https://www.nxp.com/docs/en/data-sheet/MPL115A2.pdf) Miniature I2C Digital Barometer
 
 The MPL115A2 communicates with the board via I2C.

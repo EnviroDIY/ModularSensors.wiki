@@ -1,4 +1,4 @@
-[//]: # ( @page ms5803_page Measurement Specialties MS5803 Digital Pressure %Sensor )
+[//]: # ( @page page_ms5803 Measurement Specialties MS5803 Digital Pressure %Sensor )
 # [Measurement Specialties MS5803](http://www.te.com/usa-en/product-CAT-BLPS0013.html) Digital Pressure Sensor
 
 These sensors come in several different pressure ranges.

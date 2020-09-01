@@ -1,4 +1,4 @@
-[//]: # ( @page library_terminology Library Terminology )
+[//]: # ( @page page_library_terminology Library Terminology )
 # Library Terminology
 
 [//]: # ( @section library_terminology_terms The Terms )

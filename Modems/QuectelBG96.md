@@ -1,4 +1,4 @@
-[//]: # ( @page bg96_page Quectel BG96 )
+[//]: # ( @page page_bg96 Quectel BG96 )
 # [Quectel BG96](https://www.quectel.com/product/bg96.htm)
 
 The Quectel BG96 is another LTE CatM1/NB1 chip.
@@ -7,7 +7,7 @@ This same constructor should work for most boards based on this chip, including 
 This is the **only** cellular module that I have found to function well on only a 500mA power supply - provided the cellular signal is strong and 2G fallback isn't required.
 To enable 2G fallback, expect power draws of up to 2A.
 
-Example code for a BG96 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_bg96).
+Example code for a BG96 can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_bg96).
 
 Full class documentation can be found here:  https://envirodiy.github.io/ModularSensors/class_quectel_b_g96.html
 ____

@@ -1,4 +1,4 @@
-[//]: # ( @page wiki_sidebar Wiki Sidebar/TOC )
+[//]: # ( @page page_wiki_sidebar Wiki Sidebar/TOC )
 
 - [Home](https://github.com/EnviroDIY/ModularSensors/wiki/Home)
 - [Getting Started](https://github.com/EnviroDIY/ModularSensors/wiki/Getting-Started)

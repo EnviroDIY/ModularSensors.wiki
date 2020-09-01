@@ -1,4 +1,4 @@
-[//]: # ( @page yosemitech_page Yosemitech Brand Environmental Sensors )
+[//]: # ( @page page_yosemitech Yosemitech Brand Environmental Sensors )
 # Yosemitech Brand Environmental Sensors
 
 This library currently supports the following [Yosemitech](http://www.yosemitech.com/en/) sensors:

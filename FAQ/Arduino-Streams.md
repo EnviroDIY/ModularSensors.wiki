@@ -1,4 +1,4 @@
-[//]: # ( @page arduino_streams Arduino Streams and Software Serial )
+[//]: # ( @page page_arduino_streams Arduino Streams and Software Serial )
 ## Notes on Arduino Streams and Software Serial
 
 In this library, the Arduino communicates with the computer for debugging, the modem for sending data, and some sensors (like the [MaxBotix MaxSonar](https://github.com/EnviroDIY/ModularSensors/wiki/MaxBotix-MaxSonar)) via instances of Arduino TTL "[streams](https://www.arduino.cc/en/Reference/Stream)..

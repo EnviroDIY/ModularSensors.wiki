@@ -1,4 +1,4 @@
-[//]: # ( @page meter_soil_page Meter Environmental Soil Moisture Sensors )
+[//]: # ( @page page_meter_soil Meter Environmental Soil Moisture Sensors )
 # Meter Environmental Soil Moisture Sensors
 
 Meter Environmental makes two series of soil moisture sensors, the [ECH2O series](https://www.metergroup.com/environment/products/?product_category=9525) and the [Teros series](https://www.metergroup.com/environment/products/teros-12/).

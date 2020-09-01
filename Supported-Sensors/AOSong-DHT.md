@@ -1,4 +1,4 @@
-[//]: # ( @page dht_page AOSong DHT Digital-Output Relative Humidity & Temperature %Sensor )
+[//]: # ( @page page_dht AOSong DHT Digital-Output Relative Humidity & Temperature %Sensor )
 # AOSong DHT Digital-Output Relative Humidity & Temperature Sensor
 
 [//]: # ( Start GitHub Only )
@@ -101,6 +101,6 @@ ___
 [//]: # ( @section dht_md_examples Example Code )
 ## Example Code
 
-The dht is used in the [menu a la carte](https://envirodiy.github.io/ModularSensors/menu_walkthrough.html#menu_dht) example.
+The dht is used in the [menu a la carte](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_dht) example.
 
 [//]: # ( @menusnip{dht} )

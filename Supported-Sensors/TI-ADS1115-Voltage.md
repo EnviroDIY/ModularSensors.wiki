@@ -1,4 +1,4 @@
-[//]: # ( @page ads1x15_page TI ADS1115 I2C Voltage %Sensor )
+[//]: # ( @page page_ads1x15 TI ADS1115 I2C Voltage %Sensor )
 # [TI ADS1115](http://www.ti.com/product/ADS1115) I2C Voltage Sensor
 
 The TI ADS1115 ADD is a high resolution ADS that communicates with the board via I2C.

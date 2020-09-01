@@ -1,4 +1,4 @@
-[//]: # ( @page code_debugging In-Library Debugging )
+[//]: # ( @page page_code_debugging In-Library Debugging )
 ## In-Library Debugging
 
 For intense _code_ debugging for any individual component of the library (sensor communication, modem communication, variable array functions, etc), open the source file header (\*.h), for that component.

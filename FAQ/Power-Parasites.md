@@ -1,4 +1,4 @@
-[//]: # ( @page power_parasites Power Draw over Data Lines )
+[//]: # ( @page page_power_parasites Power Draw over Data Lines )
 ## Power Draw over Data Lines
 
 When deploying a logger out into the wild and depending on only battery or solar charging, getting the power draw from sensors to be as low as possible is crucial.
