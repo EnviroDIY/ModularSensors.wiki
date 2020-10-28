@@ -78,9 +78,9 @@ On the Mayfly, the (+) side of the battery (with the words on it) goes up.
 Pick whatever board you'll be working with from the drop down.
 For a new project, it's easiest to let PlatformIO set everything up in a new folder.
 - Once PlatformIO sets up the new project, find and open the newly created platformio.ini file.
-It should be a short file with one ```[platformio]``` section and one ```[env]``` section for the board you selected earlier.
-    - In the ```[platformio]``` section add this line:  ```src_dir = .piolibdeps/EnviroDIY_DS3231_ID2079/examples/PCsync```
-    - In the ```[env]``` section add this line:  ```lib_deps = EnviroDIY_DS3231```
+It should be a short file with one `[platformio]` section and one `[env]` section for the board you selected earlier.
+    - In the `[platformio]` section add this line:  `src_dir = .piolibdeps/EnviroDIY_DS3231_ID2079/examples/PCsync`
+    - In the `[env]` section add this line:  `lib_deps = EnviroDIY_DS3231`
 - Upload to your board.
 You shouldn't have to open or modify the program at all.
 - Download and run this tiny clock-sync program:  https://github.com/EnviroDIY/Sodaq_DS3231/blob/master/examples/PCsync/PCsync.exe?raw=true
@@ -96,7 +96,7 @@ The set-up in for your logger program PlatformIO is pretty simple:
 Pick whatever board you'll be working with.
 Again, it's easiest to let PlatformIO set everything up in a new folder.
 - Find and open the newly created platformio.ini file in your directory.
-In the ```[env]``` section add these lines:
+In the `[env]` section add these lines:
     - It is important that your configuration has the lib_ldf_mode and build flags set as show below.
 Without this, the library won't compile.
 
@@ -172,4 +172,4 @@ There are [video instructions](https://www.envirodiy.org/videos/) on the EnviroD
 
 [//]: # ( @subpage page_physical_dependencies )
 
-[//]: # ( @subpage library_terminology )
+[//]: # ( @subpage page_library_terminology )

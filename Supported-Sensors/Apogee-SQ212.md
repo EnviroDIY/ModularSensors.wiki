@@ -16,11 +16,11 @@ In the majority of break-out boards, and on the Mayfly, the I2C address of the A
 Up to four of these ADD's be used by changing the address value by changing the connection of the address pin on the ADS1x15.
 The ADS1x15 requires an input voltage of 2.0-5.5V, but this library assumes the ADS is powered with 3.3V - powering it at any other level may negatively affect the ADS measurement range settings.
 The 12 bit TI ADS1015 (also ADS1013 or ADS1014) converter can also be used, if necessary.
-To use the ADS1015, you must compile with the build flag ```-D MS_USE_ADS1015```.
+To use the ADS1015, you must compile with the build flag `-D MS_USE_ADS1015`.
 Note that changing the ADS for the SQ-212 will affect _all_ sensors using the ADS.
 
 The calibration factor this library uses to convert from raw voltage to PAR is that specified by Apogee for the SQ-212: 1 µmol mˉ² sˉ¹ per mV (reciprocal of sensitivity).
-If needed, this calibration factor can be modified by compiling with the build flag ```-D SQ212_CALIBRATION_FACTOR=x``` where x is the calibration factor.
+If needed, this calibration factor can be modified by compiling with the build flag `-D SQ212_CALIBRATION_FACTOR=x` where x is the calibration factor.
 This allows you to adjust the calibration or change to another Apogee sensor (e.g. SQ-215 or SQ225) as needed.
 
 [//]: # ( @section sq212_md_datasheet Sensor Datasheet )

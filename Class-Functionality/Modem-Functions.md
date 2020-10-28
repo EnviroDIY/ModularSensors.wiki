@@ -61,5 +61,5 @@ Variable *modemTemp = Modem_Temp(&modem, "UUID", "varCode");  // Temperature in 
 ```
 
 The major difference between a "modem" sensor and any other sensor is the power-up method.
-The normal ```powerUp()``` and ```powerDown()``` functions used by every other sensor do not work, the modem will only go on with the ```modemPowerUp()``` function and off with the ```modemSleepPowerDown()``` function.
+The normal `powerUp()` and `powerDown()` functions used by every other sensor do not work, the modem will only go on with the `modemPowerUp()` function and off with the `modemSleepPowerDown()` function.
 This special functionality is in place because it is assumed that you will want the modem to be on to connect to the internet and send out data, even after the power has been cut to other sensors.

@@ -122,8 +122,8 @@ To stop all print out or to change the port the print out goes to, open ModSenso
 There is also a built-in function for "testing" sensors within sensor arrays - that is, continuously displaying current sensor values to test that the sensors are working properly:
 - **testingMode()** - Enters a "testing" mode for the sensors.
 It prints out all of the sensor results for 25 records worth of data with a 5-second delay between readings.
-The printouts go to whichever serial port is given in the ```#define STANDARD_SERIAL_OUTPUT``` statement.
-Testing mode can be entered directly in a set-up or loop function by calling the ```testingMode()``` function.
+The printouts go to whichever serial port is given in the `#define STANDARD_SERIAL_OUTPUT` statement.
+Testing mode can be entered directly in a set-up or loop function by calling the `testingMode()` function.
 If you have set a pin for testing mode via an interrupt with the setTestingModePin(buttonPin) function, you can also enter testing mode any time except when the logger is already taking a data point by creating an interrupt on that pin (ie, by pushing a button).
 
 ####  Convenience functions to do it all:

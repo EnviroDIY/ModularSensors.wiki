@@ -15,7 +15,7 @@ If using a voltage divider to increase the measurable voltage range, enter the g
 If your ADD converter is not at the standard address of 0x48, you can enter its actual address as the fourth argument.
 The number of measurements to average, if more than one is desired, goes as the fifth argument.
 
-The TI ADS1115 (also ADS1113 or ADS1114) is supported by default, but if you wish to use a 12 bit TI ADS1015 (also ADS1013 or ADS1014) you can compile with the build flag ```-DMS_USE_ADS1015```.
+The TI ADS1115 (also ADS1113 or ADS1114) is supported by default, but if you wish to use a 12 bit TI ADS1015 (also ADS1013 or ADS1014) you can compile with the build flag `-DMS_USE_ADS1015`.
 
 ```cpp
 #include <sensors/ExternalVoltage.h>

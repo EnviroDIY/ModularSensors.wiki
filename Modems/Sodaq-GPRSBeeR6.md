@@ -12,7 +12,7 @@ Thus the GPRSBeeR6 can only be "put to sleep" by cutting the power to the SIM800
 
 **IMPORTANT NOTE:  The power pin of the GPRSBee R6 and R7 is wired to the XBee socket pin usually used as the sleep request pin!!**  *The XBee socket pin usually used for Vin (pin 1) is used for communication reference voltage only on the GPRSBee!*
 
-If you are capable of controlling the voltage reference pin (Bee socket pin 1) of the GPRSBee, you can set that pin using the function ```setVRefPin(int8_t vRefPin)```.
+If you are capable of controlling the voltage reference pin (Bee socket pin 1) of the GPRSBee, you can set that pin using the function `setVRefPin(int8_t vRefPin)`.
 
 Example code for a GPRSBee can be found in the [menu a la carte example](https://envirodiy.github.io/ModularSensors/example_menu.html#menu_gprsbee).
 

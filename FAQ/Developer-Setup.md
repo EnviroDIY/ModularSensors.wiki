@@ -10,7 +10,7 @@ Open the folder you've cloned this repo into with either VSCode or Atom.
 Have PlatformIO create a new project for you, but instead of allowing it to create a new folder, select the folder you've already cloned this repo into.
 
 Create a new source program to work with in a new directory.
-This is the directory you should reference in the ```src_dir``` line of your platformio.ini.
+This is the directory you should reference in the `src_dir` line of your platformio.ini.
 _Also add this directory to your .gitignore file_ so you can test and play with your code without publishing personal passwords or other messiness to the web.
 I recommend you start with one of the programs in the compile_tests folder rather than one of the examples because the compiler test programs are _much_ more extensive and include all sensors and many modems in them.
 

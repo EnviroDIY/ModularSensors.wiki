@@ -11,10 +11,10 @@ If you are still seeing "parasitic" power draw, here are some work-arounds you c
 
 - For sensors (and adapters) drawing power over a serial line:
     - Write-out your entire loop function.
-(Don't just use ```logData()```.)
-    - Add a ```SerialPortName.begin(BAUD);``` statement to the beginning of your loop, before ```sensorsPowerUp()```.
-    - After ```sensorsPowerDown()``` add ```SerialPortName.end(BAUD);```.
-    - After "ending" the serial communication, explicitly set your Rx and Tx pins low using ```digitalWrite(#, LOW);```.
+(Don't just use `logData()`.)
+    - Add a `SerialPortName.begin(BAUD);` statement to the beginning of your loop, before `sensorsPowerUp()`.
+    - After `sensorsPowerDown()` add `SerialPortName.end(BAUD);`.
+    - After "ending" the serial communication, explicitly set your Rx and Tx pins low using `digitalWrite(#, LOW);`.
 - For sensors drawing power over I2C:
     - Many (most?) boards have external pull-up resistors on the hardware I2C/Wire pins which cannot be disconnected from the main power supply.
 This means I2C parasitic power draw is best solved via hardware, not software.
