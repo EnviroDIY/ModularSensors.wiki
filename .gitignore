@@ -83,7 +83,7 @@ barometric_correction/
 __pycache__/
 runDoxygen.bat
 docs/examples/*
-docs/doxygenOutput.log
+docs/output_doxygen.log
 docs/mcss-doxy-output.log
-docs/mcss.log
+docs/output_mcss.log
 doygen-run.log
