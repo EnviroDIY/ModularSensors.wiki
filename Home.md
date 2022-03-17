@@ -1,5 +1,4 @@
-[//]: # ( @page page_wiki_home Wiki Home Page )
-# ModularSensors
+# ModularSensors <!-- {#page_wiki_home} -->
 
 ## THIS WIKI IS NOW DEPRECATED!
 

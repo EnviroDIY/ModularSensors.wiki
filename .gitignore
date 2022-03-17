@@ -84,6 +84,6 @@ __pycache__/
 runDoxygen.bat
 docs/examples/*
 docs/output_doxygen.log
-docs/mcss-doxy-output.log
+docs/output_mcss_run.log
 docs/output_mcss.log
-doygen-run.log
+output_doxygen_run.log
